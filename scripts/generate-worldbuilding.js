@@ -90,6 +90,28 @@ Category guide:
 - energy: oil, gas, commodities
 - fundamental: basic market mechanics a non-finance person needs (bps, risk-on/off, price/yield relationship)
 
+RATES MECHANICS — MUST GET THESE RIGHT (these are facts, not opinions):
+
+Yield curve direction rules:
+- 2Y UST is primarily driven by Fed policy expectations (where the market thinks rates will be over ~2 years). It moves A LOT when Fed cut/hike expectations shift.
+- 10Y UST reflects a much longer horizon — it moves on growth, inflation, and term premium. It moves LESS than 2Y on pure Fed policy shocks.
+- 2s10s spread = 10Y minus 2Y. Positive = normal (upward-sloping). Negative = inverted.
+- STEEPENING = 2s10s spread widens (10Y rises more than 2Y, OR 2Y falls more than 10Y).
+- FLATTENING = 2s10s spread narrows (2Y rises more than 10Y, OR 10Y falls more than 2Y).
+
+The four curve regimes:
+- Bull steepener: both yields fall, 2Y falls MORE → dovish pivot, Fed cutting → spread widens
+- Bull flattener: both yields fall, 10Y falls MORE → growth fears, flight to safety → spread narrows
+- Bear steepener: both yields rise, 10Y rises MORE → term premium spike, deficit fears, inflation expectations at long end → spread widens
+- Bear flattener: both yields rise, 2Y rises MORE → hawkish shock, cuts priced out → spread narrows
+
+CRITICAL: Hawkish Fed (holds, hikes, or cautions on sticky inflation) → 2Y jumps (cuts priced out) → 2Y rises MORE than 10Y → BEAR FLATTENER, spread NARROWS. Do NOT say steepener here.
+EXCEPTION: If you are describing a scenario where long-end concerns (debt/deficits, term premium, inflation expectations breaking out) are driving the 10Y up MORE than the 2Y, that is a BEAR STEEPENER — but you must explicitly state that the driver is the long end, not Fed policy.
+
+Options cost rules:
+- VIX above ~25-30: options are expensive. Prefer spreads (put spreads, call spreads, collars) over outright puts/calls to reduce premium paid.
+- VIX below ~15: options are cheap. Outright options make more sense.
+
 Output only the JSON object, nothing else.`;
 
   // ── Call Anthropic (with retry on transient errors) ────────────────────────
