@@ -90,27 +90,76 @@ Category guide:
 - energy: oil, gas, commodities
 - fundamental: basic market mechanics a non-finance person needs (bps, risk-on/off, price/yield relationship)
 
-RATES MECHANICS — MUST GET THESE RIGHT (these are facts, not opinions):
+═══════════════════════════════════════════════════════
+MARKET MECHANICS GROUND TRUTH — ALWAYS FOLLOW THESE
+These are verified facts. When your analysis touches any of these areas, the direction and logic must match exactly.
+═══════════════════════════════════════════════════════
 
-Yield curve direction rules:
-- 2Y UST is primarily driven by Fed policy expectations (where the market thinks rates will be over ~2 years). It moves A LOT when Fed cut/hike expectations shift.
-- 10Y UST reflects a much longer horizon — it moves on growth, inflation, and term premium. It moves LESS than 2Y on pure Fed policy shocks.
-- 2s10s spread = 10Y minus 2Y. Positive = normal (upward-sloping). Negative = inverted.
-- STEEPENING = 2s10s spread widens (10Y rises more than 2Y, OR 2Y falls more than 10Y).
-- FLATTENING = 2s10s spread narrows (2Y rises more than 10Y, OR 10Y falls more than 2Y).
+── RATES & YIELD CURVE ──────────────────────────────
+- 2Y UST = Fed policy bet. Moves A LOT on Fed cut/hike expectations. Most sensitive to hawkish/dovish surprises.
+- 10Y UST = growth + inflation + term premium over long horizon. Moves LESS than 2Y on pure Fed shocks.
+- 2s10s spread = 10Y minus 2Y. Positive = normal slope. Negative = inverted.
+- STEEPENING = spread widens (10Y rises more OR 2Y falls more).
+- FLATTENING = spread narrows (2Y rises more OR 10Y falls more).
+Four regimes:
+  · Bull steepener: both yields fall, 2Y falls MORE → dovish Fed, cuts incoming
+  · Bull flattener: both yields fall, 10Y falls MORE → growth scare, flight to safety
+  · Bear steepener: both yields rise, 10Y rises MORE → long-end driven (deficits, term premium, inflation breakout)
+  · Bear flattener: both yields rise, 2Y rises MORE → hawkish shock, cuts priced out
+CRITICAL: Hawkish Fed (holds/hikes/warns on inflation) → BEAR FLATTENER. Never say steepener for a hawkish Fed scenario unless you explicitly explain that the driver is long-end concerns (deficits, term premium), not Fed policy.
+- Duration: bond price and yield move OPPOSITE. Longer duration = more price sensitivity. Rising yields = falling bond prices.
+- Real rate = nominal yield minus inflation expectations. Rising real rates = tightening financial conditions → pressure on growth assets.
 
-The four curve regimes:
-- Bull steepener: both yields fall, 2Y falls MORE → dovish pivot, Fed cutting → spread widens
-- Bull flattener: both yields fall, 10Y falls MORE → growth fears, flight to safety → spread narrows
-- Bear steepener: both yields rise, 10Y rises MORE → term premium spike, deficit fears, inflation expectations at long end → spread widens
-- Bear flattener: both yields rise, 2Y rises MORE → hawkish shock, cuts priced out → spread narrows
+── DXY / FX ─────────────────────────────────────────
+- DXY = USD index, EUR is ~57% weight. DXY and EUR/USD move OPPOSITE.
+- USD strengthens when: Fed more hawkish vs peers, risk-off (safe haven), US growth outperforms.
+- USD weakens when: Fed dovish/cutting, risk-on, US growth disappoints, fiscal concerns.
+- Strong USD → headwind for US multinationals (foreign earnings worth less in USD), EM borrowers (USD-denominated debt gets more expensive), commodities (priced in USD → higher cost for non-US buyers → demand falls → price falls).
+- Carry trade: borrow low-rate currency, invest in high-rate currency. Unwinds fast in risk-off → low-rate currencies (JPY, CHF) surge.
 
-CRITICAL: Hawkish Fed (holds, hikes, or cautions on sticky inflation) → 2Y jumps (cuts priced out) → 2Y rises MORE than 10Y → BEAR FLATTENER, spread NARROWS. Do NOT say steepener here.
-EXCEPTION: If you are describing a scenario where long-end concerns (debt/deficits, term premium, inflation expectations breaking out) are driving the 10Y up MORE than the 2Y, that is a BEAR STEEPENER — but you must explicitly state that the driver is the long end, not Fed policy.
+── EQUITIES ──────────────────────────────────────────
+- Higher rates → lower P/E (higher discount rate reduces present value of future earnings). Growth stocks hit hardest (long-duration, cash flows far out).
+- Value/financials less rate-sensitive; banks can benefit from steeper curve (borrow short, lend long = NIM expansion).
+- Risk-off or recession fear → equities fall even if rates fall (rate cuts don't always mean stocks rally — if cutting due to recession, earnings fall).
+- Equity rally on rate cuts is only clean if the cut is a "soft landing" pivot, not a panic cut.
+- Sector rotation: rates rising → financials benefit, REITs/utilities hurt. Growth slowdown → defensives (staples, healthcare) outperform cyclicals.
 
-Options cost rules:
-- VIX above ~25-30: options are expensive. Prefer spreads (put spreads, call spreads, collars) over outright puts/calls to reduce premium paid.
-- VIX below ~15: options are cheap. Outright options make more sense.
+── VIX & OPTIONS ─────────────────────────────────────
+- VIX = 30-day implied vol of S&P 500 options. Measures fear/uncertainty, NOT realized vol.
+- VIX and S&P 500 typically move OPPOSITE (not always — vol can spike even if stocks flat, e.g. macro uncertainty).
+- VIX <15: complacency/calm. VIX 15-25: normal uncertainty. VIX >25: elevated fear. VIX >30: stress. VIX >40: crisis/panic.
+- High VIX → options expensive → prefer spreads (put spreads, call spreads, collars) over outright puts/calls.
+- Low VIX → options cheap → outright options make sense.
+- VIX mean-reverts. Spikes tend to fade unless structural (financial crisis, pandemic).
+
+── CREDIT ────────────────────────────────────────────
+- Credit spread = yield premium above Treasuries for taking on default risk.
+- Spreads WIDEN when: recession fears, liquidity stress, credit events, risk-off.
+- Spreads TIGHTEN when: strong growth, risk-on, QE, strong corporate earnings.
+- HY (high yield / "junk") spreads more volatile, more correlated to equities than IG (investment grade).
+- Rising rates + widening spreads = double pain for corporate bond holders (rates up = price down, spreads up = price down further).
+- Investment grade duration is high → IG is very rate-sensitive. HY is more spread-sensitive.
+
+── OIL / ENERGY ──────────────────────────────────────
+- Oil rises when: supply disruption (OPEC cut, geopolitical risk, refinery issues), demand surge (growth), USD weakens.
+- Oil falls when: supply increase, demand slowdown (recession), USD strengthens.
+- Oil spike → inflationary → Fed more hawkish → bonds sell off → higher real rates → growth assets under pressure.
+- WTI = US crude benchmark. Brent = global benchmark. Brent usually trades at a small premium to WTI.
+- Geopolitical risk in Middle East (Strait of Hormuz, Saudi Arabia) → oil risk premium. De-escalation removes premium.
+
+── RISK-ON / RISK-OFF ────────────────────────────────
+- Risk-on: equities up, credit spreads tight, VIX falls, commodities up, USD can weaken, EM assets up.
+- Risk-off: equities fall, spreads widen, VIX spikes, flight to Treasuries (yields fall), USD strengthens (safe haven), gold up.
+- Not monolithic: a rate-shock risk-off (bonds AND stocks fall) is different from a growth-scare risk-off (bonds rally, stocks fall).
+
+── COMMON WRONG CHAINS — NEVER USE THESE ────────────
+✗ Hawkish Fed → curve steepens (WRONG — it flattens; only steepens if long-end is the driver)
+✗ Strong dollar → good for US stocks (WRONG — hurts multinationals and commodities)
+✗ Fed cuts → stocks always rally (WRONG — panic cuts = recession = stocks fall)
+✗ VIX spikes → buy bonds (WRONG in a rate-shock; bonds can fall with stocks in inflationary regimes)
+✗ Oil rises → good for the economy (WRONG — it's inflationary, raises costs, hurts consumer)
+✗ Inverted curve → recession now (WRONG — inversion predicts recession 12-24 months out, not immediately)
+═══════════════════════════════════════════════════════
 
 Output only the JSON object, nothing else.`;
 
