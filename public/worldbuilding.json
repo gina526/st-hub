@@ -1,5 +1,131 @@
 [
   {
+    "date": "2026-11-30",
+    "blocks": [
+      {
+        "term": "10-Year US Treasury Yield",
+        "category": "rates",
+        "bullets": [
+          "10Y UST at 4.85%, down 6 basis points today — sharpest move in longer-end yields",
+          "10Y decline larger than 2Y (down only 2 bps) = bull flattener pattern, suggesting growth concerns over Fed action",
+          "10Y duration exposure: each 1% yield move ≈ 7-8% price move on long-bond holdings — material P&L driver for duration portfolios",
+          "2s10s spread narrowing (now ~24 bps) signals bond market pricing slower growth ahead, not imminent Fed cuts",
+          "Long-end decline driven by Indian GDP beat (risk-on) but tempered by AI regulation caution — suggests fear of near-term earnings deceleration"
+        ],
+        "so_what": "On an S&T desk, you're messaging clients that rates fell on growth anxiety, not dovish Fed pivot — position long-duration if you believe slowdown, but warn that any hawkish FOMC surprise Thursday will whip yields back up fast and hurt the trade."
+      },
+      {
+        "term": "2-Year US Treasury Yield",
+        "category": "rates",
+        "bullets": [
+          "2Y UST at 4.61%, down only 2 basis points vs 10Y down 6 bps — sharp underperformance of short-end",
+          "2Y is the Fed rate proxy; minimal move signals market still pricing terminal rate around 4.5-4.75%, not expecting imminent cuts",
+          "FOMC presser Thursday is high-importance event — any dovish signal (rate cut bias) will tank 2Y faster than 10Y, steepening curve",
+          "2Y-sensitive to employment data Thursday; stronger jobs = higher real rates, weaker jobs = potential Fed pivot, 2Y down big",
+          "Real rates (nominal yield minus inflation): 2Y real rate ~1.8-2.0% if core inflation running 2.6-2.8% — restrictive by historical standards, capping equity multiples"
+        ],
+        "so_what": "Track 2Y reaction to Thursday employment print and FOMC presser as the leading indicator for Fed policy trajectory; your equity desk needs to know if real rates are about to stay sticky (bearish multiples) or decline (bullish for growth/mega-cap tech)."
+      },
+      {
+        "term": "S&P 500 Index",
+        "category": "equities",
+        "bullets": [
+          "S&P 500 at 7316, up 33 points (+0.45%) despite 10Y yield falling 6 bps — equities not rallying cleanly on the yield decline",
+          "Gains tepid amid regulatory headwinds: Nvidia export controls + Anthropic AI pretraining delays signal government friction on tech leadership",
+          "Bull case: India GDP beat and global consumer resilience support earnings (multinationals with EM exposure benefit)",
+          "Bear case: regulatory tightening on AI chips and voluntary safety delays raise capex costs and slow revenue acceleration for semiconductor/AI labs",
+          "Valuation math: if 10Y real rate stays ~2% and earnings growth slows (Anthropic delay signals caution), S&P multiple expansion unlikely; market repricing for slower 2027 growth"
+        ],
+        "so_what": "Tell your equity clients the market is bifurcated: mega-cap tech facing regulatory headwinds that slow near-term earnings, but India's strength and global consumer demand support broadness — favor cyclicals/financials over growth for year-end positioning."
+      },
+      {
+        "term": "USD/EUR Exchange Rate & Dollar Index",
+        "category": "fx",
+        "bullets": [
+          "EUR/USD at 1.0934, down 0.33 cents today — USD edging stronger despite Treasury yields falling",
+          "DXY weakness (implied, since EUR weakness is small but directional) suggests flight-to-safety USD demand offsetting rate decline — risk-off micro-behavior",
+          "USD strength headwind for US multinationals: Nvidia, Anthropic competitors abroad, semiconductor suppliers see foreign earnings revalued lower when reporting in USD",
+          "Carry trade dynamics: if Fed holds rates sticky at 4.5-4.75%, yen/franc funded trades (borrowing in low-rate currencies) remain profitable, limiting JPY strength despite risk-off tones",
+          "Policy uncertainty (calendar event: EPU index) may drive volatility in EUR/USD through year-end; expect range-bound 1.08-1.10 until FOMC clarity"
+        ],
+        "so_what": "On the FX desk, brief your corporate sales team that USD strength is a drag on US exporters' revenues — Nvidia and semiconductor supply chains should hedge FX or expect margin pressure; for derivatives, offer USD-strength hedges against EM weakness."
+      },
+      {
+        "term": "VIX Index",
+        "category": "volatility",
+        "bullets": [
+          "VIX at 23.81, down 2.99 points — cool-off from prior session but still elevated (normal range 15-20)",
+          "VIX decline despite yield volatility and Nvidia regulatory news suggests equity options premium is draining, not demand for hedges surging",
+          "At this VIX level (23-24), put spreads and call spreads are preferable to naked options; short vega works in your favor",
+          "Mean-reversion risk: if Thursday employment or FOMC presser triggers guidance surprise, VIX can spike to 28-32 fast — position accordingly",
+          "AI uncertainty and geopolitical caution (export controls, policy uncertainty) keeping IV elevated; not complacent levels, but not crisis pricing either"
+        ],
+        "so_what": "Sell premium on the vol desk through spreads, not naked calls/puts, into Thursday events; if VIX dips below 20 on year-end risk-on, consider repositioning for a spike into holiday month when liquidity thins."
+      },
+      {
+        "term": "Export Controls & Semiconductor Nationalism",
+        "category": "fundamental",
+        "bullets": [
+          "Nvidia tightening export controls on advanced AI chips as Jensen Huang addresses Congress — government mandates stricter tech containment vs. China/adversaries",
+          "Mechanism: US Commerce Dept. limits foreign sales of leading-edge processors (sub-5nm AI accelerators) for national security; Nvidia loses revenue, faces capex/R&D diversion to compliance",
+          "Affects entire semiconductor supply chain: ASML (Dutch chip-equipment maker), ARM (UK IP), Taiwan Semiconductor (TSMC) all facing regulatory friction on export",
+          "Cost to US tech leadership: short-term revenue loss, R&D drag, longer time-to-market for next-gen chips vs. competitors in friendly jurisdictions (but long-term strategic moat vs. China)",
+          "Market implication: S&P semiconductor sub-index could underperform if export controls expand; valuations may reward defensive semi (auto chips) over high-growth AI chips"
+        ],
+        "so_what": "Explain to clients that Nvidia's regulatory headwinds are structural, not cyclical — model lower near-term guidance but higher long-term strategic value; semiconductor sales clients need to hedge against China/EU tariff retaliation and sudden policy shifts."
+      },
+      {
+        "term": "Anthropic AI Model Delay & Voluntary Safety",
+        "category": "fundamental",
+        "bullets": [
+          "Anthropic postponing next large AI model pretraining from December to January, CEO Dario Amodei citing safety considerations",
+          "Mechanism: AI lab slowing capability rollout to pursue interpretability research and safety validation — de-prioritizing speed-to-market over responsible AI development",
+          "Signals broader industry shift: regulatory pressure + reputational risk + genuine safety concerns slowing AI race (vs. prior assumption of continuous acceleration)",
+          "Earnings impact: delayed model = delayed product launch = slower revenue ramp in Q1 2027 for Anthropic; affects venture valuations and downstream AI platform revenue",
+          "Contrasts with market narrative: equity rally predicated on AI earnings acceleration; voluntary delays undermine that thesis even as Treasury yields fall"
+        ],
+        "so_what": "Brief your equity and venture clients that AI lab safety delays are a new risk factor — model lower revenue acceleration for Claude/competitors in early 2027; shifts narrative from pure \"AI is a growth engine\" to \"AI growth tempered by governance/safety friction.\""
+      },
+      {
+        "term": "India GDP Beat & Emerging Market Demand",
+        "category": "macro",
+        "bullets": [
+          "India's Q3 2026 GDP growth beat expectations, consumer spending resilient — signals robust EM demand and reduces recession fears for global multinationals",
+          "Why it matters: US exporters (tech, industrial, healthcare) derive 25-35% of revenues from Asia-Pacific; India strength = earnings tailwind for S&P 500 multinationals",
+          "EM consumer resilience offsets AI industry caution: near-term growth worries tempered by proof that consumption (not capex) is still driving global demand",
+          "Bullish for commodities / cyclicals: India growth supports oil, metals, agricultural prices — benefits energy/materials sectors; negative for bonds (inflation risk remains)",
+          "Policy implication: India's strength reinforces case for \"soft landing\" narrative — not recession, just slower US/China growth, EM resilience supports global earnings"
+        ],
+        "so_what": "Pivot your growth/earnings sales pitch: India and EM consumer strength offsets US regulatory slowdown in semiconductors/AI — tell equity clients to overweight multinationals with India/Asia exposure; hedge against USD strength capping EM asset returns."
+      },
+      {
+        "term": "Bull Flattener Yield Curve Pattern",
+        "category": "rates",
+        "bullets": [
+          "Today's move: both 10Y and 2Y down, but 10Y down MORE (6 bps vs 2 bps) = textbook bull flattener",
+          "Bull flattener signals: investors buying long-duration bonds on growth slowdown fears, NOT anticipating Fed cuts (which would steepen curve via 2Y falling faster)",
+          "2s10s spread likely at 20-25 bps (tightest in months) — historically associated with late-cycle slowdown, not recession yet",
+          "Mechanic: front-end (Fed policy) expectations unchanged, but long-end repricing for slower real growth = higher term premium liquidation + flight-to-quality in long bonds",
+          "Thursday FOMC presser risk: any dovish surprise reverses flattener instantly (2Y plunges, curve steepens) — position duration with awareness of event risk"
+        ],
+        "so_what": "Explain to fixed income clients the difference between this flattener and a recession flattener: today's move is GROWTH caution, not imminent cuts — stay short-duration if you believe Fed holds through 2026; go long-only if FOMC signals policy pivot."
+      },
+      {
+        "term": "Basis Points & Real Rates (Fundamental Concepts)",
+        "category": "fundamental",
+        "bullets": [
+          "1 basis point (bp) = 0.01% yield. Today 10Y down 6 bps = 0.06% decline (4.85% → 4.79% mathematically, but quote is current 4.85%)",
+          "Real rate = nominal yield minus expected inflation. If 10Y at 4.85% and inflation expectations ~2.6%, real rate ~2.25% — restrictive, capping equity multiples",
+          "Real rates rising = tighter financial conditions → lower present value of future corporate earnings → equities repriced lower. This is the mechanism linking rates to stock valuations",
+          "Duration risk: if yields rise 50 bps from here, 10Y bond prices fall ~3.5-4%. 2Y bonds fall <1%. Long-duration = more leverage to rate moves",
+          "Nominal vs. real distinction critical: Fed can hold policy (nominal rates sticky), but real rates rise if inflation falls (tightening without Fed action) or fall if inflation spikes (easy without Fed cuts)"
+        ],
+        "so_what": "Educate clients on real rate math: use it to explain why equities underperformed despite rates falling (real rates staying elevated); model scenarios where inflation surprises up or down to show earnings multiples sensitivity."
+      }
+    ],
+    "narrative": "US equities edged higher (+0.45% S&P 500 to 7316) as Treasury yields fell sharply—10Y UST to 4.85% (-6 bps) and 2Y UST to 4.61% (-2 bps)—forming a bull flattener pattern that signals growth slowdown anxiety rather than Fed pivot. India's GDP beat and resilient global consumer spending support multinationals, but Nvidia's strengthened export controls on AI chips and Anthropic's January pretraining delay inject regulatory friction into the near-term tech earnings narrative, suggesting the market is repricing for slower AI revenue acceleration in early 2027. With real rates sticky at ~2.25% and VIX cooling to 23.81, Thursday's employment data and FOMC presser are pivotal: any dovish surprise will steepen the curve and reignite growth/mega-cap trades, while a hawkish hold keeps long-duration bonds pressured and validates year-end caution."
+  },
+  {
     "date": "2026-11-27",
     "blocks": [
       {
