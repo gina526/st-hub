@@ -1,29 +1,29 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T16:09:30.952Z",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T01:22:09.821Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7316",
-      "change": "33 (+0.45%)",
+      "value": "7329",
+      "change": "46 (+0.63%)",
       "up": true
     },
     {
       "name": "10Y UST",
-      "value": "4.85%",
-      "change": "-6.0 bps",
-      "up": false
+      "value": "4.94%",
+      "change": "N/A bps",
+      "up": true
     },
     {
       "name": "2Y UST",
-      "value": "4.61%",
-      "change": "-2.0 bps",
-      "up": false
+      "value": "4.69%",
+      "change": "N/A bps",
+      "up": true
     },
     {
       "name": "~DXY",
-      "value": "1.0934 EUR/USD",
-      "change": "-0.0033",
+      "value": "N/A",
+      "change": "N/A",
       "up": false
     },
     {
@@ -35,24 +35,24 @@
   ],
   "stories": [
     {
-      "headline": "[2026-11-30] Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+      "headline": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
       "source": "CNBC",
-      "summary": "Nvidia is tightening export controls on AI chips amid regulatory scrutiny, with CEO Jensen Huang addressing Congress on the matter. The move reflects intensifying government oversight of advanced semiconductor technology.",
-      "why_matters": "Export restrictions on leading-edge chips affect Nvidia's growth trajectory and semiconductor sector valuations, with broad implications for US tech leadership.",
+      "summary": "Black Friday sales data suggest robust consumer spending entering the holiday shopping season. Strong retail performance typically signals economic resilience and supports equity valuations.",
+      "why_matters": "Consumer spending strength reduces recession risk and supports corporate earnings forecasts.",
       "tag": "Equities"
     },
     {
-      "headline": "[2026-11-30] Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+      "headline": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
       "source": "CNBC",
-      "summary": "Anthropic is postponing its next large AI model pretraining to January, with CEO Dario Amodei citing safety considerations. The delay signals the company's commitment to cautious AI development practices.",
-      "why_matters": "Delays in AI capability rollouts affect near-term competitive positioning and investor expectations for major AI labs' revenue acceleration.",
+      "summary": "Cybersecurity and semiconductor stocks are experiencing momentum as market interest in tech leadership sectors accelerates. Chip sector strength often leads broader equity rallies.",
+      "why_matters": "Tech sector rotation and semiconductor demand indicators influence S&P 500 earnings growth and sector allocation.",
       "tag": "Equities"
     },
     {
-      "headline": "[2026-11-30] India's GDP growth beats forecasts as consumers keep spending",
+      "headline": "Families divided as Estonia shuts border with Russia",
       "source": "Reuters",
-      "summary": "India's GDP growth exceeded expectations as consumer spending remained resilient, supporting broader economic momentum in the region. This outperformance reflects strong domestic demand dynamics.",
-      "why_matters": "India's growth surprise is bullish for emerging market asset valuations and signals global demand tailwinds that benefit US exporters and multinational earnings.",
+      "summary": "Estonia has closed its border with Russia, creating humanitarian and political tensions in the region. Border closures heighten geopolitical risk and regional instability.",
+      "why_matters": "Escalating Eastern European tensions increase safe-haven demand for US Treasuries and volatility hedges.",
       "tag": "Macro"
     }
   ],
@@ -61,26 +61,26 @@
       "day": "Thu",
       "event": "Employment Situation",
       "importance": "high",
-      "note": "November jobs data is critical for Fed rate expectations and will guide Q4 market positioning ahead of potential year-end volatility."
+      "note": "Jobs report is the most market-critical data point; impacts Fed policy outlook and bond yields."
     },
     {
       "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "FOMC communications will set the tone for monetary policy direction and directly impact Treasury yields and equity valuations."
+      "note": "Federal Reserve communications drive interest rate expectations and equity valuation multiples."
     },
     {
       "day": "Thu",
       "event": "Economic Policy Uncertainty",
       "importance": "medium",
-      "note": "EPU index will gauge market-relevant policy headwinds entering the final month of 2026."
+      "note": "Policy uncertainty index influences risk appetite and volatility pricing."
     }
   ],
   "concept": {
-    "title": "AI Regulation & Semiconductor Nationalism",
-    "one_liner": "Export controls on AI chips and voluntary AI safety delays reflect shifting geopolitical priorities over growth.",
-    "explanation": "Nvidia's strengthened export controls and Anthropic's pretraining delay both signal government pressure and industry caution around AI development. These moves prioritize national security and safety over speed-to-market, raising costs for US tech leadership and potentially slowing near-term earnings growth. This regulatory tightening contrasts with equity strength (+0.45% S&P) but aligns with falling Treasury yields (10Y down 6 bps), suggesting bond markets are pricing slower growth ahead.",
-    "market_link": "Semiconductor and AI valuations may face headwinds if regulatory friction delays revenue expansion, though long-term strategic advantage could justify premium multiples."
+    "title": "Safe-Haven Rotation Amid Geopolitical Friction",
+    "one_liner": "Rising Estonia-Russia tensions collide with strong US consumer data, creating a mixed risk backdrop.",
+    "explanation": "VIX declining 2.99 points to 23.81 and equities up 0.63% reflect risk-on sentiment from Black Friday strength, yet Baltic geopolitical escalation and Russian cargo incidents signal renewed tail risks. The 10Y Treasury steady at 4.94% suggests investors are balancing growth optimism against duration insurance, with Thursday's Employment Situation and FOMC release likely to crystallize the Fed's inflation and rate-cut trajectory.",
+    "market_link": "Geopolitical shocks typically spike VIX and steepen yield curves; strong jobs data would reinforce higher-for-longer rates narrative."
   },
-  "narrative": "US equities edged higher as Treasury yields fell sharply (10Y -6 bps), while VIX cooled (-2.99), suggesting risk-on sentiment tempered by growth concerns. India's GDP beat and resilient consumer spending globally are countered by AI industry self-regulation and export controls tightening, signaling a shift toward caution over acceleration into year-end."
+  "narrative": "US equities gained 0.63% with VIX declining as Black Friday retail strength signals robust holiday demand, offsetting geopolitical headwinds from Estonia–Russia border closure and regional instability. Treasury yields hold steady with 10Y at 4.94%, positioning markets ahead of Thursday's critical employment and FOMC data releases."
 }
