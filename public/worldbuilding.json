@@ -1,5 +1,141 @@
 [
   {
+    "date": "2026-12-01",
+    "blocks": [
+      {
+        "term": "S&P 500 (7329, +46 or +0.63%)",
+        "category": "equities",
+        "bullets": [
+          "Up 0.63% today on Black Friday retail strength signaling robust holiday consumer demand and earnings resilience",
+          "Reflects risk-on sentiment: retail strength reduces recession probability, supports forward P/E multiples",
+          "Semiconductor and cybersecurity stocks leading the rally — tech sector rotation into defensible growth narratives",
+          "Equity valuation sensitive to Thursday's Employment Situation and FOMC release; strong jobs data could reinforce higher-for-longer rates, capping upside",
+          "Consumer spending durability is key S&T pitch: if jobs hold and holiday sales remain strong, equity risk premium compresses despite elevated rate backdrop",
+          "Geopolitical tensions (Estonia-Russia) have NOT dented equities yet, but tail risk remains; VIX decline suggests market pricing low near-term escalation probability"
+        ],
+        "so_what": "Equities sales desk uses Black Friday data as proof point for client calls: 'Consumer is funding this rally, not Fed cuts.' Thursday jobs number is your key event risk — strong print = rates stay higher = you're selling equities on valuation, not growth."
+      },
+      {
+        "term": "10-Year US Treasury Yield (4.94%, unchanged)",
+        "category": "rates",
+        "bullets": [
+          "10Y at 4.94% holds steady despite geopolitical shock (Estonia-Russia border closure), suggesting limited flight-to-safety demand yet",
+          "10Y represents long-duration growth and inflation expectations, NOT pure Fed policy (2Y is Fed-sensitive); steady 10Y despite safe-haven event implies market still pricing terminal rate durability",
+          "Steepness relative to 2Y (25 bps spread: 4.94% - 4.69%) is normal slope; not inverted, not steep — reflects balanced growth/inflation view",
+          "If Thursday's jobs beat expectations → 10Y likely rises further (bear steepener: both yields up, 10Y up more as long-end reprices higher real rates)",
+          "10Y directly impacts equity valuations: each 25 bps rise in 10Y reduces present value of far-out cash flows ~100-150 bps for high-growth tech stocks",
+          "Safe-haven thesis would push 10Y down (bull flattener); current stability suggests geopolitical risk NOT yet triggering capital flight into duration"
+        ],
+        "so_what": "Fixed income sales: 10Y at 4.94% is your benchmark for duration hedging and curve positioning. If client is long equities, they're implicitly short duration — recommend 10Y puts or TLT shorts to hedge. Thursday employment data is your event catalyst."
+      },
+      {
+        "term": "2-Year US Treasury Yield (4.69%, unchanged)",
+        "category": "rates",
+        "bullets": [
+          "2Y at 4.69% is the Fed policy barometer; unchanged today means zero repricing of rate cut expectations from geopolitical news",
+          "2Y-10Y spread = 25 bps (4.94% - 4.69%), normal positive slope; no inversion signal, no flattening from risk-off",
+          "Fed holds/hikes bias is priced in: if markets expected near-term cuts from safe-haven demand, 2Y would have dropped 10-15 bps intraday",
+          "Thursday FOMC release and Employment data are THE 2Y catalysts; hawkish forward guidance = 2Y up (bear flattener: both yields up, 2Y rises more as cut expectations fade)",
+          "Current 2Y level (4.69%) implies Fed stays at or near terminal rate through H1 2027; equity and credit strategists use this as the 'policy floor' for discounting models",
+          "2Y volatility is highest among Treasury tenors on FOMC days; options traders price 10+ bps daily moves as normal for Thursday release"
+        ],
+        "so_what": "Rates trading desk: 2Y is your Fed policy play. Long 2Y (buy yields down) if you think jobs miss and cuts materialize; short 2Y (sell yields up) if you think strong print keeps Fed hawkish. Thursday is make-or-break — set your stops at ±15 bps from 4.69%."
+      },
+      {
+        "term": "VIX (23.81, -2.99 intraday decline)",
+        "category": "volatility",
+        "bullets": [
+          "VIX at 23.81 is in normal uncertainty range (15-25); down 2.99 points reflects risk-on equity rally and muted geopolitical spillover to options markets",
+          "Decline despite Estonia-Russia border closure suggests market is pricing escalation as regional (not systemic) and not immediately destabilizing for US equities",
+          "VIX in mid-20s = investors still comfortable buying dips but hedging elevated tail risks; not complacent (<15) but not panicked (>30)",
+          "Thursday's FOMC and jobs data could spike VIX 3-5 points (to 27-29) if data surprises hawkish or geopolitical news deteriorates — currently priced for modest uncertainty",
+          "Options sales desk uses VIX at 23.81 to recommend defined-risk structures (put spreads, call spreads, collars) over outright long puts; volatility is expensive enough to justify premium-selling strategies",
+          "Mean reversion dynamic: if VIX spikes to 28+ on news, it typically falls back toward 20-22 within 2-3 trading sessions unless structural shock (financial crisis, credit event) emerges"
+        ],
+        "so_what": "Volatility desk: VIX at 23.81 is a SELL signal for vol — recommend clients sell straddles, iron condors, or ratio call spreads if they think markets chop sideways into Thursday. If geopolitical risk escalates, VIX compression disappears fast; buy vol if Estonia situation deteriorates."
+      },
+      {
+        "term": "DXY / EUR-USD (N/A data, inferred from macro backdrop)",
+        "category": "fx",
+        "bullets": [
+          "DXY data missing from brief, but macro context (steady Treasuries, US equity strength, geopolitical risk-off) suggests USD holding firm or strengthening",
+          "EUR-USD typically weakens when: (a) ECB is dovish vs hawkish Fed, (b) Europe faces geopolitical shock (Baltic tensions), (c) risk-off (USD safe haven)",
+          "Estonia-Russia border closure impacts EUR directly: European growth concern + capital flight to USD → EUR/USD likely lower (DXY higher) if trend develops",
+          "Strong USD headwind for US multinational earnings (foreign revenue converts to fewer dollars), but supports commodities traders (USD strength = lower commodity demand from price-sensitive EM buyers)",
+          "Thursday FOMC guidance on relative Fed hawkishness vs ECB will drive DXY; if Fed signals no cuts, USD likely extends strength vs EUR",
+          "Geopolitical de-escalation would reverse USD rally (EUR/USD up, DXY down) faster than data-driven moves; watch Baltic headlines as much as economic calendar"
+        ],
+        "so_what": "FX sales desk: recommend long USD (short EUR/USD) on (1) relative Fed hawkishness vs ECB, (2) European geopolitical risk spread. Use Thursday FOMC as event hedge; if Fed signals rates stay higher, USD strength re-accelerates. Monitor Estonia-Russia updates for tactical entries."
+      },
+      {
+        "term": "Geopolitical Risk-On / Safe-Haven Rotation Mechanism",
+        "category": "macro",
+        "bullets": [
+          "Estonia-Russia border closure is catalyst for safe-haven rotation: (1) escalation → capital flight to USD and long-dated Treasuries, (2) risk-off → equities fall, credit spreads widen, VIX spikes",
+          "Current market response (VIX -2.99, 10Y flat, equities +0.63%) = asymmetric: retail strength (risk-on) is OVERWHELMING geopolitical shock (risk-off) — investors betting escalation stays regional",
+          "Safe-haven would manifest as: 10Y yields DOWN (flight to duration, inflation expectations reset lower), USD UP (haven demand), equities DOWN, gold UP, credit spreads WIDEN — OPPOSITE of today's moves",
+          "If Estonia situation deteriorates (Russian military posturing, NATO article 5 triggers), entire market regime flips: bonds rally (yields fall), equities crash, VIX explodes to 35+, USD strength accelerates",
+          "Timing risk: Thursday's Employment data could collide with geopolitical headline; jobs beat + geopolitical shock = ambiguous (data pushes rates up, geopolitics push rates down) → highest volatility scenario",
+          "Market is treating geopolitical risk as 'tail hedging' cost, not central scenario; cheap insurance hypothesis explains VIX stability despite headline risk"
+        ],
+        "so_what": "Macro/cross-asset sales: frame Thursday as a TWO-DRIVER day: (1) jobs/FOMC = rates direction, (2) geopolitics = safe-haven flip. Script client call: 'If jobs beat AND geopolitical calm holds, risk-on continues (buy dips, sell Treasuries). If jobs beat BUT Estonia escalates, we get a shock — that's YOUR hedge trade right now.'"
+      },
+      {
+        "term": "Black Friday Retail Strength & Consumer Durability Signal",
+        "category": "fundamental",
+        "bullets": [
+          "Black Friday data point (from CNBC story) = early proxy for Q4 holiday consumer spending, most reliable earnings-driver for retail, discretionary, and broad equity valuations",
+          "Strong retail = recession risk DOWN (consumer has income, confidence, credit), corporate earnings forecasts UP → justifies current P/E multiples even with rates at 4.69-4.94%",
+          "Consumer spending = 70% of US GDP; if Black Friday holds through December, Q4 earnings season estimates stay resilient → S&P 500 buyback support + modest earnings growth can offset rate headwinds",
+          "Risk: Black Friday strength is a LAGGING indicator of consumer health; it doesn't predict January/February employment data or credit card delinquency cycles — Thursday jobs report is THE forward test",
+          "If Thursday employment MISSES but Black Friday was strong = contradiction → suggests consumer spending ahead of earnings cliff (consumers pulling forward demand, income deteriorating) → tactical equity sell signal",
+          "Retail sales are priced into current 7329 S&P 500 level; beats the consensus, but not a surprise — expect muted reaction to individual store results; macro data (jobs, Fed) is the marginal mover"
+        ],
+        "so_what": "Equity research / sales: use Black Friday as your 'consumer resilience' talking point for clients nervous about rate impact. But add caveat: 'Strong retail doesn't survive bad jobs data.' Tell clients Thursday employment print is the TEST — if it's soft, holiday sales thesis breaks, and equities re-price down 3-5% (rates fall but earnings miss more)."
+      },
+      {
+        "term": "Semiconductor & Cybersecurity Sector Rotation (Tech Leadership)",
+        "category": "equities",
+        "bullets": [
+          "Chip and cybersecurity stocks rallying (from CNBC story) reflects two underlying themes: (1) AI capex cycle durability (chips needed for data center build), (2) escalating geopolitical/cyber warfare risk (cybersecurity demand)",
+          "Semiconductor strength is 'carry-on' from 2024-2025 mega-cap AI rally; not new demand, but sustained supply-chain tightness + geopolitical de-risking of Taiwan-China (less imminent war premium) = chip valuations stable-to-up",
+          "Cybersecurity spike is DIRECTLY tied to Estonia-Russia news cycle: border tensions → renewed focus on Russian cyber attacks, NATO defensive posture → government + enterprise cyber budgets increase",
+          "Tech sector is HIGHEST duration: if Thursday jobs beat → 10Y rises, all growth stocks compress, chips hit harder than energy/financials; sector rotation risk is NOT priced in today's small +0.63% rally",
+          "Semiconductor export controls (US → China) remain a structural headwind despite recent rally; geopolitical de-escalation with China (not Russia) would actually be bearish for US chip stocks (less government subsidy rationale)",
+          "Cybersecurity is defensive play within growth: high margins, recurring revenue, essential capex — holds up better in rate shock than pure hardware plays; a 'barbell' trade vs broad tech"
+        ],
+        "so_what": "Sector strategist / tech equity sales: sell chips on Thursday if jobs beat (duration unwind). But BUY cybersecurity on geopolitical escalation risk — it's a hedge-play upgrade. Pitch: 'Chips are cyclical on rates; cyber is cyclical on risk. Own cyber if you think Estonia headlines persist.'"
+      },
+      {
+        "term": "Fed Policy Path & Thursday FOMC Event Risk (Employment + Press Release)",
+        "category": "rates",
+        "bullets": [
+          "Thursday brings BOTH Employment Situation report AND FOMC Press Release — typically staggered, but same-day concentration = highest single-day volatility for rates, equities, FX",
+          "Employment data is priced first (~8:30am ET); FOMC release comes later (~2pm ET); if jobs BEAT consensus, 2Y UST yields likely rise 10-15 bps intraday, then FOMC guidance determines follow-through",
+          "Current market pricing (2Y at 4.69%, 10Y at 4.94%) implies zero cuts expected through Q1 2027; hawkish FOMC forward guidance (hold/hike language, no cut signal) = baseline; dovish surprise (pivot to cuts) is downside risk to yields",
+          "If Employment MISSES (layoffs, wage growth slows) → 2Y down 15-20 bps, 10Y down 5-10 bps (bull flattener: both down, 2Y down more) → equities initially rally (+2% intraday) on soft-landing pivot, but then sell off (-1% by close) as earnings growth concerns dominate",
+          "Fed's inflation narrative is key: if PCE/core PCE data released earlier this week showed re-acceleration, FOMC likely stays hawkish; if inflation stable/falling, door opens for first cut signal in December/January",
+          "Options market is pricing ±15 bps moves in 2Y and ±10 bps in 10Y as 1-sigma events; moves >20 bps trigger stop-losses and volatility cascade (VIX to 28+)"
+        ],
+        "so_what": "Trading desk (rates/equities): Thursday is SQUEEZE day — set your stops tight, position small. If jobs BEAT + FOMC HAWKISH = sell equities, sell Treasuries (bear flattener, risk-off). If jobs MISS + FOMC DOVISH = buy Treasuries, buy equities (but cautiously — earnings may disappoint). Straddle the event if you lack conviction."
+      },
+      {
+        "term": "Basis Points (bps) & Yield-Price Relationship (Fundamental Mechanism)",
+        "category": "fundamental",
+        "bullets": [
+          "1 basis point (bps) = 0.01% yield change; 100 bps = 1% = 100 percentage points. Example: 10Y at 4.94% can also be quoted as '494 bps'",
+          "Bond prices and yields move INVERSELY: if 10Y rises from 4.94% to 5.19% (+25 bps), existing 10Y bond holders lose ~2.5% mark-to-market value (duration effect); longer maturity = bigger price hit",
+          "Duration approximation: each 1% (100 bps) move in yield ≈ 1% price move per year of duration. 10Y Treasury has ~9 years duration; +25 bps yield move = ~2.3% price loss",
+          "Fed rate cuts lower discount rate → future cash flows worth MORE → bond prices up, yields DOWN. Fed rate hikes do the opposite → bond prices down, yields UP",
+          "Current 2s10s spread of 25 bps (normal positive) means 10Y yields 25 bps MORE than 2Y; if Fed cuts 25 bps, entire curve shifts down ~25 bps (parallel), spread stays same; if only 2Y yields fall (flattening), spread narrows",
+          "Trader rule of thumb: 10 bps yield move in 10Y = ~$100 P&L per $1M notional held; if you're long $100M bonds and yields rise 25 bps, you lose $2.5M instantly (before any recovery)"
+        ],
+        "so_what": "Client education / analyst: when you tell a client 'rates could rise 25 bps on Thursday,' translate it: 'Your $10M long bond position loses ~$230K if yields go to 5.19%.' Clients understand PnL, not basis points. This framing sells hedging strategies (put spreads on TLT, short 10Y futures)."
+      }
+    ],
+    "narrative": "US equities gained 0.63% on Black Friday retail strength signaling robust holiday consumer demand, offsetting near-term geopolitical headwinds from Estonia–Russia border tensions. Treasury yields held steady (10Y at 4.94%, 2Y at 4.69%, 25 bps spread), suggesting markets are pricing escalation as regional rather than systemic, while semiconductor and cybersecurity stocks led the rally on sustained AI capex and elevated cyber-defense demand. VIX declined 2.99 points to 23.81, reflecting risk-on sentiment, but Thursday's Employment Situation and FOMC release represent critical event risk — a jobs beat could push 2Y and 10Y yields higher (bear steepener), capping equity upside despite consumer durability, while geopolitical deterioration would trigger the opposite (safe-haven rotation, bonds up, equities down)."
+  },
+  {
     "date": "2026-11-30",
     "blocks": [
       {
