@@ -1,5 +1,131 @@
 [
   {
+    "date": "2026-12-02",
+    "blocks": [
+      {
+        "term": "10-Year US Treasury Yield (10Y UST)",
+        "category": "rates",
+        "bullets": [
+          "10Y at 4.93%, down 1 bps today — reflects long-duration growth and inflation expectations, not pure Fed policy",
+          "10Y decline amid S&P 500 +0.84% signals market front-running dovish surprise or payroll miss on Friday",
+          "10Y down 1 bp while 2Y up 5 bps = steepening 2s10s spread, typical of growth uncertainty (not Fed hiking cycle)",
+          "10Y duration exposure: every 1 bps decline = ~$100M gain per $1B duration-weighted bond portfolio",
+          "10Y term premium (cushion above expected short-rate path) is embedded here — if geopolitical risk (chip bifurcation, North Korea) persists, term premium widens and 10Y stays sticky even if Fed cuts"
+        ],
+        "so_what": "On a rates desk or as a salesperson, the 10Y decline into Friday's employment data is your hedging opportunity — clients hedging long equity positions are willing to pay for duration if payroll disappoints; traders are positioning for a potential rate cut in December FOMC."
+      },
+      {
+        "term": "2-Year US Treasury Yield (2Y UST)",
+        "category": "rates",
+        "bullets": [
+          "2Y at 4.74%, up 5 bps today — most sensitive Fed policy indicator; this rise signals hawkish holdback despite growth concern",
+          "2Y-10Y spread now steepening: 2Y +5 bps vs 10Y -1 bp = market pricing mixed signals (Fed holds rates, but long-end growth fears persist)",
+          "2Y embedded Fed expectation: if Friday employment is weak, 2Y should fall sharply (repricing December cut odds); if strong, 2Y could rise further (hawkish confirmation)",
+          "2Y up 5 bps is atypical for a 'dovish surprise' narrative — suggests some part of market still pricing Fed resilience on inflation/labor",
+          "Real 2Y rate (nominal minus breakeven inflation) now tighter = financial conditions tightening = growth drag on small-cap, rate-sensitive equities"
+        ],
+        "so_what": "2Y is your Fed bet dial — if you're running a client call on rate expectations, the +5 bps move TODAY is evidence of Fed toughness, not an imminent cut signal; Friday's Employment Situation will likely reset this if misses consensus (target: watch for <100k payroll print as dovish trigger)."
+      },
+      {
+        "term": "US Dollar Index (DXY) & EUR/USD",
+        "category": "fx",
+        "bullets": [
+          "DXY at 1.0856, down 0.0025 (-23 pips) today; EUR/USD rose ~25 pips (EUR/USD move is inverse to DXY because EUR is ~57% weight in index)",
+          "USD weakness today despite S&P 500 +0.84% = unwind of safe-haven logic; growth optimism outweighs risk-off flow",
+          "USD weakness headwind for US multinationals (Nvidia, Apple, Microsoft: foreign earnings revalued lower when USD weakens) but tailwind for EM borrowers with USD debt",
+          "Geopolitical bifurcation story: if China chip sanctions tighten, US dollar should strengthen (US tech defensive moat = capital flows to US); instead, today's USD decline suggests markets pricing near-term resolution risk or growth slowdown overrides geopolitical premium",
+          "DXY <1.0856 near multi-month lows; break below 1.0800 opens weakness toward 1.0700 (would signal Fed dovish pivot or risk-on sustained)"
+        ],
+        "so_what": "FX sales desk: USD weakness is a client conversation starter — multinationals are still long exposure to foreign growth (call your Japan/EU equity clients: Buffett's Japan bet validates this thesis); simultaneously, EM credit clients should be on alert if USD rally reaccelerates (debt servicing cost spikes)."
+      },
+      {
+        "term": "S&P 500 Equity Index",
+        "category": "equities",
+        "bullets": [
+          "S&P 500 at 7391, +61 pts (+0.84%) — strength despite Nvidia chip diversion scandal signals mega-cap tech (NVDA, MSFT, TSLA) is pricing in regulatory moat protection",
+          "Rally on geopolitical headwind (Nvidia admission, North Korea-China alignment) = market believes US export controls create competitive advantage for US-domiciled semiconductor firms (NVDA domestic capex, reduced competition from Chinese rivals)",
+          "Buffett Japan triumph story ($20B gain) circulating today may signal institutional shift toward patient capital in undervalued developed markets (rotation headwind for mega-cap US growth, tailwind for Japan/EU value)",
+          "S&P 500 at record levels but VIX still at 21.96 (not complacent <15) = market hedging Friday event risk (Employment + FOMC); upside on payroll beat, downside on big miss",
+          "Tech-heavy index most rate-sensitive: 10Y down 1 bp is structural tailwind for high-multiple growth (NVIDIA P/E multiple compression risk removed if rates stabilize)"
+        ],
+        "so_what": "Equities sales: today's rally is narrow (mega-cap tech defensive positioning + regulatory moat narrative); pitch small-cap and EM exposure to clients as contrarian value and Friday's employment data as re-rating trigger; hedge ratios higher into FOMC."
+      },
+      {
+        "term": "VIX (Cboe Volatility Index)",
+        "category": "volatility",
+        "bullets": [
+          "VIX at 21.96, down 1.85 points — compression despite geopolitical events (chip sanctions, North Korea) = markets pricing Friday event as catalyst, not current crisis",
+          "VIX in 'normal uncertainty' zone (15-25 range); below this would trigger 'complacency' (20% drop in IV would make out-of-the-money puts very cheap relative to realized vol)",
+          "VIX decline coexists with S&P 500 +0.84% = typical risk-on; if Friday employment misses badly, VIX should spike to 25-28 range (repricing downside rate cut odds as 'financial condition tightening relief')",
+          "Current VIX = market is NOT hedging; puts are relatively cheap; risk/reward for outright puts improving into Friday if employment beat (puts expire worthless, premium collected)",
+          "Mean reversion: if VIX spikes Friday on employment data, fade = reversion trade (VIX >25 historically reverts toward 18-20 within 1 week if no structural shock follows)"
+        ],
+        "so_what": "Volatility desk: sell premium into Friday if confident in payroll beat (collect theta), or run a put spread (long 4000 strike, short 3900 strike) if bearish but want capped risk; VIX compression is your opportunity to hedge cheaply for clients."
+      },
+      {
+        "term": "Export Controls & Semiconductor Bifurcation",
+        "category": "macro",
+        "bullets": [
+          "Nvidia CEO admitted chip diversion to China = enforcement gap in US export controls; raises questions on how many other US chipmakers (AMD, Qualcomm, Broadcom) are skirting restrictions",
+          "Bifurcation mechanism: US restricts advanced chip exports to China → Chinese firms forced to use older/slower chips (or buy on grey market) → less efficient, higher cost for Chinese AI, cloud (reduces competitive threat to US mega-cap tech)",
+          "Paradox: bifurcation should boost USD (capital flows to US tech defensive names), but today's USD weakness (-23 pips) suggests market doubts enforcement or fears Chinese retaliation (IP theft, rare earth embargoes)",
+          "Semiconductor sub-index rotation risk: if enforcement tightens further, NVDA valuation upside (less China competition), but CapEx guidance could fall (fewer export-channel revenue); near-term volatility in semi earnings",
+          "Trump continuity: Biden-Trump tech policy alignment on China suggests bifurcation persists through 2028; for multinational tech revenue forecasting, model 15-25% permanent China revenue haircut vs. pre-2023 baseline"
+        ],
+        "so_what": "Equity research / sector sales: bifurcation is a 'tail risk disguised as valuation support' — NVDA and ARM Holdings benefit defensively, but supply-chain diversification costs CapEx; short-form narrative: 'US tech gets moat, but pays for it in capex/margin.'"
+      },
+      {
+        "term": "2-Year 10-Year Curve Steepening & Fed Policy Uncertainty",
+        "category": "rates",
+        "bullets": [
+          "Curve steepened today: 2Y +5 bps, 10Y -1 bp = spread widening; classic 'bull steepener' (both yields fall, 2Y falls less = growth concern + Fed cutting soon)",
+          "Friday Employment Situation is the trigger: if payroll <100k, markets reprice December FOMC cut odds from ~25% to ~65-75% (2Y should fall 5-10 bps), 10Y could rise 2-3 bps on 'soft landing' logic",
+          "Steepening is NOT a bull signal if it's driven by growth fear; it means: earnings recession risk → equities downside despite falling rates (rate cuts DON'T help if EPS falls)",
+          "FOMC Press Release Friday will confirm terminal rate level; if hawkish ('pausing cuts'), expect bear flattener (2Y up, 10Y up more) and equity downside; dovish = curve stays steep, equities volatile",
+          "Economic Policy Uncertainty (medium importance Friday) = geopolitical premium on curve; if China tensions de-escalate, term premium compresses and 10Y falls further (steepens more)"
+        ],
+        "so_what": "Fixed income trader: set up two plays — (1) bullet position in 2Y/5Y if betting payroll miss (collect curve flattening from 2Y cut repricing), (2) long duration if earnings recession narrative accelerates post-FOMC (10Y could spike on 'growth cliff' realization)."
+      },
+      {
+        "term": "Real Rates & Financial Conditions Tightening",
+        "category": "fundamental",
+        "bullets": [
+          "Real rate = nominal yield minus inflation expectation; 2Y at 4.74% with ~2.5% expected inflation = ~2.24% real 2Y (tighter than pre-2024, not looser as markets assume)",
+          "Real rate tightening = financial conditions index rises (credit harder to access, equities less attractive) even if nominal rates stable; hurts high-beta growth, startups, CapEx-heavy industrials",
+          "Financial conditions tightening mechanism: real rates up → discount rate for future earnings rises → P/E multiple contracts → stock price falls even if earnings stable (growth stocks hit hardest due to long duration)",
+          "Friday's employment data will reset real rate expectations: weak payroll → Fed cuts → real rates fall → financial conditions ease → growth rally; strong payroll → real rates rise → growth headwind",
+          "Current regime: real rates sticky despite nominal yield volatility = Fed not cutting as fast as market hoped; explains why S&P 500 at highs but concentration in mega-cap only (small-cap real rate sensitive)"
+        ],
+        "so_what": "Sales pitching to allocators: 'Real rates tightening is your recession risk indicator' — if real 2Y stays >2%, small-cap/EM distress likely; use Friday's data to repricing client risk premiums; hedge by overweighting long-duration value (Buffett thesis) if real rates fall."
+      },
+      {
+        "term": "Geopolitical Risk Premium (North Korea-China Alignment & Chip Sanctions)",
+        "category": "macro",
+        "bullets": [
+          "North Korea-China alignment (mentioned in brief) = increased risk of coordinated tech/supply chain aggression against US; raises probability of US broadening chip export controls to allies (ASML lithography, Japan rare earth)",
+          "Risk premium mechanism: when geopolitical risk rises, investors demand higher yields on assets exposed to disruption (US Treasuries get flight-to-safety bid, term premium widens) AND corporate spreads widen (IG/HY bifurcation on China exposure)",
+          "Today's geopolitical premium is EMBEDDED in Nvidia story: diversion scandal reduces premium (market learns enforcement gaps → less catastrophic risk), so 10Y falls 1 bp despite hawkish undertone",
+          "If North Korea escalates (missile test, cyber attack on US finance), risk premium explodes: VIX >30, credit spreads +50-100 bps, long bonds rally (10Y could fall 50+ bps in day), equities sharply down",
+          "Timing: Friday Economic Policy Uncertainty indicator will telegraph geopolitical re-escalation risk; monitor for hawkish tone on China in FOMC minutes (would signal term premium persists)"
+        ],
+        "so_what": "Credit desk / macro strategist: geopolitical premium is priced at ~20-30 bps in current 10Y carry — if de-escalates over next 2 weeks, 10Y richens (falls) and credit spreads tighten (HY +30-50 bps tightening possible); hedge by shortening duration tactically."
+      },
+      {
+        "term": "Basis of Today's Narrative: Growth Optimism vs. Policy Uncertainty",
+        "category": "fundamental",
+        "bullets": [
+          "Market narrative TODAY: S&P 500 +0.84% = growth optimism (Buffett Japan trade validates patient capital, tech export moat storyline bullish), BUT 2Y-10Y steepening + 10Y decline = Fed policy uncertainty NOT growth confidence",
+          "Contradiction resolution: market is HEDGED — long equities (growth case), short duration via steepening (betting Fed cuts next week if payroll weak), short USD (risk-on positioning). Three-way hedge confuses causal reading.",
+          "Friday's Employment Situation resolves: if payroll >150k, unwind the hedge (equities sell off, curve bear-flattens, USD rallies); if <100k, hedge pays (equities stable/down small, curve steepens more, USD falls)",
+          "FOMC Press Release then resets term premium for 2027: hawkish → bonds sell off, real rates up, equities correct; dovish → bonds rally, equities grind higher",
+          "Current VIX at 21.96 = appropriate for 'event risk + no catalyst realized yet' — not complacency, not panic; means client hedging is active, premium expensive, but outliers (gamma, vanna) are cheap"
+        ],
+        "so_what": "Macro strategist / portfolio manager: position sizing matters this week — reduce core conviction (long tech/equities) by 10-15%, increase hedge ratio (long puts, short duration), because Friday removes optionality (either payroll surprise + cuts + curve steepens OR strong payroll + no cuts + curve flattens + equities correct)."
+      }
+    ],
+    "narrative": "US equities gained 0.84% on 2026-12-02 as growth optimism on Buffett's Japan triumph and US tech export-control moats offset Nvidia's chip diversion scandal, while the 2Y-10Y spread steepened 6 bps (2Y +5, 10Y -1), signaling market uncertainty about the Fed's December FOMC decision relative to Friday's Employment Situation. USD weakened 23 pips (DXY to 1.0856), suggesting risk-on sentiment trumps geopolitical bifurcation fears, though real rates remain sticky at ~2.24% (2Y at 4.74% minus ~2.5% inflation expectation), keeping financial conditions tight for growth equities and small-caps. VIX compression to 21.96 (-1.85) reflects event-driven hedging (puts expensive but appropriately priced), not complacency—the market is essentially running a three-way hedge into Friday: long equities, long duration (betting on payroll miss + cut repricing), and short dollar (risk-on carry). If Employment Situation misses (<100k), the 2Y could fall 5-10 bps and 10Y could spike 2-3 bps on 'soft landing' logic, flattening curve and extending equity rally; if strong (>150k), the hedge unwinds violently—curve bear-flattens, real rates rise, and equities correct."
+  },
+  {
     "date": "2026-12-01",
     "blocks": [
       {
