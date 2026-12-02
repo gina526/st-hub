@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T01:22:09.821Z",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T10:20:41.121Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7329",
-      "change": "46 (+0.63%)",
+      "value": "7391",
+      "change": "+61 (0.84%)",
       "up": true
     },
     {
       "name": "10Y UST",
-      "value": "4.94%",
-      "change": "N/A bps",
-      "up": true
+      "value": "4.93%",
+      "change": "-1.0 bps",
+      "up": false
     },
     {
       "name": "2Y UST",
-      "value": "4.69%",
-      "change": "N/A bps",
+      "value": "4.74%",
+      "change": "+5.0 bps",
       "up": true
     },
     {
       "name": "~DXY",
-      "value": "N/A",
-      "change": "N/A",
+      "value": "1.0856",
+      "change": "-0.0025",
       "up": false
     },
     {
       "name": "VIX",
-      "value": "23.81",
-      "change": "-2.99",
+      "value": "21.96",
+      "change": "-1.85",
       "up": false
     }
   ],
   "stories": [
     {
-      "headline": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+      "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
       "source": "CNBC",
-      "summary": "Black Friday sales data suggest robust consumer spending entering the holiday shopping season. Strong retail performance typically signals economic resilience and supports equity valuations.",
-      "why_matters": "Consumer spending strength reduces recession risk and supports corporate earnings forecasts.",
+      "summary": "Nvidia's CEO acknowledged that company chips were diverted to China, raising concerns about export control compliance and national security in semiconductor supply chains. This disclosure comes amid ongoing scrutiny of tech sector compliance with US China trade restrictions.",
+      "why_matters": "Critical to US-China tech competition and semiconductor export policy, directly impacting Nvidia valuations and broader semiconductor sector risk.",
       "tag": "Equities"
     },
     {
-      "headline": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
+      "headline": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
       "source": "CNBC",
-      "summary": "Cybersecurity and semiconductor stocks are experiencing momentum as market interest in tech leadership sectors accelerates. Chip sector strength often leads broader equity rallies.",
-      "why_matters": "Tech sector rotation and semiconductor demand indicators influence S&P 500 earnings growth and sector allocation.",
+      "summary": "Warren Buffett's long-standing investment thesis in Japan has generated approximately $20 billion in gains, validating his contrarian positioning when market sentiment was negative. The success underscores the value of patient capital in undervalued markets.",
+      "why_matters": "Demonstrates macro asset allocation discipline and influences positioning in developed market equities and currency carry trades.",
       "tag": "Equities"
     },
     {
-      "headline": "Families divided as Estonia shuts border with Russia",
+      "headline": "For King Dollar, big tech is friend, and foe",
       "source": "Reuters",
-      "summary": "Estonia has closed its border with Russia, creating humanitarian and political tensions in the region. Border closures heighten geopolitical risk and regional instability.",
-      "why_matters": "Escalating Eastern European tensions increase safe-haven demand for US Treasuries and volatility hedges.",
-      "tag": "Macro"
+      "summary": "The strength of the US dollar is influenced by contradictory forces from the technology sector, which benefits from dollar strength yet faces headwinds from Chinese competition and export restrictions. This dynamic creates complexity in interpreting FX moves and equity sector rotation.",
+      "why_matters": "Directly relevant to today's USD weakness (EUR/USD +0.0025) and the inverse relationship between DXY and tech earnings expectations.",
+      "tag": "FX"
     }
   ],
   "calendar": [
     {
-      "day": "Thu",
+      "day": "Fri",
       "event": "Employment Situation",
       "importance": "high",
-      "note": "Jobs report is the most market-critical data point; impacts Fed policy outlook and bond yields."
+      "note": "Critical for Fed policy trajectory; will inform December FOMC decision and reshape 2Y/10Y spread expectations."
     },
     {
-      "day": "Thu",
+      "day": "Fri",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Federal Reserve communications drive interest rate expectations and equity valuation multiples."
+      "note": "Central to rate expectations and VIX compression; market is pricing in final 2026 policy guidance."
     },
     {
-      "day": "Thu",
+      "day": "Fri",
       "event": "Economic Policy Uncertainty",
       "importance": "medium",
-      "note": "Policy uncertainty index influences risk appetite and volatility pricing."
+      "note": "Reflects geopolitical risk (China chip sanctions, North Korea developments) and feeds into volatility pricing."
     }
   ],
   "concept": {
-    "title": "Safe-Haven Rotation Amid Geopolitical Friction",
-    "one_liner": "Rising Estonia-Russia tensions collide with strong US consumer data, creating a mixed risk backdrop.",
-    "explanation": "VIX declining 2.99 points to 23.81 and equities up 0.63% reflect risk-on sentiment from Black Friday strength, yet Baltic geopolitical escalation and Russian cargo incidents signal renewed tail risks. The 10Y Treasury steady at 4.94% suggests investors are balancing growth optimism against duration insurance, with Thursday's Employment Situation and FOMC release likely to crystallize the Fed's inflation and rate-cut trajectory.",
-    "market_link": "Geopolitical shocks typically spike VIX and steepen yield curves; strong jobs data would reinforce higher-for-longer rates narrative."
+    "title": "Export Controls & Semiconductor Bifurcation",
+    "one_liner": "US restrictions on chip exports to China are fragmenting global tech supply chains, reshaping equity and FX valuations.",
+    "explanation": "The Nvidia disclosure that chips were diverted to China highlights enforcement gaps in US export controls, a core pillar of Biden-Trump tech policy continuity. This bifurcation risk boosts dollar-denominated tech defensive names but pressures offshore exposure, explaining why USD weakness (EUR/USD rise) coexists with S&P 500 strength—US-domiciled mega-cap tech benefits from regulatory moats while global supply chain arbitrage erodes. The 2Y-10Y steepener (+5 bps at 2Y) reflects growth uncertainty if tech capex cycles rationalize due to geopolitical risk.",
+    "market_link": "Nvidia earnings risk, semiconductor sub-index rotation, and Fed hawkishness on China trade flows into Friday's Employment Situation and FOMC releases."
   },
-  "narrative": "US equities gained 0.63% with VIX declining as Black Friday retail strength signals robust holiday demand, offsetting geopolitical headwinds from Estonia–Russia border closure and regional instability. Treasury yields hold steady with 10Y at 4.94%, positioning markets ahead of Thursday's critical employment and FOMC data releases."
+  "narrative": "US equities gained 0.84% on Tuesday as growth optimism offset geopolitical headwinds (Nvidia chip diversion, North Korea-China alignment), while the 2Y UST steepened 5 bps and EUR/USD weakened 25 pips—signaling uncertainty about Fed rate paths into Friday's employment and FOMC decision. VIX compression (-1.85) and 10Y decline (-1 bp) suggest markets are front-running a dovish surprise or payroll miss, testing the bounds of the recent tech rally."
 }
