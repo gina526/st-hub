@@ -1,5 +1,132 @@
 [
   {
+    "date": "2026-12-03",
+    "blocks": [
+      {
+        "term": "10Y UST Yield & Long-End Duration Risk",
+        "category": "rates",
+        "bullets": [
+          "10Y UST at 5.06%, up 13 bps today — sharpest move driven by long-end (10Y-2Y spread widened despite both rising)",
+          "Long bond yield captures growth expectations, inflation breakout risk, AND term premium (compensation for holding cash-like instruments longer)",
+          "Bond prices move inverse to yields: +13 bps means existing 10Y bonds fell ~1.3% in value (duration effect)",
+          "10Y is LESS sensitive than 2Y to Fed policy shocks alone; today's rise signals market pricing long-term inflation persistence or fiscal concerns, not pure Fed tightening",
+          "Portfolio managers holding duration took real losses today; curves steeping into Fed decision creates optionality for further long-end repricing",
+          "10Y sets mortgage rates, corporate bond coupons, pension liabilities — real economy impact across housing and corporate capex decisions"
+        ],
+        "so_what": "Bond traders position duration hedges before FOMC; rates salespeople use 10Y move to explain why institutional clients are locked into expensive funding costs and may need to hedge or refinance. The 13 bps move is actionable for bond fund flows and derivative hedging."
+      },
+      {
+        "term": "2Y UST Yield & Fed Policy Pivot Signal",
+        "category": "rates",
+        "bullets": [
+          "2Y UST at 4.84%, up 10 bps — the MOST sensitive to Fed expectations; smaller move than 10Y (10 vs 13 bps) proves market is not pricing aggressive hikes",
+          "2Y proxies for where Fed funds rate will be in 2 years; today's +10 bps reflects uncertainty but NOT conviction on sustained higher rates",
+          "Steeper-than-normal move in 10Y (13 bps vs 10 bps in 2Y) is a BEAR STEEPENER: both yields rising, long-end leading, NOT a Fed hawkish surprise",
+          "Market betting on mixed employment data tomorrow (Thu) that neither justifies rate cuts nor more hikes — hence the cautious repricing",
+          "2Y traders will watch jobs report and Fed communication for the NEXT move; miss on employment could trigger 2Y collapse (risk-off cuts narrative)"
+        ],
+        "so_what": "Fed funds futures traders and repo desk traders use 2Y to front-run FOMC surprises; your team needs to explain to clients why the curve is steepening INTO a Fed decision (unusual) and what that means for future cut timing."
+      },
+      {
+        "term": "Yield Curve Steepening (Bear Steepener Regime)",
+        "category": "rates",
+        "bullets": [
+          "2s10s spread WIDENED today: 10Y rose MORE (13 bps) than 2Y (10 bps), creating a 3 bps additional steepening on top of the 10Y move",
+          "BEAR STEEPENER = both yields rising, long-end driving = NOT Fed hiking but LONG-TERM concern (inflation breakout, term premium spike, deficit fears) taking over",
+          "Steepening into an FOMC decision is rare; usually Fed decisions compress the curve (2Y reprices sharply). Today's pattern suggests markets are skeptical of Fed guidance and worried about out-years",
+          "Steep curves can persist if Fed stays put while long yields remain elevated due to inflation/fiscal concerns; creates opportunity for carry trades (long short-duration, short long-duration)",
+          "If employment data surprises weak tomorrow, curve will likely BULL STEEPEN (all yields fall, 2Y falls MORE as cuts priced in); current steep structure makes that move larger"
+        ],
+        "so_what": "Rates salespeople pitch curve steepeners (long 10Y, short 2Y) or flatteners (long 2Y, short 10Y) based on regimes; today's data tells you to position for curve WHIPSAWS around FOMC, not for a smooth move in one direction."
+      },
+      {
+        "term": "S&P 500 Equity Weakness & Earnings Discount Rate Pressure",
+        "category": "equities",
+        "bullets": [
+          "S&P 500 at 7346, down 42 points (-0.57%) despite falling VIX — classic divergence: equities softening while fear gauge compresses",
+          "Higher yields (10Y +13 bps, 2Y +10 bps) raise the discount rate on future earnings; growth stocks (high earnings growth far in future) get hit hardest",
+          "Weakness into FOMC (not after) = market FRONT-RUNNING the possibility of a hawkish hold or dovish surprise that spoils the rally",
+          "Sector divergence likely: financials benefit from steeper curve (net interest margin expansion), but tech/growth hit by rising real rates",
+          "Earnings multiples compress when real rates rise; equities need REAL earnings growth to offset higher discount rates — but growth slowdown in India PMI (5-month high but hiring stalls) adds to caution"
+        ],
+        "so_what": "Equity salespeople must explain to clients why rising yields hurt their portfolio valuations even if earnings are stable; position for vol spike if FOMC surprises dovish (relief rally in growth) or hawkish (repricing pain continues)."
+      },
+      {
+        "term": "VIX Compression & Volatility Trader Positioning",
+        "category": "volatility",
+        "bullets": [
+          "VIX at 18.38, down 0.88 points — calm surface despite equity weakness and macro uncertainty signals late-stage complacency",
+          "VIX <20 = traders are NOT hedging; options are cheap relative to realized moves tomorrow (FOMC + Employment Situation)",
+          "Low VIX into major event risk is classic setup for spike: if FOMC surprises (hawkish, dovish, or forward guidance shock), VIX can pop 5-10 points in minutes",
+          "Volatility sellers (short vega) are exposed: cheap puts and calls will gap if markets gap on announcement; call spreads and put spreads are expensive on a REALIZED vol basis",
+          "Volatility mean-reverts; current compression is temporary — expect VIX to spike tomorrow into 22-28 range depending on Fed tone, then settle after clarification"
+        ],
+        "so_what": "Options traders and risk managers use low VIX to identify CHEAP hedging opportunities; volatility salespeople pitch vol-dampening strategies (iron condors, collars) before events, knowing that clients will pay up after shocks."
+      },
+      {
+        "term": "USD Strength (EUR/USD at 1.0837) & Commodity Headwind",
+        "category": "fx",
+        "bullets": [
+          "EUR/USD at 1.0837, down 0.0019 (dollar strengthening) — driven by rate differential widening (US yields up faster than eurozone, ECB likely dovish vs hawkish market pricing)",
+          "Strong dollar is a HEADWIND for oil (priced in USD; rising USD cost makes crude more expensive for non-US buyers, demand falls, price falls); explains oil decline despite Gulf shipping attacks",
+          "Stronger dollar hurts US multinationals (earnings from Europe translate to fewer USD); also pressures EM nations with USD-denominated debt (refinancing costs up)",
+          "If Fed holds/pauses tomorrow while market expected cuts, dollar could strengthen further (hawkish surprise); if Fed signals cuts, dollar could weaken into end-of-year",
+          "Carry trade risk: JPY weakness vs USD would unwind fast in a risk-off scenario (investors borrow cheap JPY, sell USD borrowing), triggering sudden USD spike and EM pain"
+        ],
+        "so_what": "FX traders use dollar strength to explain commodity pressure and EM credit stress to clients; your team explains why strong dollar is a constraint on US exporters' earnings guidance and why weak-dollar scenarios are priced in for post-cut scenarios."
+      },
+      {
+        "term": "Oil Supply-Demand Offset & Geopolitical Premium",
+        "category": "energy",
+        "bullets": [
+          "Oil falling TODAY despite Gulf shipping attacks (Reuters headline) = SUPPLY INCREASE outweighing GEOPOLITICAL RISK PREMIUM (normal regime: attacks push oil up)",
+          "Market pricing: increased OPEC+ supply/non-OPEC production exceeds demand concerns; attack risk (Strait of Hormuz closure would spike oil +10-30%) is NOT being paid for in forward curve",
+          "Weak oil despite geopolitical risk is DEFlationary signal — reduces inflation expectations → supports BOTH bond prices (lower real rates over time) and equity earnings (lower input costs)",
+          "If attack escalates into actual blockade, oil could gap up 5-10% intraday, feeding back into energy stocks and inflation breakout fears, resetting rate expectations",
+          "Energy sector is 10% of S&P 500 — oil weakness is a HEADWIND to earnings; explains part of equity softness today despite strong earnings from other sectors"
+        ],
+        "so_what": "Commodity traders and energy analysts explain to clients why geopolitical premium is priced out; use oil weakness to push views on inflation trajectory and Fed pivot timing. Salespeople hedge client energy exposure or pivot hedges when risk premium spikes."
+      },
+      {
+        "term": "Risk-Off vs Rate-Shock Divergence: Why Bonds & Stocks Fell Together",
+        "category": "fundamental",
+        "bullets": [
+          "Classic RATE-SHOCK risk-off: S&P -0.57%, 10Y +13 bps, VIX -0.88 (not a growth-scare, not carry unwind, not geopolitical) = real rates rising, hurting all risk assets SIMULTANEOUSLY",
+          "Growth-scare risk-off would see 10Y FALL (flight to safety) while equities fall; this is the OPPOSITE — 10Y rose, stocks fell, so the market is saying 'growth slowdown + inflation/fiscal concerns', not pure recession",
+          "Real rates (nominal yield minus inflation expectation) are rising: if 10Y at 5.06% and 5Y-5Y forward inflation expectation is ~2.3%, real rate ~2.7% and climbing",
+          "Higher real rates = tighter financial conditions = headwind for BOTH stocks (earnings present value down) and bonds (prices down from yield moves); equity investors can't refuge in bonds",
+          "This regime (rates up, stocks down, vol compressed) is dangerous: it suggests complacency despite deteriorating fundamentals; FOMC surprise dovish could gap bonds up 50 bps while equities gap up 2-3%"
+        ],
+        "so_what": "Risk managers and macro strategists use real rates and regime classification to structure hedges; if you're in a rate-shock regime, traditional 60/40 (stocks/bonds) BOTH lose simultaneously — clients need tactical hedges (long vol, TBA shorts, rate receivers) not portfolio diversification."
+      },
+      {
+        "term": "India PMI Divergence & Emerging Market Growth Signal",
+        "category": "macro",
+        "bullets": [
+          "India services activity at 5-month high BUT employment STALLED in same period (Reuters summary) = disconnect between business activity and labor market",
+          "Signals company caution on hiring despite top-line growth: capex weak, margin defense mode, possibly pricing in demand slowdown ahead",
+          "EM growth deceleration (even in India, the fastest-growing large economy) is a DEMAND headwind into US multinationals and global growth narrative",
+          "Weak EM labor markets reduce US commodity demand (fewer Indians earning = less consumption = less oil/metals demand), reinforces oil weakness today",
+          "Risk factor for Fed: if EM slowdown spreads to China/Asia, global growth scare intensifies, pushing Fed toward cuts despite sticky inflation; priced into 2Y relative underperformance vs 10Y today"
+        ],
+        "so_what": "Macro strategists use EM data to downgrade global growth forecasts and push clients into defensive sectors; your FI team explains how India slowdown signals extend into US recession probability and justifies flatter portfolio allocations."
+      },
+      {
+        "term": "FOMC & Employment Decision as Market Catalyst Tomorrow",
+        "category": "macro",
+        "bullets": [
+          "Thu calendar shows FOMC Press Release + Employment Situation + Federal Funds Data as HIGH importance — these are the market-moving anchors for all asset prices",
+          "Market is NOT clearly pricing cuts or hikes; ambiguity is high, hence VIX compression (traders waiting for clarity, not hedging in either direction)",
+          "Strong employment (beat on payrolls + wage growth) = Fed HOLDS/SIGNALS HAWKISH → 2Y spikes up, equities sell off (cut-delayed scenario), dollar up, oil down",
+          "Weak employment (miss on payrolls, jobless claims rising) = Fed CUTS/SIGNALS DOVISH → 2Y crashes down, equities bounce (relief), dollar weakens, oil could bounce on weaker USD",
+          "Current position (rates up, equities down, curve steep) is a WAIT-AND-SEE — market hasn't committed; expect 1-2% move in equities and 15-25 bps in 2Y depending on jobs data"
+        ],
+        "so_what": "Traders pre-position vol hedges and curve positioning before FOMC; your desk builds scenarios and runs P&L under hawks/doves; salespeople brief clients on downside protection costs (vol premiums) and upside unwinds (relief rallies) around Thursday 2 PM announcement."
+      }
+    ],
+    "narrative": "US equities slipped 0.57% to 7346 while Treasury yields rose sharply (10Y +13 bps to 5.06%, 2Y +10 bps to 4.84%), triggering a bear steepener that signals long-term inflation/fiscal concerns rather than pure Fed hawkishness. The divergence—stocks falling despite falling VIX (now 18.38, down 0.88)—reveals real rates climbing into tomorrow's employment and FOMC decision, pressuring both risk assets simultaneously. Oil weakness (geopolitical risk premium ignored despite Gulf attacks) and India's hiring stall despite strong services PMI underscore EM demand slowdown, while a strengthening dollar (EUR/USD at 1.0837) compounds headwinds for US multinationals and EM credit; market positioning is thin into the Thursday catalyst, with VIX compression suggesting either capitulation or complacency ahead of a potential rate repricing shock."
+  },
+  {
     "date": "2026-12-02",
     "blocks": [
       {
