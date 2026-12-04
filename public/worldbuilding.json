@@ -1,5 +1,119 @@
 [
   {
+    "date": "2026-12-04",
+    "blocks": [
+      {
+        "term": "S&P 500 Equity Index",
+        "category": "equities",
+        "bullets": [
+          "Closed at 7298, down 94 points (-1.28%) on 2026-12-04",
+          "Decline despite modest VIX (18.46) suggests selective weakness, not panic selling or broad deleveraging",
+          "Oil weakness and stable long-end yields (10Y +1bp) limit downside — no sharp rate shock or inflation re-spike triggering growth repricing",
+          "Decline may reflect profit-taking ahead of Friday Jobs Report and FOMC communications; risk-asset rotation into safety but not capitulation",
+          "Energy sector likely a drag (oil weakness hurts energy stocks); financials may outperform if curve steepens on lower rates"
+        ],
+        "so_what": "Sales desk uses this to gauge client risk appetite — 1.28% drop + modest VIX = clients not de-risking hard yet, so hedges and tactical shorts still have limited urgency; watch Friday jobs data to see if 2% decline triggers hedge-buying"
+      },
+      {
+        "term": "10-Year US Treasury Yield (10Y UST)",
+        "category": "rates",
+        "bullets": [
+          "Currently 5.07%, up 1 basis point (0.01%) on the day",
+          "1bp move is SMALL — indicates long-end stability despite equity decline and oil weakness; market not expecting imminent Fed pivot to aggressive cuts",
+          "10Y reflects growth expectations + inflation expectations + term premium (risk of holding long-duration bond) over 10-year horizon",
+          "If oil deflation were fueling sharp Fed-cut bets, 10Y would have fallen 5-10bps; instead it's flat/up, so market pricing in soft landing (lower inflation but stable growth)",
+          "2Y-10Y spread is likely near 21bps (4.86% 2Y minus 5.07% 10Y); normal positive slope, not inverted or steepening aggressively"
+        ],
+        "so_what": "Rates trader uses 10Y as the anchor for duration positioning and long-term growth bets; a 1bp up move in a risk-off day suggests term premium is rising (demand for safety/yield pickup), which could signal bond outperformance if equities fall further Friday"
+      },
+      {
+        "term": "2-Year US Treasury Yield (2Y UST)",
+        "category": "rates",
+        "bullets": [
+          "Currently 4.86%, up 2 basis points (0.02%) on the day — TWICE the 10Y move",
+          "2Y is the Fed rate proxy; +2bp means market still pricing in hawkish/hold bias from Fed despite oil weakness and energy deflation",
+          "2Y rising more than 10Y = bear flattening signal (curve flattening from both ends rising, but short-end leading); classic response to inflation relief without immediate rate-cut expectations",
+          "If Fed were cutting soon, 2Y would have fallen 5-10bps; instead it's up, so Fed guidance on pause/hold is overriding oil deflationary signal",
+          "2Y-10Y spread narrowing (steepness decreasing) is healthy context for equities — not an inversion risk, but confirms gradual tightening in real rates"
+        ],
+        "so_what": "Fed funds futures trader tracks 2Y religiously to price December/January FOMC odds; +2bp suggests market is pushing back cut expectations after oil glut news, preparing for Friday jobs print and Fed statement to confirm hold"
+      },
+      {
+        "term": "USD Index / EUR-USD Exchange Rate",
+        "category": "fx",
+        "bullets": [
+          "EUR/USD at 1.0817, down 0.0020 (0.19% weaker for EUR, stronger for USD) on the day",
+          "USD strength despite energy deflation suggests risk-off micromovement or Fed hawkish repricing is overriding commodity headwind",
+          "Strong dollar headwind for US multinational earnings (foreign revenue converts to fewer USD); also makes EM dollar-denominated debt more expensive to service",
+          "EUR/USD weakness also reflects ECB policy divergence: Fed holding rates higher than market expected, USD carry advantage persists",
+          "Oil priced in USD; USD strength compounds deflation signal (non-US buyers face higher oil prices in their local currency, reducing demand further)"
+        ],
+        "so_what": "FX sales desk hedges multinational corporate clients' foreign-currency exposure; USD strength is a drag on companies with large Europe/Asia revenue; Friday jobs data will determine if USD rally continues or reverses on soft data"
+      },
+      {
+        "term": "Volatility Index (VIX)",
+        "category": "volatility",
+        "bullets": [
+          "VIX at 18.46, up 0.08 on the day — still in normal/calm zone (15-25 range) despite 1.28% S&P drop",
+          "Low VIX + equity decline = market repricing specific risks (sector rotation, geopolitical tail) without broad panic; implied vol staying flat means options buyers not rushing to hedge",
+          "VIX <20 signals options are relatively cheap; puts and calls not expensive enough for outright long premium trades, favors spreads over naked puts",
+          "If Friday jobs shock (miss or beat), VIX could spike 2-3 points; if data as expected, VIX likely stays in 17-19 range",
+          "VIX mean-reversion bias: spikes above 25 tend to fade within weeks unless structural (recession, credit event); today's 18.46 suggests no structural shift in risk perception"
+        ],
+        "so_what": "Options trader on S&T desk sees low VIX as a signal to sell premium via spreads (e.g. put spreads on SPY) rather than outright long gamma; Friday event risk (jobs + FOMC) makes short dated vol attractive if vega negative"
+      },
+      {
+        "term": "Crude Oil Supply-Demand Imbalance & Inventory Mechanics",
+        "category": "energy",
+        "bullets": [
+          "Crude extending decline as US inventory levels (storage at refineries, Strategic Petroleum Reserve, private tanks) are elevated, creating structural oversupply",
+          "Geopolitical disruption risk (Middle East tensions, Russia sanctions escalation) typically commands a 'risk premium' on oil price; today that premium is overwhelmed by physical oversupply",
+          "US crude inventory buildup reduces urgency for imports; global refiners prefer cheaper inventory draw-down over new purchases → downward price pressure persists",
+          "OPEC typically responds to price weakness by cutting production to support prices, but lag time (weeks to months) means current weakness may persist into Q1 2027",
+          "Lower oil = lower energy inflation reading → CPI/PCE softer → Fed more confident in holding rates or eventually cutting without rekindling inflation expectations"
+        ],
+        "so_what": "Energy equity analyst and energy credit trader need this to explain why XLE (energy ETF) underperforming SPY today; commodity-linked credit (oil services, integrated producers) will face margin pressure if oil stays below $70/bbl; conversations with energy clients shift from 'will OPEC cut?' to 'how much capex will be deferred?'"
+      },
+      {
+        "term": "Energy Sanctions & Geopolitical Risk Premium",
+        "category": "macro",
+        "bullets": [
+          "Western allies (US, EU, UK) considering additional sanctions on Russian fuel supply chains and energy exports — escalation of economic pressure on Russia war economy",
+          "Risk premium from geopolitical disruption = the extra dollar amount markets price into oil for the probability of supply shock (e.g. Strait of Hormuz closure, Saudi refinery attack, Russian export cutoff)",
+          "Today, that geopolitical risk premium is SMALLER than the structural oversupply discount; if sanctions actually cut Russian exports by 500k-1M barrels/day, premium could re-emerge and reverse oil decline",
+          "Lag effect: sanctions take weeks to implement; market is currently pricing in future impact, not actual supply loss",
+          "If sanctions escalate without Russian retaliation or OPEC offsetting cuts, oil could spike 10-15% intra-month; if Russia finds alternative buyers (China, India), impact muted"
+        ],
+        "so_what": "Macro strategist and geopolitical risk analyst brief portfolio managers on tail scenarios (oil spike to $90/bbl if sanctions tighten + Middle East flare-up); S&T desk sees energy optionality as a hedge sale (sell call spreads, buy oil futures as reputational hedge for energy clients)"
+      },
+      {
+        "term": "Soft Landing Scenario & Inflation-Growth Tradeoff",
+        "category": "fundamental",
+        "bullets": [
+          "Market pricing in scenario where energy deflation (oil weakness, lower input costs) reduces CPI/PCE inflation without killing growth (GDP stays positive)",
+          "Soft landing = Fed holds rates steady or gradually cuts, equities stay resilient because earnings don't collapse, credit spreads don't spike",
+          "Oil weakness + stable long-end yields (10Y +1bp, not -5bp) is the technical fingerprint of a soft landing bet: inflation relief without recession fears",
+          "If growth were faltering, 10Y would have fallen 5-10bps on 'Fed will have to cut more' bets; instead it's flat, so earnings recession not priced in",
+          "Risk: if Friday jobs report misses badly (sub-100k adds, unemployment spike), that soft landing flips to recession fears → equities and bonds BOTH sell off (rate shock reversal)"
+        ],
+        "so_what": "Sales desk tells clients: 'Markets betting soft landing — energy tailwind supports margins, Fed stays on hold, equity valuations stable.' If Friday data breaks this narrative, pivot to recession hedges (long bonds, long vol, defensive stocks); current positioning assumes no growth shock"
+      },
+      {
+        "term": "Basis Points (bps) & Yield-Price Relationship",
+        "category": "fundamental",
+        "bullets": [
+          "1 basis point = 0.01% = 1/100th of 1%; small moves in yields can mean large moves in bond prices (duration effect)",
+          "10Y UST up 1bp = bond prices DOWN ~0.08-0.10% (modified duration ~8-10 for long Treasuries); if someone is long $10M of 10Y bonds, that's ~$8-10K loss",
+          "2Y UST up 2bps = bond prices down ~0.02% (modified duration ~1.8-2.0 for 2Y); less price impact but signals Fed expectations are shifting",
+          "Traders shorthand: '+1bp' means yield rises 1bp, prices fall; '-1bp' means yield falls 1bp, prices rise — always inverse relationship",
+          "In the brief: 10Y +1bp and 2Y +2bp = bear flattener (both yields rising, 2Y rising more) = Fed holding rates longer than market was pricing 24 hours ago"
+        ],
+        "so_what": "Bond portfolio manager and trader use bps obsessively — a 1bp move in a $1B portfolio = $1M P&L; daily tracking of bps moves across curve (2Y, 5Y, 10Y, 30Y) is core to positioning and risk management; Friday jobs data could move 2Y by 5-10bps intraday"
+      }
+    ],
+    "narrative": "US equities fell 1.28% to 7298 on 2026-12-04 as oil extended declines (rising US inventories swamping geopolitical risk premiums), but the modest VIX (18.46) and stable long-end yields (10Y +1bp, 2Y +2bp) signal markets are pricing a soft-landing scenario where energy deflation eases inflation pressure without triggering a growth collapse. The bear-flattening yield curve (2Y rising twice as fast as 10Y) reflects persistent Fed hold expectations despite oil weakness — suggesting inflation relief is real, but recession risk is not yet priced. Friday's employment report and FOMC communications will test this narrative; a jobs miss could flip sentiment to recession fears and reverse the entire bond/equity dynamic."
+  },
+  {
     "date": "2026-12-03",
     "blocks": [
       {
