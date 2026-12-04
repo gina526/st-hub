@@ -1,92 +1,86 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T14:41:15.147Z",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T15:30:28.544Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7346",
-      "change": "-42 (-0.57%)",
+      "value": "7298",
+      "change": "-94 (-1.28%)",
       "up": false
     },
     {
       "name": "10Y UST",
-      "value": "5.06%",
-      "change": "+13.0 bps",
+      "value": "5.07%",
+      "change": "+1.0 bps",
       "up": true
     },
     {
       "name": "2Y UST",
-      "value": "4.84%",
-      "change": "+10.0 bps",
+      "value": "4.86%",
+      "change": "+2.0 bps",
       "up": true
     },
     {
       "name": "~DXY",
-      "value": "1.0837 EUR/USD",
-      "change": "-0.0019",
+      "value": "1.0817 EUR/USD",
+      "change": "-0.0020",
       "up": false
     },
     {
       "name": "VIX",
-      "value": "18.38",
-      "change": "-0.88",
-      "up": false
+      "value": "18.46",
+      "change": "+0.08",
+      "up": true
     }
   ],
   "stories": [
     {
-      "headline": "Oil falls as investors weigh mounting supply against Gulf shipping attacks",
+      "headline": "Oil extends decline as rising US inventories offset Middle East disruptions - Reuters",
       "source": "Reuters",
-      "summary": "Energy markets are balancing increased crude supply against geopolitical risks from Gulf maritime disruptions. The competing forces suggest volatility ahead in commodity pricing.",
-      "why_matters": "Oil price volatility feeds into inflation expectations and Treasury yields, impacting both equity valuations and monetary policy trajectory.",
+      "summary": "Crude oil continues to weaken as elevated US inventory levels outweigh geopolitical supply concerns in the Middle East. The supply-demand imbalance favors lower energy prices despite regional tensions.",
+      "why_matters": "Lower oil prices reduce inflation pressure and support Fed rate-cut expectations, benefiting equity multiples.",
       "tag": "Macro"
     },
     {
-      "headline": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
       "source": "CNBC",
-      "summary": "Capital allocation between cryptocurrency and artificial intelligence is intensifying among investors seeking growth exposure. This reflects evolving portfolio strategy amid market uncertainty.",
-      "why_matters": "Sector rotation dynamics and risk-on/risk-off sentiment influence equity market breadth and volatility cycles.",
+      "summary": "Bitcoin is approaching the $50,000 level following what analysts describe as an extreme capitulation event in cryptocurrency markets. This move reflects volatile sentiment among digital asset investors.",
+      "why_matters": "Crypto volatility and capitulation events signal broader risk-asset rotation and speculative positioning shifts that can correlate with equity and rate market swings.",
       "tag": "Equities"
     },
     {
-      "headline": "India's services activity hits five-month high but hiring stalls, PMI shows",
+      "headline": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia",
       "source": "Reuters",
-      "summary": "India's service sector expanded to a five-month peak, yet employment growth disappointed in the same period. This divergence signals caution despite positive activity data.",
-      "why_matters": "Emerging market growth dynamics and labor market trends globally affect risk sentiment and demand for US fixed income.",
+      "summary": "Western nations are considering additional sanctions targeting Russian fuel supply chains and energy infrastructure. This escalation reflects ongoing efforts to pressure Russia's war economy.",
+      "why_matters": "Energy sanctions risk disrupt global oil/gas supplies and energy costs, with second-order effects on inflation, Fed policy, and equity valuations.",
       "tag": "Macro"
     }
   ],
   "calendar": [
     {
-      "day": "Thu",
-      "event": "Employment Situation",
+      "day": "Fri",
+      "event": "Employment Situation (Jobs Report)",
       "importance": "high",
-      "note": "US jobs data is a primary Fed decision driver and directly impacts equity and Treasury market direction."
+      "note": "Critical monthly labor market data for Fed rate-path expectations and equity sentiment; directly influences Treasury yields and risk appetite."
     },
     {
-      "day": "Thu",
-      "event": "FOMC Press Release",
+      "day": "Fri",
+      "event": "FOMC Press Release / Federal Funds Data",
       "importance": "high",
-      "note": "Federal Reserve policy announcement sets the tone for rates and risk asset valuations across all markets."
+      "note": "Central bank communications and overnight funding rates set near-term policy tone and market volatility expectations."
     },
     {
-      "day": "Thu",
+      "day": "Fri",
       "event": "Economic Policy Uncertainty",
       "importance": "medium",
-      "note": "Policy uncertainty metrics influence volatility expectations and investor risk positioning."
-    },
-    {
-      "day": "Thu",
-      "event": "Federal Funds Data",
-      "importance": "high",
-      "note": "Official Fed funds data confirms money market operations and policy implementation effectiveness."
+      "note": "Gauge of macro policy risk and business confidence; elevated readings often precede equity drawdowns and volatility spikes."
     }
   ],
   "concept": {
-    "title": "Steepening Yield Curve amid Risk-Off Sentiment",
-    "one_liner": "10Y and 2Y Treasuries both rose sharply while equities and volatility fell, signaling mixed macro signals ahead of Friday's employment data and FOMC decision.",
-    "explanation": "The 10Y and 2Y both moved higher in yield (10Y +13 bps, 2Y +10 bps) while S&P 500 declined 0.57% and VIX fell 0.88 points. This divergence—rising yields amid equity weakness—typically reflects expectations of either persistent inflation or flight-to-safety demand. The curve steepening (10Y-2Y spread widened) while equities softened suggests investors are positioning for economic uncertainty ahead of tomorrow's Employment Situation and FOMC release.",
-    "market_link": "With the Fed decision and jobs report due Dec 4, the bond market is pricing in competing scenarios: either stronger-than-expected employment sustaining rate-hold conviction, or labor softness justifying future cuts. Equity weakness despite falling VIX indicates underlying caution despite surface calm."
+    "title": "Energy Oversupply vs. Geopolitical Risk",
+    "one_liner": "Structural crude glut (rising US inventories) is overwhelming headline geopolitical disruption risk, pushing oil lower and reducing inflation/rate pressure.",
+    "explanation": "Oil is extending declines despite Middle East tensions and Russia sanctions escalation, signaling that supply fundamentals (US inventory buildup) dominate geopolitical risk premiums. Lower energy prices ease inflation expectations, which typically supports equity multiples and extends the Fed's rate-hold window. This dynamic—coupled with VIX still modest at 18.46 despite a 1.28% S&P drop—suggests markets are pricing in a soft-landing scenario where energy deflation offsets growth concerns.",
+    "market_link": "Energy cost relief reduces stagflation risk, supporting both bond yields and equity valuation expansion despite near-term equity weakness."
   },
-  "narrative": "US equities slipped 0.57% with yields climbing across the curve (10Y +13 bps, 2Y +10 bps) and the dollar strengthening (EUR/USD -0.19%), signaling a mixed risk backdrop ahead of tomorrow's critical employment and FOMC announcements. Oil weakness and geopolitical tensions in Asia offset any near-term bullish impulses, while VIX compression suggests volatility traders are waiting for catalysts."
+  "narrative": "US equities fell 1.28% on 2026-12-04, with VIX climbing modestly to 18.46, while Treasury yields ticked higher (10Y +1bp, 2Y +2bp) and USD strengthened (EUR/USD -0.0020). Oil weakness persists as US inventory glut overwhelms Middle East disruptions and Russia sanctions escalation, reducing inflation tail-risk and stabilizing long-term rate expectations."
 }
