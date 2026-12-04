@@ -1,11 +1,11 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T15:30:28.544Z",
+  "generated_at": "2026-12-04T20:27:38.314Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7298",
-      "change": "-94 (-1.28%)",
+      "value": "7265",
+      "change": "-127 (-1.72%)",
       "up": false
     },
     {
@@ -35,52 +35,52 @@
   ],
   "stories": [
     {
-      "headline": "Oil extends decline as rising US inventories offset Middle East disruptions - Reuters",
-      "source": "Reuters",
-      "summary": "Crude oil continues to weaken as elevated US inventory levels outweigh geopolitical supply concerns in the Middle East. The supply-demand imbalance favors lower energy prices despite regional tensions.",
-      "why_matters": "Lower oil prices reduce inflation pressure and support Fed rate-cut expectations, benefiting equity multiples.",
-      "tag": "Macro"
-    },
-    {
-      "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+      "headline": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
       "source": "CNBC",
-      "summary": "Bitcoin is approaching the $50,000 level following what analysts describe as an extreme capitulation event in cryptocurrency markets. This move reflects volatile sentiment among digital asset investors.",
-      "why_matters": "Crypto volatility and capitulation events signal broader risk-asset rotation and speculative positioning shifts that can correlate with equity and rate market swings.",
+      "summary": "AI-focused equities experienced a sharp decline amid concerns about OpenAI's growth trajectory. Salesforce also faces scrutiny in the broader tech selloff.",
+      "why_matters": "Weakness in mega-cap AI stocks is a primary driver of the 1.72% S&P 500 decline today.",
       "tag": "Equities"
     },
     {
-      "headline": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia",
+      "headline": "Government shutdown threat could derail holiday travel",
+      "source": "CNBC",
+      "summary": "A potential government shutdown poses risks to travel infrastructure and consumer mobility during the holiday season. Policy uncertainty continues to weigh on economic activity.",
+      "why_matters": "Fiscal risk and shutdown uncertainty elevate macroeconomic tail risk and may restrain Q4 consumer spending.",
+      "tag": "Macro"
+    },
+    {
+      "headline": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails",
       "source": "Reuters",
-      "summary": "Western nations are considering additional sanctions targeting Russian fuel supply chains and energy infrastructure. This escalation reflects ongoing efforts to pressure Russia's war economy.",
-      "why_matters": "Energy sanctions risk disrupt global oil/gas supplies and energy costs, with second-order effects on inflation, Fed policy, and equity valuations.",
+      "summary": "Iranian-linked threat actors have stolen inmate data and issued bomb threats targeting US correctional facilities. The incident highlights ongoing cybersecurity vulnerabilities in critical US infrastructure.",
+      "why_matters": "Geopolitical cyber escalation and national security concerns add to risk sentiment headwinds in equities.",
       "tag": "Macro"
     }
   ],
   "calendar": [
     {
-      "day": "Fri",
-      "event": "Employment Situation (Jobs Report)",
+      "day": "Thu",
+      "event": "Employment Situation",
       "importance": "high",
-      "note": "Critical monthly labor market data for Fed rate-path expectations and equity sentiment; directly influences Treasury yields and risk appetite."
+      "note": "Jobs data is a primary Fed input and will drive rate expectations; critical amid equity weakness and policy uncertainty."
     },
     {
-      "day": "Fri",
-      "event": "FOMC Press Release / Federal Funds Data",
+      "day": "Thu",
+      "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Central bank communications and overnight funding rates set near-term policy tone and market volatility expectations."
+      "note": "Central bank communications could clarify policy stance and ease or intensify rate-sensitive asset repricing."
     },
     {
-      "day": "Fri",
+      "day": "Thu",
       "event": "Economic Policy Uncertainty",
       "importance": "medium",
-      "note": "Gauge of macro policy risk and business confidence; elevated readings often precede equity drawdowns and volatility spikes."
+      "note": "Tracking policy uncertainty is vital given government shutdown threat and elevated geopolitical risk."
     }
   ],
   "concept": {
-    "title": "Energy Oversupply vs. Geopolitical Risk",
-    "one_liner": "Structural crude glut (rising US inventories) is overwhelming headline geopolitical disruption risk, pushing oil lower and reducing inflation/rate pressure.",
-    "explanation": "Oil is extending declines despite Middle East tensions and Russia sanctions escalation, signaling that supply fundamentals (US inventory buildup) dominate geopolitical risk premiums. Lower energy prices ease inflation expectations, which typically supports equity multiples and extends the Fed's rate-hold window. This dynamic—coupled with VIX still modest at 18.46 despite a 1.28% S&P drop—suggests markets are pricing in a soft-landing scenario where energy deflation offsets growth concerns.",
-    "market_link": "Energy cost relief reduces stagflation risk, supporting both bond yields and equity valuation expansion despite near-term equity weakness."
+    "title": "Risk-Off Equity Repricing Amid Policy and AI Growth Headwinds",
+    "one_liner": "S&P 500 down 1.72% on AI selloff and macro uncertainty, while rates edge higher and VIX rises modestly.",
+    "explanation": "The 127-point S&P 500 decline reflects two confluence factors: AI sector weakness (OpenAI growth concerns, Nvidia under pressure) and macro headwinds (government shutdown threat, geopolitical cyber incidents, policy uncertainty). Meanwhile, the 2Y and 10Y Treasury yield rises (+2.0 bps and +1.0 bps respectively) signal that bond markets are pricing in persistent rate risk despite equity volatility. The VIX's modest 0.08 point rise to 18.46 indicates contained but elevated anxiety; EUR/USD weakness (-0.0020) reflects a strengthening dollar as investors rotate to safe haven.",
+    "market_link": "Today's equity selloff is structural (AI growth concerns) overlaid on cyclical macro risk (fiscal policy), while the yield curve resilience suggests the Fed retains credibility despite near-term equity stress."
   },
-  "narrative": "US equities fell 1.28% on 2026-12-04, with VIX climbing modestly to 18.46, while Treasury yields ticked higher (10Y +1bp, 2Y +2bp) and USD strengthened (EUR/USD -0.0020). Oil weakness persists as US inventory glut overwhelms Middle East disruptions and Russia sanctions escalation, reducing inflation tail-risk and stabilizing long-term rate expectations."
+  "narrative": "US equities fell 1.72% on a mix of AI sector disappointment and rising macroeconomic uncertainty surrounding government shutdown risk and geopolitical tensions, while the 2Y and 10Y Treasury yields edged higher by 2–1 basis points respectively, reflecting persistent rate volatility ahead of today's Employment Situation and FOMC release. VIX and risk sentiment remain fragile as policy uncertainty and cyber threats add to tail risk."
 }
