@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T20:27:38.314Z",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T15:09:51.090Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7265",
-      "change": "-127 (-1.72%)",
+      "value": "7239",
+      "change": "-42 (-0.57%)",
       "up": false
     },
     {
       "name": "10Y UST",
-      "value": "5.07%",
+      "value": "5.08%",
       "change": "+1.0 bps",
       "up": true
     },
     {
       "name": "2Y UST",
       "value": "4.86%",
-      "change": "+2.0 bps",
+      "change": "+0.0 bps",
       "up": true
     },
     {
       "name": "~DXY",
-      "value": "1.0817 EUR/USD",
-      "change": "-0.0020",
+      "value": "N/A",
+      "change": "N/A",
       "up": false
     },
     {
       "name": "VIX",
-      "value": "18.46",
-      "change": "+0.08",
+      "value": "21.67",
+      "change": "+3.21",
       "up": true
     }
   ],
   "stories": [
     {
-      "headline": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "headline": "[2026-12-07] Oil rises as tanker attacks add to supply concerns - Reuters",
+      "source": "Reuters",
+      "summary": "Oil prices climbed $3.95 to $86.72 amid escalating geopolitical tensions affecting maritime shipping. Tanker attacks are intensifying supply-side risks in an already tight energy market.",
+      "why_matters": "Energy inflation pressures could complicate Fed policy normalization and corporate margin expectations.",
+      "tag": "Macro"
+    },
+    {
+      "headline": "[2026-12-07] Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial (CNBC)",
       "source": "CNBC",
-      "summary": "AI-focused equities experienced a sharp decline amid concerns about OpenAI's growth trajectory. Salesforce also faces scrutiny in the broader tech selloff.",
-      "why_matters": "Weakness in mega-cap AI stocks is a primary driver of the 1.72% S&P 500 decline today.",
+      "summary": "Eli Lilly announced its obesity drug outperformed Novo Nordisk's Zepbound in a head-to-head clinical trial. This represents a significant competitive win in the rapidly expanding GLP-1 agonist market.",
+      "why_matters": "Pharma/biotech leadership and market share dynamics shift; impacts large-cap healthcare weighting in equities.",
       "tag": "Equities"
     },
     {
-      "headline": "Government shutdown threat could derail holiday travel",
-      "source": "CNBC",
-      "summary": "A potential government shutdown poses risks to travel infrastructure and consumer mobility during the holiday season. Policy uncertainty continues to weigh on economic activity.",
-      "why_matters": "Fiscal risk and shutdown uncertainty elevate macroeconomic tail risk and may restrain Q4 consumer spending.",
-      "tag": "Macro"
-    },
-    {
-      "headline": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails",
+      "headline": "[2026-12-07] Accenture fires Americas CEO over undisclosed employee relationship - Reuters",
       "source": "Reuters",
-      "summary": "Iranian-linked threat actors have stolen inmate data and issued bomb threats targeting US correctional facilities. The incident highlights ongoing cybersecurity vulnerabilities in critical US infrastructure.",
-      "why_matters": "Geopolitical cyber escalation and national security concerns add to risk sentiment headwinds in equities.",
-      "tag": "Macro"
+      "summary": "Accenture removed its Americas CEO due to an undisclosed employee relationship. The sudden executive change signals governance focus and internal policy enforcement at a major consulting firm.",
+      "why_matters": "Corporate governance lapses can erode investor confidence and affect stock liquidity for large-cap tech services firms.",
+      "tag": "Equities"
     }
   ],
   "calendar": [
     {
-      "day": "Thu",
-      "event": "Employment Situation",
-      "importance": "high",
-      "note": "Jobs data is a primary Fed input and will drive rate expectations; critical amid equity weakness and policy uncertainty."
-    },
-    {
-      "day": "Thu",
+      "day": "Fri",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Central bank communications could clarify policy stance and ease or intensify rate-sensitive asset repricing."
+      "note": "Federal Reserve policy signaling and forward guidance will shape rate expectations and bond/equity volatility."
     },
     {
-      "day": "Thu",
+      "day": "Fri",
       "event": "Economic Policy Uncertainty",
       "importance": "medium",
-      "note": "Tracking policy uncertainty is vital given government shutdown threat and elevated geopolitical risk."
+      "note": "Elevated EPU index readings often correlate with VIX spikes and reduced risk appetite."
+    },
+    {
+      "day": "Fri",
+      "event": "Federal Funds Data",
+      "importance": "high",
+      "note": "Real-time fed funds effective rate and volume data confirm monetary transmission and liquidity conditions."
     }
   ],
   "concept": {
-    "title": "Risk-Off Equity Repricing Amid Policy and AI Growth Headwinds",
-    "one_liner": "S&P 500 down 1.72% on AI selloff and macro uncertainty, while rates edge higher and VIX rises modestly.",
-    "explanation": "The 127-point S&P 500 decline reflects two confluence factors: AI sector weakness (OpenAI growth concerns, Nvidia under pressure) and macro headwinds (government shutdown threat, geopolitical cyber incidents, policy uncertainty). Meanwhile, the 2Y and 10Y Treasury yield rises (+2.0 bps and +1.0 bps respectively) signal that bond markets are pricing in persistent rate risk despite equity volatility. The VIX's modest 0.08 point rise to 18.46 indicates contained but elevated anxiety; EUR/USD weakness (-0.0020) reflects a strengthening dollar as investors rotate to safe haven.",
-    "market_link": "Today's equity selloff is structural (AI growth concerns) overlaid on cyclical macro risk (fiscal policy), while the yield curve resilience suggests the Fed retains credibility despite near-term equity stress."
+    "title": "Geopolitical Risk Premium & Rate Volatility Nexus",
+    "one_liner": "Rising tanker attacks boost oil and VIX, while flattening yield curve signals uncertainty about Fed path.",
+    "explanation": "WTI surged $3.95 to $86.72 on supply concerns from maritime attacks, coinciding with VIX jumping 3.21 points to 21.67. Meanwhile, the 10Y rose 1 bp to 5.08% while the 2Y held flat at 4.86%, creating mild curve flattening. This combination—higher energy costs, elevated equity volatility, and sticky longer-term yields—reflects market anxiety about stagflationary scenarios and policy confusion heading into an FOMC meeting.",
+    "market_link": "Energy shocks + geopolitical tail risks typically widen credit spreads and reduce equity multiples; watch Friday's FOMC release for any dovish recalibration."
   },
-  "narrative": "US equities fell 1.72% on a mix of AI sector disappointment and rising macroeconomic uncertainty surrounding government shutdown risk and geopolitical tensions, while the 2Y and 10Y Treasury yields edged higher by 2–1 basis points respectively, reflecting persistent rate volatility ahead of today's Employment Situation and FOMC release. VIX and risk sentiment remain fragile as policy uncertainty and cyber threats add to tail risk."
+  "narrative": "Equities declined 0.57% as VIX surged on geopolitical supply concerns and corporate governance headlines, while oil rallied on tanker attacks and 10Y yields rose modestly—signaling mixed signals ahead of Friday's FOMC release and shifting investor sentiment between rate-cut hopes and stagflation fears."
 }
