@@ -1,5 +1,141 @@
 [
   {
+    "date": "2026-12-07",
+    "blocks": [
+      {
+        "term": "S&P 500 & Equity Risk-Off",
+        "category": "equities",
+        "bullets": [
+          "S&P 500 down 42 points to 7239 (-0.57%) as VIX spiked 3.21 to 21.67, signaling elevated fear despite moderate decline",
+          "Selloff triggered by twin headwinds: geopolitical oil supply shock + corporate governance risk (Accenture CEO firing) eroding confidence",
+          "VIX now in mid-uncertainty zone (15-25 range) but approaching 'elevated caution' threshold; sustained above 20 suggests investors hedging tail risk",
+          "Pharma sector resilience: Eli Lilly's obesity drug win over Novo Nordisk is positive for large-cap healthcare, partially offsetting broad equity weakness",
+          "Higher rates embedded in this decline: 10Y at 5.08% raises equity discount rates, making long-duration growth stocks especially vulnerable",
+          "Flattish 2Y (4.86%, unchanged) amid equity decline suggests market pricing recession or policy confusion, not pure hawkish shock"
+        ],
+        "so_what": "On an equity sales desk, you're calling hedge funds and asset managers with the thesis: 'VIX >20 makes outright long exposure feel expensive; reposition into defensives (staples, healthcare) and consider selling upside calls to fund protective puts.' The Lilly win gives you a pharma rotation story to pitch."
+      },
+      {
+        "term": "10-Year Treasury Yield (5.08%) & Long-End Anchoring",
+        "category": "rates",
+        "bullets": [
+          "10Y UST up 1 bp to 5.08%, modest move despite equity and oil shocks, suggesting 'sticky' term premium and deflationary expectations at long end",
+          "One basis point (0.01%) rise in 10Y = ~$10M loss per $1B notional of duration-weighted bond holdings; material for portfolio managers",
+          "10Y is *least* sensitive to Fed policy surprises among the curve; driven by inflation expectations, term premium, and fiscal outlook",
+          "Flattening 2s10s dynamic (10Y up 1bp while 2Y flat) is classic bear flattener signature, though mild magnitude suggests policy confusion rather than hawkish conviction",
+          "At 5.08%, 10Y offers real yield of ~2.8-3.0% (assuming ~2% inflation), attractive to foreign buyers and pension funds de-risking",
+          "Friday's FOMC release could move 10Y 10-20 bps in either direction if Fed signals unexpected rate-cut delay or deflationary concern"
+        ],
+        "so_what": "Bond traders use 5.08% as an anchor for curve positioning: if FOMC hints at cuts, they buy 10Y (yield falls, price rises); if hawkish, they sell. Sales desk tells fixed-income clients: 'Your long-duration portfolio is at critical inflection; Friday is binary for 10Y trajectory.'"
+      },
+      {
+        "term": "2-Year Treasury Yield (4.86%) & Fed Policy Betting",
+        "category": "rates",
+        "bullets": [
+          "2Y UST flat at 4.86% (+0 bps) despite equity selloff and geopolitical shock; unchanged 2Y shows market is *not* pricing imminent Fed cut",
+          "2Y is the Fed's most direct instrument: moves violently on surprise rate guidance, inflation data, employment shocks",
+          "Zero-move in 2Y while equities down and VIX spiking is unusual; suggests market hedging bets both ways—waiting for FOMC signal",
+          "2Y-10Y spread now 22 bps (5.08% - 4.86%), a mild bear flattener; not inverted, but narrows significantly from normal 50+ bps spread",
+          "If Fed cuts Friday, 2Y will fall harder than 10Y (bull steepener); if Fed holds/hikes, 2Y rises more (bear flattener confirmed)",
+          "At 4.86%, 2Y prices in ~2-3 quarter-point cuts over next 12-18 months, modest easing vs. aggressive cut expectations seen in mid-2024"
+        ],
+        "so_what": "Rates traders live and die on 2Y moves: a 10 bp shift intraday is huge. You're watching FOMC messaging for any hint of dovish pivot. Sales desk sells 2Y/10Y curve flatteners to hedge funds expecting continued Fed hold, and 2Y/5Y steepeners to those betting surprise cut."
+      },
+      {
+        "term": "VIX Spike to 21.67 & Volatility Regime Shift",
+        "category": "volatility",
+        "bullets": [
+          "VIX jumped 3.21 points to 21.67 in single session; now in 'elevated caution' zone (15-25), not panic but above complacency",
+          "Drivers: tanker attack supply shock (macro tail risk) + Accenture governance headline (idiosyncratic corporate risk) creating dual fear",
+          "VIX >20 typically favors put spreads and collars over outright puts; long dated options become expensive, so traders use vertical spreads to cap cost",
+          "Historically, VIX mean-reverts within 10-15 trading days unless structural shock (earnings miss, rate shock, credit event) persists",
+          "Options market is pricing ~1-2% further S&P 500 downside risk, consistent with $7,100-7,150 target (100-150 point move from current 7,239)",
+          "Friday FOMC could either calm or inflame VIX: dovish → VIX lower (risk-on relief), hawkish → VIX higher (stagflation fears validated)"
+        ],
+        "so_what": "Options desk uses VIX 21.67 to price gamma risk: 1 vega point swing = $100k P&L swing per 100M notional vega exposure. Sales desk sells variance to premium-hungry hedge funds and brokers calendar spreads to monetize VIX mean reversion post-FOMC."
+      },
+      {
+        "term": "Oil Surge to $86.72 & Geopolitical Risk Premium",
+        "category": "energy",
+        "bullets": [
+          "WTI crude up $3.95 to $86.72 on tanker attacks escalating maritime supply risks; risk premium embedded in price now reflects strategic choke-point vulnerability",
+          "Tanker attacks disrupt physical crude flow to global refineries; even if cargo 're-routed, insurance costs, delays, and rerouting miles increase delivered cost",
+          "Oil spike is inflationary signal: higher energy costs feed into headline CPI, complicating Fed policy (raises real rates required to cool demand)",
+          "At $86.72, WTI is ~8% above consensus 2026 average; sustained >$85 likely triggers corporate guidance downgrades in transportation, shipping, airlines sectors",
+          "Oil rally pressures equity multiples: energy inflation = lower real incomes for consumers = slower earnings growth = lower P/E justified",
+          "Geopolitical de-escalation (ceasefire, diplomatic resolution) is single biggest catalyst to reverse oil risk premium, could drop $5-10 overnight"
+        ],
+        "so_what": "Energy traders and macro hedge funds are long oil/short equities (hedge): oil risk premium pays for downside equity hedge. Sales desk pitches energy clients on hedging via call spreads, and tells equity clients oil is a 'growth dampener' that justifies rotation to defensives."
+      },
+      {
+        "term": "2s10s Curve Flattening & Bear Flattener Regime",
+        "category": "rates",
+        "bullets": [
+          "2s10s spread is now 22 bps (10Y at 5.08% minus 2Y at 4.86%); normal spread is 40-60 bps, so this is *noticeably* flat",
+          "Flattening mechanism today: 10Y rose 1 bp (longer duration, inflation/term premium concerns) while 2Y held flat (Fed policy uncertainty, rate-cut hopes offsetting hawkish shock)",
+          "Bear flattener = both yields rising, 2Y rises MORE than 10Y (here: 2Y up 0, 10Y up 1 is mild version); signals either hawkish surprise or long-end repricing (deficits, term premium)",
+          "Today's flattening is *bear* flattener NOT bull flattener because: equity weakness + oil shock + geopolitical risk + rates up = risk-off, NOT flight-to-safety (which would be bull flattener)",
+          "Curve at 22 bps is approaching 'danger zone' for bank profitability: banks' net interest margins compress as short-term deposit rates stay high while long-term lending rates plateau",
+          "If curve flattens to <15 bps or inverts, credit stress risk and recession risk rise sharply; Friday FOMC is key inflection point for trajectory"
+        ],
+        "so_what": "Fixed-income portfolio managers hedge with curve flatteners (sell 10Y, buy 2Y) if they expect continued Fed hold; rates sales desk pitches 2s10s bullet strategies to corporates managing liability matching. Banks get nervous below 25 bps spread; treasurers adjust hedges."
+      },
+      {
+        "term": "Eli Lilly Obesity Drug & Pharma Competitive Dynamics",
+        "category": "equities",
+        "bullets": [
+          "Eli Lilly's late-stage trial beat Novo Nordisk's Zepbound (semaglutide analog) on weight loss efficacy; market share shift in $100B+ GLP-1 agonist category",
+          "GLP-1 drugs are highest-margin, lowest-saturation pharma growth story 2024-2028; competitive win = earnings upside for winner, downside for loser",
+          "Novo Nordisk (NOVO) down intraday on news; Eli Lilly (LLY) supported, creating sector rotation where healthcare gains offset broad equity weakness",
+          "Pharma multiples are resilient in risk-off because GLP-1 demand is counter-cyclical (obesity/diabetes persist in recessions) and pricing power is high",
+          "LLY win validates Novo's core business threat; Novo may need to accelerate next-gen pipeline or consider M&A, creating M&A speculation upside",
+          "For S&T desk: this is a 'stock-picker's story' that *reduces* systematic equity risk; clients can stay long broad equities but *trim* Novo, *add* LLY"
+        ],
+        "so_what": "Equity sales uses Lilly win to pitch 'pharma rotation' — tell long-only funds to stay invested in defensives but overweight LLY vs Novo for alpha. Equity research desk initiates short on Novo (revenue deceleration risk) and long on LLY (market share gain). Guides M&A desk to watch for Novo defensive move."
+      },
+      {
+        "term": "Accenture CEO Firing & Corporate Governance Risk",
+        "category": "equities",
+        "bullets": [
+          "Accenture (ACN) Americas CEO removed over undisclosed employee relationship; governance lapse signals internal control weakness, Board execution risk",
+          "Tech services sector (Accenture, Deloitte, IBM consulting) is M&A, government contracts, and high-margin outsourcing play; CEO disruption = execution risk on client delivery",
+          "Governance lapses typically result in temporary equity pressure (ACN likely down 2-3% on announcement), tighter compliance (cost), potential regulatory scrutiny",
+          "However, market quickly reprices if replacement CEO is credible; Accenture is mega-cap (500B+ market cap), so headline risk is temporary unless systemic issues emerge",
+          "Broader concern: if governance lapses are emerging at large-cap tech services firms, it may trigger sector-wide compliance spending & regulatory reviews, margin pressure",
+          "Credit spreads for ACN (if issuer has bonds) may widen 10-15 bps on headline, but recovers quickly if no bankruptcy/covenant concerns"
+        ],
+        "so_what": "Sales desk tells credit clients: 'ACN bonds may widen 10 bps intraday; buy dip if you're IG holder, as it's idiosyncratic not structural.' Equity desk tells clients: 'ACN is a temporary tax-loss-selling opportunity; not a ratings downgrade, just CEO turnover.' Watch for activist follow-up or proxy contest."
+      },
+      {
+        "term": "Real Rates & Stagflation Risk",
+        "category": "fundamental",
+        "bullets": [
+          "Real rate = nominal yield minus inflation expectation; 10Y at 5.08% minus ~2% inflation = ~3% real rate, elevated by historical standards",
+          "Higher real rates = tighter financial conditions = headwind to growth (corporates delay capex, consumers defer big purchases, equities compress on higher discount rate)",
+          "Stagflation risk today: oil shock (inflation) + VIX spike (recession fear) + flat 2Y yield (Fed confused, not cutting preemptively) = 'best of both bad worlds'",
+          "Oil price spike typically *raises* real rates (inflation component) even if nominal yields flat; this is tightening disguised as 'steady yields'",
+          "Real rates above 2.5% historically associated with below-trend economic growth; if real rates stay >3%, recession risk rises 12-18 months out",
+          "Friday FOMC is critical: dovish surprise (cut expectations) → lower real rates → risk-on relief; hawkish surprise → real rates stay high → growth pain continues"
+        ],
+        "so_what": "Macro hedge funds use real rates as leading recession indicator: if 10Y real rate stays >3% for 3+ months, they go defensive. Sales desk tells multi-asset clients: 'Real rate at 3% is restrictive; our models show 20% recession probability 12-18 months out.'"
+      },
+      {
+        "term": "FOMC Friday & Policy Inflection Risk",
+        "category": "rates",
+        "bullets": [
+          "FOMC press release on Friday (note: exact time TBD, typically 2 PM ET) is binary event: hawkish vs dovish messaging shapes curve and volatility for weeks",
+          "Market is pricing ~2-3 quarter-point cuts in next 18 months (derived from 2Y yield 4.86%); Friday guidance either confirms or shocks this assumption",
+          "Hawkish surprise (Fed delays cuts, emphasizes inflation risk from oil/geopolitics) → bear steepener confirmed, equities down more, credit spreads widen",
+          "Dovish surprise (Fed signals patience/willingness to cut if geopolitical shock persists) → bull steepener, equities rally, credit tightens, oil volatility eases",
+          "Economic Policy Uncertainty index co-released Friday; elevated EPU (>130) correlates with 10+ point VIX moves, so watch EPU print as 'forward VIX signal'",
+          "Fed Funds effective rate data Friday confirms actual overnight rate; watch for any deviation from target range (5.00-5.25%), signals potential operational issues"
+        ],
+        "so_what": "Trading desk builds explicit FOMC hedges: long duration bonds if hawkish surprise, short bonds if dovish surprise. Sales desk briefs clients Thursday EOD with FOMC prep, pre-positioning for expected volatility. Options desk widened bid-ask on Friday futures straddles in anticipation."
+      }
+    ],
+    "narrative": "Equities fell 0.57% as the VIX spiked to 21.67 on twin shocks: a $3.95 oil rally to $86.72 from tanker attacks creating stagflation fears, coupled with Accenture governance headlines undermining confidence. The 10Y UST rose 1 bp to 5.08% while the 2Y held flat at 4.86%, producing a mild bear flattener (now 22 bps spread vs. normal 50+ bps), suggesting the market is paralyzed between cutting-rate hopes and sticky real rates above 3% that choke growth. Pharma resilience (Eli Lilly's obesity drug beat) is the only equity bright spot, offering sector rotation into defensives. Friday's FOMC release is the pivot: dovish surprise could stabilize oil risk premium and trigger bull steepening relief, while hawkish surprise locks in bear flattener pain and validates recession risk."
+  },
+  {
     "date": "2026-12-04",
     "blocks": [
       {
