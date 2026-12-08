@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T15:09:51.090Z",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T01:29:45.716Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7239",
-      "change": "-42 (-0.57%)",
+      "value": "7211",
+      "change": "-69 (-0.95%)",
       "up": false
     },
     {
       "name": "10Y UST",
-      "value": "5.08%",
-      "change": "+1.0 bps",
+      "value": "5.01%",
+      "change": "-7.0 bps",
       "up": true
     },
     {
       "name": "2Y UST",
-      "value": "4.86%",
-      "change": "+0.0 bps",
+      "value": "4.79%",
+      "change": "-7.0 bps",
       "up": true
     },
     {
-      "name": "~DXY",
-      "value": "N/A",
-      "change": "N/A",
-      "up": false
+      "name": "EUR/USD",
+      "value": "1.0871",
+      "change": "0.0045",
+      "up": true
     },
     {
       "name": "VIX",
@@ -35,52 +35,52 @@
   ],
   "stories": [
     {
-      "headline": "[2026-12-07] Oil rises as tanker attacks add to supply concerns - Reuters",
+      "headline": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
       "source": "Reuters",
-      "summary": "Oil prices climbed $3.95 to $86.72 amid escalating geopolitical tensions affecting maritime shipping. Tanker attacks are intensifying supply-side risks in an already tight energy market.",
-      "why_matters": "Energy inflation pressures could complicate Fed policy normalization and corporate margin expectations.",
+      "summary": "The US has removed eight Iran-linked oil tankers from its sanctions list, suggesting a policy shift toward decommissioning these vessels. The move may signal easing geopolitical tensions related to Iranian energy assets.",
+      "why_matters": "Oil market volatility (WTI +$3.95) may stabilize if Iran sanctions relief reduces supply uncertainty.",
       "tag": "Macro"
     },
     {
-      "headline": "[2026-12-07] Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial (CNBC)",
-      "source": "CNBC",
-      "summary": "Eli Lilly announced its obesity drug outperformed Novo Nordisk's Zepbound in a head-to-head clinical trial. This represents a significant competitive win in the rapidly expanding GLP-1 agonist market.",
-      "why_matters": "Pharma/biotech leadership and market share dynamics shift; impacts large-cap healthcare weighting in equities.",
+      "headline": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme'",
+      "source": "Reuters",
+      "summary": "A US senator has criticized Nvidia's donation related to a Trump ballroom event as potentially inappropriate political influence. The criticism centers on concerns about corporate access and quid pro quo dynamics.",
+      "why_matters": "Regulatory scrutiny of Big Tech political donations could impact tech equity valuations and investor sentiment.",
       "tag": "Equities"
     },
     {
-      "headline": "[2026-12-07] Accenture fires Americas CEO over undisclosed employee relationship - Reuters",
+      "headline": "Oil settles down almost 2% on mixed supply outlook",
       "source": "Reuters",
-      "summary": "Accenture removed its Americas CEO due to an undisclosed employee relationship. The sudden executive change signals governance focus and internal policy enforcement at a major consulting firm.",
-      "why_matters": "Corporate governance lapses can erode investor confidence and affect stock liquidity for large-cap tech services firms.",
-      "tag": "Equities"
+      "summary": "Oil prices fell nearly 2% on the session due to conflicting signals about global energy supply. The mixed outlook reflects ongoing uncertainty in production forecasts.",
+      "why_matters": "Oil strength today (+$3.95) contrasts with reported weakness, signaling commodity volatility that feeds inflation expectations tied to Rates.",
+      "tag": "Rates"
     }
   ],
   "calendar": [
     {
-      "day": "Fri",
+      "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Federal Reserve policy signaling and forward guidance will shape rate expectations and bond/equity volatility."
+      "note": "FOMC communications drive rate expectations and Treasury yields; critical for policy guidance."
     },
     {
-      "day": "Fri",
+      "day": "Thu",
       "event": "Economic Policy Uncertainty",
-      "importance": "medium",
-      "note": "Elevated EPU index readings often correlate with VIX spikes and reduced risk appetite."
+      "importance": "high",
+      "note": "EPU index reflects investor confidence and risk appetite; elevated VIX (21.67) suggests elevated uncertainty."
     },
     {
-      "day": "Fri",
+      "day": "Thu",
       "event": "Federal Funds Data",
       "importance": "high",
-      "note": "Real-time fed funds effective rate and volume data confirm monetary transmission and liquidity conditions."
+      "note": "Fed funds data confirm effective policy rates and liquidity conditions underlying current market stress."
     }
   ],
   "concept": {
-    "title": "Geopolitical Risk Premium & Rate Volatility Nexus",
-    "one_liner": "Rising tanker attacks boost oil and VIX, while flattening yield curve signals uncertainty about Fed path.",
-    "explanation": "WTI surged $3.95 to $86.72 on supply concerns from maritime attacks, coinciding with VIX jumping 3.21 points to 21.67. Meanwhile, the 10Y rose 1 bp to 5.08% while the 2Y held flat at 4.86%, creating mild curve flattening. This combination—higher energy costs, elevated equity volatility, and sticky longer-term yields—reflects market anxiety about stagflationary scenarios and policy confusion heading into an FOMC meeting.",
-    "market_link": "Energy shocks + geopolitical tail risks typically widen credit spreads and reduce equity multiples; watch Friday's FOMC release for any dovish recalibration."
+    "title": "Risk-Off with Yield Relief",
+    "one_liner": "Equities sell off (-0.95%) while Treasuries rally as geopolitical and regulatory risks trigger defensive positioning.",
+    "explanation": "The S&P 500 declined 69 points amid rising VIX (21.67, +3.21) and headlines on Iran sanctions, Nvidia scrutiny, and congressional gridlock. Meanwhile, the 10Y and 2Y both fell 7 bps to 5.01% and 4.79%, typical of flight-to-safety flows. This classic risk-off setup—equity weakness paired with bond strength—suggests investors are rotating into defensive assets despite Oil's 4.6% intraday gain, which likely reflects geopolitical oil-supply fears rather than demand strength.",
+    "market_link": "Flight-to-safety typical in pre-FOMC windows with policy uncertainty; watch Thu FOMC release for guidance on terminal rates."
   },
-  "narrative": "Equities declined 0.57% as VIX surged on geopolitical supply concerns and corporate governance headlines, while oil rallied on tanker attacks and 10Y yields rose modestly—signaling mixed signals ahead of Friday's FOMC release and shifting investor sentiment between rate-cut hopes and stagflation fears."
+  "narrative": "US equities declined 0.95% as VIX spiked on geopolitical headlines (Iran sanctions relief, Nvidia regulatory pressure, Congressional gridlock), while safe-haven demand pushed 10Y and 2Y Treasuries lower by 7 bps each; Oil rallied $3.95 on mixed supply outlook and Iran developments, signaling continued commodity volatility ahead of this week's FOMC release."
 }
