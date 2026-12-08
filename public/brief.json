@@ -1,59 +1,59 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T01:29:45.716Z",
+  "generated_at": "2026-12-08T23:15:09.961Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7211",
-      "change": "-69 (-0.95%)",
-      "up": false
+      "value": "7244",
+      "change": "+32 (+0.45%)",
+      "up": true
     },
     {
       "name": "10Y UST",
       "value": "5.01%",
-      "change": "-7.0 bps",
+      "change": "0 bps",
       "up": true
     },
     {
       "name": "2Y UST",
       "value": "4.79%",
-      "change": "-7.0 bps",
+      "change": "0 bps",
       "up": true
     },
     {
-      "name": "EUR/USD",
-      "value": "1.0871",
-      "change": "0.0045",
-      "up": true
+      "name": "~DXY",
+      "value": "N/A",
+      "change": "N/A",
+      "up": false
     },
     {
       "name": "VIX",
-      "value": "21.67",
-      "change": "+3.21",
+      "value": "23.26",
+      "change": "+1.59",
       "up": true
     }
   ],
   "stories": [
     {
-      "headline": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
+      "headline": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
       "source": "Reuters",
-      "summary": "The US has removed eight Iran-linked oil tankers from its sanctions list, suggesting a policy shift toward decommissioning these vessels. The move may signal easing geopolitical tensions related to Iranian energy assets.",
-      "why_matters": "Oil market volatility (WTI +$3.95) may stabilize if Iran sanctions relief reduces supply uncertainty.",
+      "summary": "Treasury Secretary Bessent announced escalated sanctions targeting Iran's oil transport infrastructure amid broader economic pressure on Tehran. Fresh restrictions aim to further constrain Iranian crude exports and foreign revenue.",
+      "why_matters": "Oil sanctions directly drive WTI volatility (up $3.95/bbl today) and inflation expectations affecting Fed policy.",
       "tag": "Macro"
     },
     {
-      "headline": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme'",
+      "headline": "US House tees up Wednesday vote to extend government funding and avert shutdown",
       "source": "Reuters",
-      "summary": "A US senator has criticized Nvidia's donation related to a Trump ballroom event as potentially inappropriate political influence. The criticism centers on concerns about corporate access and quid pro quo dynamics.",
-      "why_matters": "Regulatory scrutiny of Big Tech political donations could impact tech equity valuations and investor sentiment.",
-      "tag": "Equities"
+      "summary": "The House is preparing a vote to extend government funding, preventing a shutdown scenario. The measure addresses near-term budget continuation ahead of year-end.",
+      "why_matters": "Shutdown risk and fiscal uncertainty can trigger equity volatility and Treasury demand flight-to-safety moves.",
+      "tag": "Rates"
     },
     {
-      "headline": "Oil settles down almost 2% on mixed supply outlook",
-      "source": "Reuters",
-      "summary": "Oil prices fell nearly 2% on the session due to conflicting signals about global energy supply. The mixed outlook reflects ongoing uncertainty in production forecasts.",
-      "why_matters": "Oil strength today (+$3.95) contrasts with reported weakness, signaling commodity volatility that feeds inflation expectations tied to Rates.",
-      "tag": "Rates"
+      "headline": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+      "source": "CNBC",
+      "summary": "Analysts upgraded Johnson & Johnson's price target alongside updates on Boeing's delivery cadence. The moves reflect sector-specific confidence shifts among major blue-chip holdings.",
+      "why_matters": "J&J and Boeing are core S&P 500 weights; analyst upgrades support equity momentum observed in today's +0.45% gain.",
+      "tag": "Equities"
     }
   ],
   "calendar": [
@@ -61,26 +61,26 @@
       "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "FOMC communications drive rate expectations and Treasury yields; critical for policy guidance."
+      "note": "FOMC policy decision and guidance will determine near-term Treasury yield direction and equity risk sentiment."
     },
     {
       "day": "Thu",
       "event": "Economic Policy Uncertainty",
-      "importance": "high",
-      "note": "EPU index reflects investor confidence and risk appetite; elevated VIX (21.67) suggests elevated uncertainty."
+      "importance": "medium",
+      "note": "EPU index readings can signal market stress and correlate with VIX movements amid geopolitical tensions."
     },
     {
       "day": "Thu",
       "event": "Federal Funds Data",
       "importance": "high",
-      "note": "Fed funds data confirm effective policy rates and liquidity conditions underlying current market stress."
+      "note": "Fed funds effective rate and volume data provide insight into monetary transmission and liquidity conditions."
     }
   ],
   "concept": {
-    "title": "Risk-Off with Yield Relief",
-    "one_liner": "Equities sell off (-0.95%) while Treasuries rally as geopolitical and regulatory risks trigger defensive positioning.",
-    "explanation": "The S&P 500 declined 69 points amid rising VIX (21.67, +3.21) and headlines on Iran sanctions, Nvidia scrutiny, and congressional gridlock. Meanwhile, the 10Y and 2Y both fell 7 bps to 5.01% and 4.79%, typical of flight-to-safety flows. This classic risk-off setup—equity weakness paired with bond strength—suggests investors are rotating into defensive assets despite Oil's 4.6% intraday gain, which likely reflects geopolitical oil-supply fears rather than demand strength.",
-    "market_link": "Flight-to-safety typical in pre-FOMC windows with policy uncertainty; watch Thu FOMC release for guidance on terminal rates."
+    "title": "Oil Sanctions & Rate Lock-In",
+    "one_liner": "Fresh Iran sanctions tighten crude supply while Treasury yields remain anchored, creating stagflationary crosscurrents.",
+    "explanation": "Iran oil transport sanctions pushed WTI up $3.95 to $86.72, signaling inflation pressure. Yet 10Y and 2Y Treasuries held flat at 5.01% and 4.79%, suggesting markets have priced in a persistent higher-rate regime. VIX ticked up 1.59 to 23.26, reflecting geopolitical risk and uncertainty ahead of Thursday's FOMC decision.",
+    "market_link": "Energy inflation and stable long-end yields typically support equities in a \"higher for longer\" regime, explaining the S&P 500's modest +0.45% advance despite rising geopolitical premium."
   },
-  "narrative": "US equities declined 0.95% as VIX spiked on geopolitical headlines (Iran sanctions relief, Nvidia regulatory pressure, Congressional gridlock), while safe-haven demand pushed 10Y and 2Y Treasuries lower by 7 bps each; Oil rallied $3.95 on mixed supply outlook and Iran developments, signaling continued commodity volatility ahead of this week's FOMC release."
+  "narrative": "Equities edged higher (+0.45%) on selective sector upgrades while crude surged on Iran sanctions, yet Treasury yields remained flat and VIX ticked up, signaling investors are pricing geopolitical and fiscal uncertainty ahead of Thursday's FOMC release."
 }
