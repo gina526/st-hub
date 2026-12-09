@@ -1,5 +1,128 @@
 [
   {
+    "date": "2026-12-09",
+    "blocks": [
+      {
+        "term": "S&P 500 at 7272 (+0.40%)",
+        "category": "equities",
+        "bullets": [
+          "7272 close represents modest risk-on momentum despite Houthi attack on Saudi Kingdom Tower and geopolitical headline risk",
+          "0.40% daily gain reflects equity resilience when VIX is falling and Treasury yields stable — markets pricing Middle East tensions as transient tail risk, not regime shift",
+          "Sector rotation into growth (Rivian autonomous driving competition) offset by rate-sensitive multiple compression from flat 2Y/10Y curve at 4.79%-5.01%",
+          "Fed rate expectations unchanged (10Y/2Y flat) constrains multiple expansion — market pricing limited near-term cuts, capping upside for high-valuation equities",
+          "EV/autonomous vehicle sector receiving attention (Rivian hands-free system launch) but broader equity gains capped by structural rate environment",
+          "Risk-on close suggests portfolio managers rotating INTO risk assets on falling VIX, not on fundamentals or earnings surprise"
+        ],
+        "so_what": "On the desk: pitch long-dated equity derivatives and call spreads on mega-cap tech to clients who believe VIX mean-reversion continues; flag that gains are fragile if FOMC Thursday is hawkish, as that would flatten curve further and pressure high-multiple stocks."
+      },
+      {
+        "term": "10-Year UST at 5.01% (flat on day), 2-Year at 4.79% (flat on day)",
+        "category": "rates",
+        "bullets": [
+          "2s10s spread = 22 basis points (5.01% − 4.79%), positive but historically compressed — well below pre-2022 normal of 50-150 bps",
+          "No daily move in either yield despite Saudi attack headline and macro calendar events pending suggests market expects FOMC to hold policy steady or at most signal gradual future easing",
+          "Flat curve (22 bps) is classic 'terminal rate plateau' — Fed funds hold at 4.75%-5.00%, no major cuts priced in near-term, long-end anchored by term premium and fiscal concerns",
+          "If FOMC Thursday signals hawkish hold or renewed inflation concerns, curve will FLATTEN further (2Y rises more than 10Y) = bear flattener regime = pressure on duration assets and growth equities",
+          "If FOMC Thursday signals dovish cuts, curve will STEEPEN (10Y falls more than 2Y) = bull steepener = positive for bonds and growth stocks",
+          "Real rates (nominal yield minus inflation expectations) remain structurally elevated, constraining valuation multiples across risk assets"
+        ],
+        "so_what": "On the desk: clients want FOMC guidance Thursday — prep two scenarios (hawkish hold = buy 2Y outright or 2s10s bear flattener steepeners; dovish surprise = sell long-end duration or 10s30s buy). Clients are nervous about term premium — if geopolitical risk doesn't materially spike oil, long-end could reprice lower."
+      },
+      {
+        "term": "VIX at 21.83 (down -1.43)",
+        "category": "volatility",
+        "bullets": [
+          "VIX decline of 1.43 points into 21-22 range signals modest de-escalation of fear despite Saudi security incident — market treating headline as noise, not systemic shock",
+          "21.83 is elevated relative to 2024 average (~15-18) but well below stress threshold (>25); positioning suggests investors comfortable adding risk into Tuesday-Wednesday window before FOMC",
+          "Lower VIX incentivizes outright long options (puts/calls) over spreads — premium decay slows, gamma exposure valuable if geopolitical tail risk re-ignites",
+          "If FOMC is hawkish Thursday, VIX could spike 2-4 points as long-duration equities repriced downward and realized vol picks up; if dovish, VIX drifts lower (risk-on continuation)",
+          "Houthi attack on Saudi infrastructure did NOT spike VIX >25 — market pricing Strait of Hormuz closure risk as <15% probability, NOT imminent supply shock",
+          "Equity call spreads and risk-reversal trades (long calls, short puts) are expensive relative to realized vol only if geopolitical escalation is OFF the table"
+        ],
+        "so_what": "On the desk: sell premium into clients' hedging demand for FOMC vol (calendar spreads, short straddles); but keep tail hedges light — if 10Y breaks above 5.15% Thursday, VIX mean-reversion will reverse fast. Flag that clients should NOT panic-buy puts above 24-25 VIX unless structural macro breaks."
+      },
+      {
+        "term": "DXY / EUR-USD at 1.0863 (down -0.0008, USD strengthens)",
+        "category": "fx",
+        "bullets": [
+          "EUR-USD at 1.0863 represents USD near 100-day highs; tick down (−0.0008) suggests slight risk-off rotation as geopolitical headlines hit, triggering safe-haven demand for USD",
+          "DXY index (57% EUR weight, 23% JPY, 13% GBP, 7% other) moves inversely to EUR-USD — slight USD strength today offsets any other currency weakness",
+          "Strong USD headwind for US multinationals' foreign earnings (Rivian EV shipments to EU at Kingdom Tower attack moment worth slightly less in USD; commodities priced in USD become more expensive for EM buyers)",
+          "If FOMC Thursday is hawkish (holds rates, signals limited cuts), USD will strengthen further (rate differential widens vs ECB, BOJ, BOE) — 10-15 pips rally in EUR-USD likely, 1.08 to 1.075 range",
+          "If FOMC is dovish (cuts priced in), EUR-USD rallies to 1.095-1.100 — carry trade unwind possible but limited if Fed cuts are gradual, not panicked",
+          "Saudi attack does NOT typically spike USD (not a demand shock); oil supply risk could actually weaken USD if energy inflation re-ignites and Fed stays hawkish"
+        ],
+        "so_what": "On the desk: clients hedging European revenue (pharma, tech multinationals) need to know: USD strength into FOMC is likely IF rates stay put or rise. Recommend locking in EUR/USD hedges at 1.0863-1.088 levels TODAY rather than waiting for a 1.09+ pop post-dovish surprise. Watch oil — if WTI stays <$70, USD rally continues."
+      },
+      {
+        "term": "Geopolitical Risk Premium: Middle East Security Tensions (Houthi attacks, Saudi Kingdom Tower)",
+        "category": "macro",
+        "bullets": [
+          "Houthi attack on Riyadh landmark is 4th major escalation since 2024; pattern signals ongoing regional destabilization but NOT imminent Iran-US direct conflict or Strait of Hormuz blockade",
+          "Saudi Kingdom Tower damage + 13 wounded demonstrates capability but limited strategic impact (tower is commercial, not energy infrastructure); market pricing as transient headline risk, not supply shock",
+          "Oil risk premium (WTI Brent spread vs fundamental) remains ~$2-3 per barrel; Strait of Hormuz closure would spike oil to $100+, triggering stagflation fears and simultaneous equity/bond sell-off",
+          "If Houthi attacks escalate to refineries or oil tankers in Red Sea, risk premium could double within hours — geopolitical tail hedges (long oil calls, short equity calls) suddenly valuable",
+          "Today's S&P 500 flat, VIX down -1.43 suggests market DISCOUNTING tail risk as low probability — investors NOT demanding large risk premium despite headlines",
+          "EU supply-chain de-risking away from China (magnets, inverters) is STRUCTURAL macro shift independent of Middle East — implies long-term inflation pressure and industrial restructuring in semiconductors, cleantech"
+        ],
+        "so_what": "On the desk: hedge fund clients want oil/equity tail hedges into FOMC; warn them tail premium is CHEAP right now but odds of Houthi escalation are low. Recommend 1-month oil call spreads ($75/$80 strike) or long VIX calls ($25 strike) over outright longs. Watch for Saudi retaliation announcement — if Iran-linked, vol spikes 5-10 VIX points instantly."
+      },
+      {
+        "term": "EU Supply-Chain De-Risking from China (Magnets, Inverters)",
+        "category": "macro",
+        "bullets": [
+          "EU targeting magnets (EV motors, wind turbines) and inverters (solar, grid storage) for localization/diversification — implies structural capex boom in European manufacturing and industrial policy support",
+          "China currently dominates rare-earth magnets (95% global production) and power electronics inverters (70%+ market share) — EU de-risking requires 5-10 year capex cycle, state subsidies, tariff protection",
+          "US multinationals (Rivian, Tesla, semiconductor foundries) exposed to tariff headwinds and Chinese retaliation if Trump 2.0 escalates trade war beyond EU scope into US goods",
+          "Industrial sector (machinery, electrical equipment, steel) benefits from EU structural spending; but higher costs for EV/cleantech manufacturers if made-in-EU supply chains are more expensive than Chinese imports",
+          "Risk-off scenario: if US-China trade war escalates and de-risking becomes chaotic (tariffs, retaliatory export controls, supply disruption), CapEx budgets get cut, profit margins compressed → equity downside",
+          "Risk-on scenario: if de-risking is orderly and attracts private capex via subsidies (IRA model), it's inflationary (raises input costs) but supportive of industrial and cleantech equities through 2027-2028"
+        ],
+        "so_what": "On the desk: pitch long-dated infrastructure and industrial equity calls to clients with 2027-2028 horizon (think: machinery, electrical equipment, construction, semiconductor equipment suppliers in EU/US). Flag China cyclicals as short candidates if trade war headlines accelerate — valuations don't yet price capex displacement. Watch quarterly earnings calls for supply-chain cost commentary."
+      },
+      {
+        "term": "Rivian Autonomous Driving System vs Tesla: EV Sector Competition & Equities Momentum",
+        "category": "equities",
+        "bullets": [
+          "Rivian launching hands-free, point-to-point autonomous system directly competes with Tesla's Full Self-Driving (FSD) and Autopilot — signals intensifying competitive pricing pressure on autonomous driving premiums",
+          "EV/autonomous vehicle sector remains high-valuation, long-duration growth play — vulnerable to ANY upward shock in Treasury yields or rise in Fed terminal rate expectations",
+          "If FOMC Thursday is hawkish (keeps rates at 4.75%-5.00%, projects no near-term cuts), growth equities (Tesla, Rivian, EV suppliers) get repriced downward 3-6% as discount rate rises",
+          "Competition between Rivian and Tesla on autonomous capability is POSITIVE for equity sector breadth (innovation, adoption risk-off) but NEGATIVE for Tesla margin story (FSD pricing power diminished)",
+          "EV adoption rates and autonomous driving timelines are still uncertain — regulatory approval, insurance frameworks, accident liability not yet resolved → long-dated cash flows discounted steeply, sensitive to rate shocks",
+          "Rivian's move is defensive (losing market share to Tesla if it doesn't match capability) — implies capex intensity will remain high, delaying profitability, extending duration of equity risk"
+        ],
+        "so_what": "On the desk: sell Tesla short-dated call spreads to clients bullish on EV competition (cap upside at $280-290, pocket premium if competition erodes FSD pricing power). Buy Rivian long-dated call spreads into FOMC (hedge that autonomous systems are real value-driver 2027-2029 IF rates don't rise and discount rates stay low)."
+      },
+      {
+        "term": "Duration & Real Rates: Why Multiple Compression Persists Despite Modest Equity Rally",
+        "category": "fundamental",
+        "bullets": [
+          "Duration = price sensitivity of bonds to yield changes; long-duration = high sensitivity. Equities are long-duration assets (future earnings matter more when rates fall)",
+          "Real rate = nominal yield (5.01% 10Y) minus inflation expectations (~2.5%) = 2.5% real rate is ELEVATED by historical standards — constrains valuations for growth equities",
+          "Rising real rates = tightening financial conditions → lower present value of long-duration cash flows → pressure on P/E multiples even if nominal earnings grow",
+          "10Y at 5.01% and 2Y at 4.79% both FLAT on day suggests market expects Fed to hold real rates at current level (not cut, not hike) — no relief for duration assets",
+          "If inflation surprises hot (>3.2% annualized) OR Fed signals tighter stance, real rates RISE further → growth stocks face compounding headwind (higher discount rate + slower growth in recession scenario)",
+          "2s10s spread at 22 bps is TOO FLAT for a healthy economic growth scenario — historical average is 50+ bps; flatness signals either recession fear or term premium collapse (fiscal concerns dominate)"
+        ],
+        "so_what": "On the desk: explain to portfolio manager clients that equity rally today is NOT a 'rates have peaked' signal — it's a 'volatility normalized' signal. Real rates are still restrictive. If FOMC doesn't pivot dovish Thursday, growth multiples stay capped, and equity upside is limited to 2-3% unless earnings surprise to the upside (low probability into recession fears)."
+      },
+      {
+        "term": "FOMC Thursday Decision: Market Expectations & Path-Forward",
+        "category": "rates",
+        "bullets": [
+          "FOMC meeting Thursday 2026-12-10 is high-importance catalyst; market futures pricing ~85% probability of Hold at 4.75%-5.00% (no change from current), ~15% probability of 25 bps cut",
+          "Hawkish hold (no cut signal, inflation concerns mentioned, forward guidance unchanged) → 2Y UST rises 5-10 bps, 10Y flat-to-down slightly (bear flattener) → equities fall 1-2%, VIX rises 2-3 points",
+          "Dovish hold (acknowledges inflation slowing, signals 1-2 cuts in Q1 2027) → 2Y falls 5-10 bps, 10Y falls 10-15 bps (bull steepener) → equities rally 1-2%, VIX falls 2-3 points",
+          "Market currently pricing 'neutral' hold (no major repricing expected) — FOMC decision is 50/50 on whether Powell signals cuts or holds firm; binary event risk is real",
+          "Economic data into Thursday (jobless claims, inflation) will update market expectations — if data surprises hot, FOMC forced to signal no cuts, triggering bear flattener; if soft, dovish surprise possible",
+          "Guidance on future rate path is MORE important than decision itself — market will react more to Powell's comments on 2027 cuts than to whether FOMC holds today"
+        ],
+        "so_what": "On the desk: clients MUST have two scenarios ready: (1) If hawkish hold Thursday, recommend selling long duration (10Y puts, long bond positions), reduce equity longs in growth, buy 2Y outright for carry. (2) If dovish surprise Thursday, reverse — buy 10Y, increase growth equity exposure, sell 2Y. Run sensitivity on your book TODAY so you can pivot instantly after FOMC press release and Powell Q&A."
+      }
+    ],
+    "narrative": "US equities edged higher on December 9 as moderating volatility (VIX −1.43 to 21.83) offset Middle East security tensions and supply-chain de-risking headlines, with the S&P 500 at 7272 (up 0.40%) reflecting risk-on momentum despite Houthi attacks on Saudi Kingdom Tower. The 2s10s curve remains historically flat at 22 basis points (10Y at 5.01%, 2Y at 4.79%, both unchanged on the day), signaling markets expect the Federal Reserve to hold policy steady Thursday and maintain elevated real rates, constraining multiple expansion for growth equities. Supply-chain reorientation away from China (EU targeting magnets and inverters for localization), intensifying EV competition (Rivian's new autonomous system challenging Tesla's FSD premium), and geopolitical tail risks (Houthi escalation, Strait of Hormuz closure probability rising) are secondary headwinds overshadowed by the structural macro backdrop: a Fed holding course on inflation concerns, USD strengthening modestly into the geopolitical risk, and equity gains capped by duration pressure and constrained long-term rate expectations."
+  },
+  {
     "date": "2026-12-08",
     "blocks": [
       {
