@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T23:15:09.961Z",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:10:15.666Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7244",
-      "change": "+32 (+0.45%)",
+      "value": "7272",
+      "change": "+29 (0.40%)",
       "up": true
     },
     {
@@ -22,38 +22,38 @@
     },
     {
       "name": "~DXY",
-      "value": "N/A",
-      "change": "N/A",
+      "value": "1.0863 EUR/USD",
+      "change": "-0.0008",
       "up": false
     },
     {
       "name": "VIX",
-      "value": "23.26",
-      "change": "+1.59",
-      "up": true
+      "value": "21.83",
+      "change": "-1.43",
+      "up": false
     }
   ],
   "stories": [
     {
-      "headline": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
+      "headline": "[2026-12-09] Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark",
       "source": "Reuters",
-      "summary": "Treasury Secretary Bessent announced escalated sanctions targeting Iran's oil transport infrastructure amid broader economic pressure on Tehran. Fresh restrictions aim to further constrain Iranian crude exports and foreign revenue.",
-      "why_matters": "Oil sanctions directly drive WTI volatility (up $3.95/bbl today) and inflation expectations affecting Fed policy.",
+      "summary": "A Houthi attack damaged Saudi Kingdom Tower in Riyadh and wounded 13 people. This marks the latest escalation in regional security tensions affecting Middle East geopolitics.",
+      "why_matters": "Geopolitical risk in the Middle East typically pressures oil markets and increases volatility in US equities and risk assets.",
       "tag": "Macro"
     },
     {
-      "headline": "US House tees up Wednesday vote to extend government funding and avert shutdown",
-      "source": "Reuters",
-      "summary": "The House is preparing a vote to extend government funding, preventing a shutdown scenario. The measure addresses near-term budget continuation ahead of year-end.",
-      "why_matters": "Shutdown risk and fiscal uncertainty can trigger equity volatility and Treasury demand flight-to-safety moves.",
-      "tag": "Rates"
+      "headline": "[2026-12-09] Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+      "source": "CNBC",
+      "summary": "Rivian is launching a new autonomous driving system to compete more directly with Tesla's offerings. The move signals intensifying competition in the EV and autonomous vehicle sector.",
+      "why_matters": "EV and autonomous driving capabilities are key growth drivers for equities; this development affects competitive positioning in a high-valuation sector.",
+      "tag": "Equities"
     },
     {
-      "headline": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
-      "source": "CNBC",
-      "summary": "Analysts upgraded Johnson & Johnson's price target alongside updates on Boeing's delivery cadence. The moves reflect sector-specific confidence shifts among major blue-chip holdings.",
-      "why_matters": "J&J and Boeing are core S&P 500 weights; analyst upgrades support equity momentum observed in today's +0.45% gain.",
-      "tag": "Equities"
+      "headline": "[2026-12-09] EU to target magnets, inverters as first step to cut reliance on China",
+      "source": "Reuters",
+      "summary": "The EU is prioritizing supply-chain diversification by targeting magnets and inverters to reduce Chinese dependency. This is part of broader de-risking efforts in critical technologies.",
+      "why_matters": "Supply-chain reorientation away from China has implications for US industrial policy, trade dynamics, and equity performance in materials and manufacturing sectors.",
+      "tag": "Macro"
     }
   ],
   "calendar": [
@@ -61,26 +61,26 @@
       "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "FOMC policy decision and guidance will determine near-term Treasury yield direction and equity risk sentiment."
+      "note": "FOMC decision and guidance drive medium-term rate expectations and market repricing; critical for 10Y/2Y trajectory."
     },
     {
       "day": "Thu",
       "event": "Economic Policy Uncertainty",
       "importance": "medium",
-      "note": "EPU index readings can signal market stress and correlate with VIX movements amid geopolitical tensions."
+      "note": "EPU index measures macroeconomic policy risk and can correlate with VIX spikes and equity volatility."
     },
     {
       "day": "Thu",
       "event": "Federal Funds Data",
       "importance": "high",
-      "note": "Fed funds effective rate and volume data provide insight into monetary transmission and liquidity conditions."
+      "note": "Actual fed funds rates and reserve data confirm policy implementation and money market functioning."
     }
   ],
   "concept": {
-    "title": "Oil Sanctions & Rate Lock-In",
-    "one_liner": "Fresh Iran sanctions tighten crude supply while Treasury yields remain anchored, creating stagflationary crosscurrents.",
-    "explanation": "Iran oil transport sanctions pushed WTI up $3.95 to $86.72, signaling inflation pressure. Yet 10Y and 2Y Treasuries held flat at 5.01% and 4.79%, suggesting markets have priced in a persistent higher-rate regime. VIX ticked up 1.59 to 23.26, reflecting geopolitical risk and uncertainty ahead of Thursday's FOMC decision.",
-    "market_link": "Energy inflation and stable long-end yields typically support equities in a \"higher for longer\" regime, explaining the S&P 500's modest +0.45% advance despite rising geopolitical premium."
+    "title": "Geopolitical Risk Premium vs. Risk-Off Sentiment",
+    "one_liner": "Middle East tensions and de-risking supply chains compete for investor attention against a modestly bullish equity close and lower VIX.",
+    "explanation": "The S&P 500 closed up 0.40% with VIX falling 1.43 points, suggesting risk appetite remains intact despite Houthi attacks on Saudi infrastructure and broader Middle East instability. Meanwhile, EU moves to decouple from Chinese supply chains signal structural macro shifts that could inflate near-term uncertainty costs. The flat yield curve (10Y at 5.01%, 2Y at 4.79%) indicates markets are pricing limited near-term rate cuts, constraining equity multiple expansion.",
+    "market_link": "Headline geopolitical shocks (Houthi attacks, Iran-UK espionage) typically spike VIX and oil, but today's low volatility and stable UST levels suggest the market views these as transient tail risks rather than catalysts for major regime shifts."
   },
-  "narrative": "Equities edged higher (+0.45%) on selective sector upgrades while crude surged on Iran sanctions, yet Treasury yields remained flat and VIX ticked up, signaling investors are pricing geopolitical and fiscal uncertainty ahead of Thursday's FOMC release."
+  "narrative": "US equities edged higher on December 9 as moderating volatility (VIX -1.43) offset Middle East security tensions and supply-chain de-risking headlines. With the 10Y/2Y curve flat and Treasury yields unchanged, markets await Thursday's FOMC decision to guide the next leg of monetary policy, while geopolitical risk remains a secondary headwind to generally constructive equity momentum."
 }
