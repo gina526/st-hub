@@ -1,5 +1,131 @@
 [
   {
+    "date": "2026-12-10",
+    "blocks": [
+      {
+        "term": "2Y UST Yield + Hawkish Fed Signal",
+        "category": "rates",
+        "bullets": [
+          "2Y at 4.83%, up 4 bps today — most sensitive Fed policy indicator moved higher on hawkish messaging",
+          "Hawkish Fed = market repricing fewer rate cuts in 2027; 2Y rose while 10Y stable (5.01%) = bear flattener dynamic",
+          "2Y tracks Fed funds expectations over next 24 months; 4 bps move signals traders adding probability to hold/hike vs cut cycle",
+          "Real rates (nominal minus inflation expectations) are rising; tighter financial conditions pressure growth stocks and high-multiple names",
+          "Bear flattener = 2Y outpacing 10Y up = Fed policy shock dominating, not long-end (deficits/term premium) concerns"
+        ],
+        "so_what": "On the desk, you're selling 2Y when Fed talks hawkish because positioning gets repriced fast; clients hedge by selling duration and rotating into cash, so your flow shows up in 2Y forwards and floating-rate notes first—hedge your exposure early before the vol spike."
+      },
+      {
+        "term": "10Y UST Yield Stability at 5.01%",
+        "category": "rates",
+        "bullets": [
+          "10Y unchanged at 5.01% despite 4 bps 2Y rise = long end (10+ years) decoupled from near-term Fed policy shock",
+          "10Y set by growth, inflation, and term premium (compensation for holding long bonds vs rolling short bonds); Fed signal alone doesn't move it as much as 2Y",
+          "Flat response suggests market has 10Y 'anchored' — consensus is inflation will moderate by 2030s, offsetting any near-term rate persistence",
+          "If 10Y had spiked on hawkish Fed (as it would in a fiscal breakout scenario), that would signal deficits or long-end inflation expectations rising",
+          "Steepness of 2s10s spread narrowing (2Y rising faster) = bear flattener, typical of hawkish shock with stable long-end beliefs"
+        ],
+        "so_what": "Clients trading 2s10s spreads are watching this closely; if 10Y stays anchored and 2Y keeps rising, the spread trades tighter, hurting steepeners and helping flatteners—your desk needs to know who's positioned for what (traders vs. hedgers) to anticipate flow when the data lands Thursday."
+      },
+      {
+        "term": "S&P 500 at 7248 (+0.05%, +4 pts)",
+        "category": "equities",
+        "bullets": [
+          "S&P 500 barely moving (7248, +4 pts) despite hawkish Fed and 2Y rate spike = equity market pricing in structural support (defense spending, protectionism)",
+          "Flat response suggests growth stock headwind from higher rates is offset by cyclical/value tailwind from fiscal stimulus and China import bans",
+          "Real rates rising (2Y +4 bps on hawkish talk) is structurally negative for high-multiple, long-duration growth (mega-cap tech, unprofitable growth); but defense contractors and domestic auto are bid",
+          "Sector rotation happening: energy +0.63 on oil inflation play, defense/industrials likely outperforming, while growth (unprofitable SaaS, biotech) lagging",
+          "Volume and breadth will tell the story Thursday after FOMC; if S&P rallies, it's cyclical-led; if it falls, growth repricing is winning"
+        ],
+        "so_what": "Your equity sales calls need to segment clients by sector: growth managers are defensive/de-risking (you're fielding redemption calls and shift-to-cash talk), while value/cyclical managers are nibbling on dips—tailor your EDV/flow commentary to what their PM actually owns."
+      },
+      {
+        "term": "VIX at 21.83 (down -1.43)",
+        "category": "volatility",
+        "bullets": [
+          "VIX fell 1.43 pts to 21.83 despite hawkish Fed and rate spike = volatility pricing in orderly policy transition, not crisis",
+          "VIX in 15-25 range = normal uncertainty zone; not complacency (<15) but not stress (>25) — market is comfortable with higher rates IF they're signaling inflation victory",
+          "Compression in VIX = options are cheap relative to expected moves; when FOMC/EPU data hit Thursday, vol can spike 1-2 vega points fast if surprise hit",
+          "Low VIX environment favors spreads (put spreads, call spreads) over outright puts; long gamma (short vega) strategies get hurt if vol spikes",
+          "Mean reversion risk: if data Thursday shows hawkish Fed resolved (not more hawkish), VIX could spike as positioning unwinds and 'complacency trade' reverses"
+        ],
+        "so_what": "Volatility desk is selling (or staying short) because low VIX means option premium is thin—your trading and hedging costs are cheap, but you're exposed to a Thursday surprise; clients buying puts pay you low premiums, so size your positions knowing vol can jump 3-5 vega if FOMC is a shock."
+      },
+      {
+        "term": "DXY / USD Strength Backdrop",
+        "category": "fx",
+        "bullets": [
+          "DXY not provided today (N/A), but Fed hawkish pivot + 2Y yield rise = USD typically strengthens (higher rates attract capital, safe haven from protectionism)",
+          "Strong USD is headwind for US multinationals (foreign earnings convert back to fewer dollars), EM borrowers (USD debt gets more expensive to service), and commodity exporters",
+          "EUR is ~57% of DXY; if Fed is more hawkish than ECB, EUR/USD falls, DXY rises — classic divergence trade",
+          "Protectionist policy (Chinese vehicle ban) often coincides with USD strength (confidence in domestic assets, risk-off positioning favors safe-haven currencies)",
+          "Oil typically priced in USD; strong USD makes crude more expensive for non-US buyers, moderating demand—but oil +0.63 today suggests supply/geopolitical concerns overriding FX headwind"
+        ],
+        "so_what": "FX desk is tracking whether hawkish Fed will drive sustained USD strength; if so, your flow on EUR/USD forwards will be one-directional (shorts from importers, long-USD hedges from corporates)—watch for EM currency stress if DXY index breaks higher, that's when carry unwinds."
+      },
+      {
+        "term": "Oil (+$0.63 to $84.21) + Stagflationary Dynamic",
+        "category": "energy",
+        "bullets": [
+          "Oil up $0.63 to $84.21 on hawkish Fed (counterintuitive but explainable: fiscal spending + geopolitical risk premium offset rate headwinds)",
+          "Military spending increase (Congress bill) = demand impulse for defense/aerospace; also geopolitical tensions can support oil risk premium despite higher rates",
+          "Chinese vehicle ban = protectionism, domestic auto stimulus, but also de-escalation risk removed (less China cooperation on Middle East stability) = oil risk premium embedded",
+          "Oil spike + hawkish rates = stagflationary signal (inflation not collapsing, growth slowing); energy producers and oil-sensitive sectors (airlines, shipping, chemicals) face margin squeeze",
+          "Real rates rising + oil rising = competing forces; if real rates stay elevated AND oil doesn't fall, that's a margin compression story for cyclicals"
+        ],
+        "so_what": "Energy sector sales: clients hedging oil exposure are paying up in forward markets (contango structure); if oil holds $84+, you're selling upside calls and buying downside puts for refiners, but structuring around stagflation (rates stay higher longer, demand softens)—hedge recommendations shift to collar strategies, not outright longs."
+      },
+      {
+        "term": "Hawkish Fed + Protectionism = Bear Flattener + Cyclical Outperformance",
+        "category": "macro",
+        "bullets": [
+          "Bear flattener: 2Y +4 bps (Fed hawkish, cuts priced out), 10Y flat (growth inflation beliefs anchored) = curve flattening on the front end",
+          "Protectionism (Chinese vehicle ban, military spending boost) = fiscal tailwind for cyclicals (defense, domestic auto, steel, transportation) even if rates rise",
+          "Hawkish Fed + fiscal stimulus = tighten financial conditions on growth assets but support inflation and cyclical margins; stagflation cocktail (inflation persists, growth slow)",
+          "Congress military budget + trade barriers = demand injection in specific sectors but also inflation/cost input squeeze across economy; Fed stays hawkish longer",
+          "Market betting on 'muddle through': rates stay higher (no aggressive cuts), but fiscal supports prevent recession; equities flat, cyclicals rotate outward"
+        ],
+        "so_what": "Your algo/flow desk is seeing sector flows shift: growth hedge-selling (long puts), cyclical/value nibbling (covered calls, ratio spreads)—tactical rotation into defensives and cyclicals, tactical out of mega-cap growth; position your flow advice around 'higher for longer' rates with sticky cyclical demand."
+      },
+      {
+        "term": "Economic Policy Uncertainty (EPU) + FOMC Communications Thursday",
+        "category": "macro",
+        "bullets": [
+          "EPU index (released Thu) measures policy-driven uncertainty from fiscal, trade, and regulatory shocks; Thursday release is on calendar as 'medium importance'",
+          "EPU typically spikes when: trade wars (China vehicle ban fits this), Fed hawkish surprises, fiscal cliff risks, regulatory crackdowns",
+          "FOMC press release (high importance, Thu) will clarify whether hawkish tone is 'we're done and holding' vs. 'we may hike again if inflation sticky' — market repricing of 2027 path hinges on this language",
+          "Federal Funds effective rate data (high importance, Thu) confirms actual overnight rate execution; if Fed raised target but Fed Funds trading below (soft landing bet) vs. above (crisis liquidity concerns), that signals market interpretation",
+          "Thursday's trifecta (FOMC + EPU + Fed Funds data) = potential repricing of entire 2027 rate path; volatility likely to spike if any surprise"
+        ],
+        "so_what": "Desk-wide hedging Thursday morning: trading desk takes smaller size ahead of 2pm FOMC (reduces gamma risk), flow desk prepositions for client call volume surge post-announcement, credit desk updates spread assumptions, equity sales brief PMs on sector implications—Thursday is a 'reduce positioning and prepare for flow' day, not a day to build new risk."
+      },
+      {
+        "term": "Concept: Stagflationary Crosscurrents",
+        "category": "fundamental",
+        "bullets": [
+          "Stagflation = stagnant growth (low/negative GDP) + persistent inflation (high CPI); opposite of benign disinflation that lets Fed cut freely",
+          "Today's mix: hawkish Fed (inflation not dead) + military/fiscal spending (supports demand) + trade barriers (cost-push inflation) + flat S&P (+0.05%) = slow growth, persistent inflation",
+          "In stagflation, traditional 'rate cut = stocks rally' breaks down; cuts come AFTER growth already slowed and earnings fell (recession already priced in); no free lunch",
+          "Rates stay higher in stagflation because Fed can't cut hard without reigniting inflation; long-duration growth assets (high P/E tech, long-duration bonds) underperform",
+          "Cyclical and energy outperformance = inflation hedge; duration and growth underperformance = inflation can't be escaped with 'growth narrative' anymore"
+        ],
+        "so_what": "Your narrative to clients shifts: not 'Fed will cut soon' (they won't, in this scenario) but 'rates stay higher, focus on inflation hedges (cyclicals, energy, real assets) and de-risk duration'—this changes everything from portfolio construction (less tech, more value) to hedging (rates up = sell bonds, buy inflation forwards, short duration)."
+      },
+      {
+        "term": "Real Rates + Duration Sensitivity",
+        "category": "fundamental",
+        "bullets": [
+          "Real rate = nominal yield minus inflation expectations; rising real rates (higher nominal, stable inflation expectations) = tightening financial conditions",
+          "2Y real rate rising faster than 10Y (bear flattener) = Fed tightening near-term; long-end real rate more stable because long-term inflation expectations anchored",
+          "Higher real rates = higher discount rate for all future cash flows; worst for long-duration assets (growth stocks, long-duration bonds, 30Y mortgages)",
+          "Duration = price sensitivity to rate moves; 10Y bond has ~9 years duration, so 1% yield rise = ~9% price fall; growth stock P/E multiples similarly vulnerable to real rate increases",
+          "Investors reducing duration exposure (selling bonds, rotating to short-term cash, reducing long-dated growth exposure) = active de-risking on higher real rates narrative"
+        ],
+        "so_what": "Fixed income and equity sales: frame client conversations around 'real rates, not nominal'—if inflation drops but Fed holds rates, real rates rise, your duration-heavy portfolios (60/40, bond-heavy) take double damage; restructure around floating-rate and inflation-linked assets, reduce long-duration exposure, build barbell (short + long, avoid middle)."
+      }
+    ],
+    "narrative": "Markets are digesting a hawkish Fed pivot (2Y UST +4 bps to 4.83%, 10Y stable at 5.01% = bear flattener) colliding with fiscal protectionism and military spending boost, creating stagflationary crosscurrents: higher real rates press growth equities (S&P +0.05%, barely moving), but fiscal stimulus and trade barriers support cyclicals and energy (oil +$0.63 to $84.21). The curve is flattening on the front end because Fed policy is tightening near-term while long-end inflation expectations remain anchored; VIX compression to 21.83 (-1.43) signals orderly transition, but Thursday's FOMC presser, EPU data, and Fed Funds release carry high repricing risk—if Fed surprises even more hawkish, 2Y rallies further and growth rotation accelerates, triggering volatility spike and duration unwind."
+  },
+  {
     "date": "2026-12-09",
     "blocks": [
       {
