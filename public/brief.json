@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T15:10:15.666Z",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T02:34:59.050Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7272",
-      "change": "+29 (0.40%)",
+      "value": "7248",
+      "change": "4 (0.05%)",
       "up": true
     },
     {
@@ -16,14 +16,14 @@
     },
     {
       "name": "2Y UST",
-      "value": "4.79%",
-      "change": "0 bps",
+      "value": "4.83%",
+      "change": "4 bps",
       "up": true
     },
     {
       "name": "~DXY",
-      "value": "1.0863 EUR/USD",
-      "change": "-0.0008",
+      "value": "N/A",
+      "change": "N/A",
       "up": false
     },
     {
@@ -35,25 +35,25 @@
   ],
   "stories": [
     {
-      "headline": "[2026-12-09] Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark",
-      "source": "Reuters",
-      "summary": "A Houthi attack damaged Saudi Kingdom Tower in Riyadh and wounded 13 people. This marks the latest escalation in regional security tensions affecting Middle East geopolitics.",
-      "why_matters": "Geopolitical risk in the Middle East typically pressures oil markets and increases volatility in US equities and risk assets.",
-      "tag": "Macro"
-    },
-    {
-      "headline": "[2026-12-09] Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+      "headline": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
       "source": "CNBC",
-      "summary": "Rivian is launching a new autonomous driving system to compete more directly with Tesla's offerings. The move signals intensifying competition in the EV and autonomous vehicle sector.",
-      "why_matters": "EV and autonomous driving capabilities are key growth drivers for equities; this development affects competitive positioning in a high-valuation sector.",
-      "tag": "Equities"
+      "summary": "The Federal Reserve signaled a more hawkish stance in its recent decision, prompting analysts to raise price targets. This hawkish pivot reflects ongoing concern about inflation and may constrain near-term equity upside.",
+      "why_matters": "Hawkish Fed rhetoric supports higher rates and tighter financial conditions, directly impacting equity valuations and growth expectations.",
+      "tag": "Rates"
     },
     {
-      "headline": "[2026-12-09] EU to target magnets, inverters as first step to cut reliance on China",
+      "headline": "US Congress backs more money for military, drops plan for closer Israel ties",
       "source": "Reuters",
-      "summary": "The EU is prioritizing supply-chain diversification by targeting magnets and inverters to reduce Chinese dependency. This is part of broader de-risking efforts in critical technologies.",
-      "why_matters": "Supply-chain reorientation away from China has implications for US industrial policy, trade dynamics, and equity performance in materials and manufacturing sectors.",
+      "summary": "Congress approved additional military spending while backing away from closer Israel ties. The budget allocation reflects geopolitical priorities and defense sector support.",
+      "why_matters": "Increased defense spending supports cyclical equities and may sustain inflation, relevant to Fed policy outlook.",
       "tag": "Macro"
+    },
+    {
+      "headline": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "source": "CNBC",
+      "summary": "The House approved legislation banning Chinese vehicles from the US market through 2042, reinforcing protectionist trade policy. This move protects domestic auto manufacturers and aligns with broader China containment strategy.",
+      "why_matters": "Trade restrictions support domestic automotive and EV sectors but risk retaliatory measures affecting broader US equities and supply chains.",
+      "tag": "Equities"
     }
   ],
   "calendar": [
@@ -61,26 +61,26 @@
       "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "FOMC decision and guidance drive medium-term rate expectations and market repricing; critical for 10Y/2Y trajectory."
+      "note": "Official FOMC communications on monetary policy stance will drive rate expectations and equity/bond repricing across markets."
     },
     {
       "day": "Thu",
       "event": "Economic Policy Uncertainty",
       "importance": "medium",
-      "note": "EPU index measures macroeconomic policy risk and can correlate with VIX spikes and equity volatility."
+      "note": "EPU data tracks policy-driven uncertainty which influences volatility (VIX) and risk asset allocation decisions."
     },
     {
       "day": "Thu",
       "event": "Federal Funds Data",
       "importance": "high",
-      "note": "Actual fed funds rates and reserve data confirm policy implementation and money market functioning."
+      "note": "Federal Funds effective rate data confirms the Fed's actual execution of policy and impacts money market conditions and overnight financing costs."
     }
   ],
   "concept": {
-    "title": "Geopolitical Risk Premium vs. Risk-Off Sentiment",
-    "one_liner": "Middle East tensions and de-risking supply chains compete for investor attention against a modestly bullish equity close and lower VIX.",
-    "explanation": "The S&P 500 closed up 0.40% with VIX falling 1.43 points, suggesting risk appetite remains intact despite Houthi attacks on Saudi infrastructure and broader Middle East instability. Meanwhile, EU moves to decouple from Chinese supply chains signal structural macro shifts that could inflate near-term uncertainty costs. The flat yield curve (10Y at 5.01%, 2Y at 4.79%) indicates markets are pricing limited near-term rate cuts, constraining equity multiple expansion.",
-    "market_link": "Headline geopolitical shocks (Houthi attacks, Iran-UK espionage) typically spike VIX and oil, but today's low volatility and stable UST levels suggest the market views these as transient tail risks rather than catalysts for major regime shifts."
+    "title": "Hawkish Fed + Protectionism = Stagflationary Crosscurrents",
+    "one_liner": "Central bank hawkishness collides with trade barriers, supporting yields and defense spending but pressuring growth equities.",
+    "explanation": "The Fed's hawkish pivot, reflected in a 4 bps rise in 2Y yields and stable 10Y at 5.01%, signals extended rate persistence. Simultaneously, Congressional military spending increases and Chinese vehicle import bans signal fiscal stimulus and protectionism. Together, these create a stagflationary dynamic: higher rates curb growth (evident in modest S&P 500 gains of +0.05%), while trade barriers and defense outlays support inflation and cyclical/defense sectors. Oil's +$0.63 rise to $84.21 reflects this energy-inflation backdrop.",
+    "market_link": "Hawkish rates + fiscal protectionism = yield support, cyclical outperformance, but headwinds for high-multiple growth; VIX compression (-1.43) suggests complacency ahead of policy clarity."
   },
-  "narrative": "US equities edged higher on December 9 as moderating volatility (VIX -1.43) offset Middle East security tensions and supply-chain de-risking headlines. With the 10Y/2Y curve flat and Treasury yields unchanged, markets await Thursday's FOMC decision to guide the next leg of monetary policy, while geopolitical risk remains a secondary headwind to generally constructive equity momentum."
+  "narrative": "Markets are digesting a hawkish Fed stance and elevated fiscal/military spending against a backdrop of trade protectionism, which together support rates (2Y +4 bps to 4.83%) and crude (+0.63 to $84.21) but constrain broad equity momentum (S&P +0.05%, VIX -1.43). Today's focus shifts to FOMC communications and economic policy uncertainty readings on Thursday."
 }
