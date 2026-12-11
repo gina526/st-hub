@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T02:34:59.050Z",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T05:29:10.841Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7248",
-      "change": "4 (0.05%)",
-      "up": true
+      "value": "7035",
+      "change": "-213 (-2.93%)",
+      "up": false
     },
     {
       "name": "10Y UST",
-      "value": "5.01%",
-      "change": "0 bps",
+      "value": "4.92%",
+      "change": "-9.0 bps",
       "up": true
     },
     {
       "name": "2Y UST",
-      "value": "4.83%",
-      "change": "4 bps",
+      "value": "4.78%",
+      "change": "-5.0 bps",
       "up": true
     },
     {
@@ -28,32 +28,32 @@
     },
     {
       "name": "VIX",
-      "value": "21.83",
-      "change": "-1.43",
+      "value": "20.73",
+      "change": "-1.10",
       "up": false
     }
   ],
   "stories": [
     {
-      "headline": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
-      "source": "CNBC",
-      "summary": "The Federal Reserve signaled a more hawkish stance in its recent decision, prompting analysts to raise price targets. This hawkish pivot reflects ongoing concern about inflation and may constrain near-term equity upside.",
-      "why_matters": "Hawkish Fed rhetoric supports higher rates and tighter financial conditions, directly impacting equity valuations and growth expectations.",
-      "tag": "Rates"
-    },
-    {
-      "headline": "US Congress backs more money for military, drops plan for closer Israel ties",
+      "headline": "[2026-12-11] Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
       "source": "Reuters",
-      "summary": "Congress approved additional military spending while backing away from closer Israel ties. The budget allocation reflects geopolitical priorities and defense sector support.",
-      "why_matters": "Increased defense spending supports cyclical equities and may sustain inflation, relevant to Fed policy outlook.",
+      "summary": "Israel's former military chief Eisenkot has replaced Netanyahu as prime minister, establishing a new government coalition. The transition marks a significant political shift in the region amid ongoing geopolitical tensions.",
+      "why_matters": "Political instability in the Middle East can affect oil prices, defense spending, and broader market risk sentiment.",
       "tag": "Macro"
     },
     {
-      "headline": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-      "source": "CNBC",
-      "summary": "The House approved legislation banning Chinese vehicles from the US market through 2042, reinforcing protectionist trade policy. This move protects domestic auto manufacturers and aligns with broader China containment strategy.",
-      "why_matters": "Trade restrictions support domestic automotive and EV sectors but risk retaliatory measures affecting broader US equities and supply chains.",
+      "headline": "[2026-12-10] Stocks sell off with AI shares, bonds get safe-haven bid",
+      "source": "Reuters",
+      "summary": "Equities declined sharply with technology and AI-related stocks leading losses, while investors rotated into bonds as a risk-off trade. The selloff reflects broader market uncertainty and demand for lower-risk assets.",
+      "why_matters": "Concentration in AI equities and their sharp reversal signals potential valuation concerns and volatility in key market drivers.",
       "tag": "Equities"
+    },
+    {
+      "headline": "[2026-12-10] US House backs resolution seeking to end Iran war",
+      "source": "Reuters",
+      "summary": "The US House of Representatives passed a resolution aimed at ending military engagement in Iran, signaling a shift in Congressional sentiment. This move reflects growing legislative pressure to de-escalate regional conflict.",
+      "why_matters": "De-escalation expectations reduce geopolitical risk premiums in oil and equities, supporting the decline in crude and broader risk-off positioning.",
+      "tag": "Macro"
     }
   ],
   "calendar": [
@@ -61,26 +61,20 @@
       "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Official FOMC communications on monetary policy stance will drive rate expectations and equity/bond repricing across markets."
+      "note": "Federal Reserve communications drive near-term rate expectations and volatility across fixed income and equities."
     },
     {
       "day": "Thu",
       "event": "Economic Policy Uncertainty",
-      "importance": "medium",
-      "note": "EPU data tracks policy-driven uncertainty which influences volatility (VIX) and risk asset allocation decisions."
-    },
-    {
-      "day": "Thu",
-      "event": "Federal Funds Data",
       "importance": "high",
-      "note": "Federal Funds effective rate data confirms the Fed's actual execution of policy and impacts money market conditions and overnight financing costs."
+      "note": "Elevated uncertainty indices correlate with VIX spikes and equity selloffs, particularly relevant given current geopolitical and fiscal headwinds."
     }
   ],
   "concept": {
-    "title": "Hawkish Fed + Protectionism = Stagflationary Crosscurrents",
-    "one_liner": "Central bank hawkishness collides with trade barriers, supporting yields and defense spending but pressuring growth equities.",
-    "explanation": "The Fed's hawkish pivot, reflected in a 4 bps rise in 2Y yields and stable 10Y at 5.01%, signals extended rate persistence. Simultaneously, Congressional military spending increases and Chinese vehicle import bans signal fiscal stimulus and protectionism. Together, these create a stagflationary dynamic: higher rates curb growth (evident in modest S&P 500 gains of +0.05%), while trade barriers and defense outlays support inflation and cyclical/defense sectors. Oil's +$0.63 rise to $84.21 reflects this energy-inflation backdrop.",
-    "market_link": "Hawkish rates + fiscal protectionism = yield support, cyclical outperformance, but headwinds for high-multiple growth; VIX compression (-1.43) suggests complacency ahead of policy clarity."
+    "title": "Safe-Haven Rotation & Geopolitical De-Escalation",
+    "one_liner": "Political shifts in the Middle East and Congressional pushback on Iran conflict drive bond inflows, equities lower, and reduce oil risk premium.",
+    "explanation": "Netanyahu's ouster and the House resolution seeking to end Iran war reduce geopolitical risk, explaining why crude fell $0.63 and 10Y yields compressed 9 bps despite a 2.93% stock selloff. The VIX decline of -1.10 and bond safe-haven bid suggest investors are rotating out of equity risk rather than pricing in recession fears. This geopolitical relief is competing with AI-sector weakness and Treasury supply concerns.",
+    "market_link": "Bonds rallied (yields down) on reduced conflict premium; equities fell on AI weakness and profit-taking; oil fell on Iran de-escalation expectations."
   },
-  "narrative": "Markets are digesting a hawkish Fed stance and elevated fiscal/military spending against a backdrop of trade protectionism, which together support rates (2Y +4 bps to 4.83%) and crude (+0.63 to $84.21) but constrain broad equity momentum (S&P +0.05%, VIX -1.43). Today's focus shifts to FOMC communications and economic policy uncertainty readings on Thursday."
+  "narrative": "US equities fell 2.93% as AI shares sold off and investors rotated to safe-haven bonds, with 10Y yields declining 9 bps. Geopolitical de-escalation from Netanyahu's ouster and House passage of an Iran war resolution reduced regional risk, pulling crude down and supporting the equity-to-bond shift despite persistent fiscal uncertainty."
 }
