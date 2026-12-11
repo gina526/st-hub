@@ -1,5 +1,131 @@
 [
   {
+    "date": "2026-12-11",
+    "blocks": [
+      {
+        "term": "S&P 500 Selloff: -2.93% (down 213 pts to 7035)",
+        "category": "equities",
+        "bullets": [
+          "Index fell 213 points to 7035, marking a 2.93% decline — largest driver was AI sector rotation and profit-taking after sustained rally",
+          "AI-heavy tech stocks led losses; concentration risk in mega-cap AI names (Nvidia, Tesla, etc.) amplified the selloff",
+          "Decline occurred despite geopolitical relief and bond safe-haven bid, indicating equity weakness is sector-specific, not macro recession fear",
+          "VIX only down 1.10 to 20.73 suggests volatility dealers and options buyers are not panicking — suggests tradeable dip rather than structural breakdown",
+          "Profit-taking after Q4 gains and year-end rebalancing typical; investors rotated proceeds into Treasuries rather than cash or equities"
+        ],
+        "so_what": "Sales teams pitch this as a rebalancing opportunity: clients who are overweight growth/AI can trim here without capitulating; traders use the bounce to fade short-term momentum sellers and position for reversal into FOMC (Thursday). Mention that 2.93% is noisy; focus clients on earnings and Fed path, not daily swings."
+      },
+      {
+        "term": "10Y UST Yield: 4.92% (down 9 bps)",
+        "category": "rates",
+        "bullets": [
+          "10-year Treasury yield fell 9 basis points to 4.92% — driven by safe-haven demand and reduced geopolitical risk premium, NOT Fed rate cuts",
+          "9 bps move is material; reflects both equity selloff flight-to-safety AND de-escalation expectations reducing long-end term premium",
+          "Yield compression (down 9 bps) despite equity selloff is classic 'bull flattener' pattern: both yields fall, but long-end gets proportionally more demand",
+          "Still elevated by historical standards (pre-2022 norm was 2.0-2.5%); 4.92% reflects sticky inflation expectations and Treasury supply concerns",
+          "Duration buyers are bidding aggressively; 10Y real yield (nominal 4.92% minus inflation breakeven ~2.3%) around +2.6% = restrictive financial conditions"
+        ],
+        "so_what": "Fixed income sales use this to explain curve positioning: clients who want duration exposure should lean into steepeners (long 10Y, short 2Y) since 2Y is more Fed-sensitive and Thursday's FOMC could reset that. Bond traders: 10Y at 4.92% is support; break below 4.85% targets 4.75%. Supply calendar remains heavy; any equity bounce could trigger fresh selling."
+      },
+      {
+        "term": "2Y UST Yield: 4.78% (down 5 bps)",
+        "category": "rates",
+        "bullets": [
+          "2-year Treasury yield fell 5 basis points to 4.78% — smaller than 10Y move (5 bps vs. 9 bps) = 2s10s spread widened by 4 bps",
+          "2Y is the Fed rate proxy; smaller decline indicates market is NOT pricing imminent Fed cuts despite equity weakness — reflects hawkish Fed communications",
+          "Spread now 2s10s = 10Y 4.92% minus 2Y 4.78% = +14 bps — positive slope but historically flat; near inversion levels",
+          "If FOMC Thursday is hawkish, 2Y will stay pinned and 10Y could sell off → bear flattener (worst for bonds). If dovish, 2Y will fall sharply → bull steepener.",
+          "Failure of 2Y to decline with 10Y signals Fed credibility; market is not convinced by one day of risk-off; Thursday press release is pivot point"
+        ],
+        "so_what": "Rates traders live and die on 2Y moves around FOMC. Today's 5 bps decline tells you the market is staying disciplined — no panic pricing of cuts. Use this to manage curve positioning: if you're long 2Y duration into Thursday, you're betting on dovish surprise; if you're short, you're betting Powell stays hawkish. Sales: clients asking 'will they cut?' point to 2Y still at 4.78% and say 'market doesn't think so yet.'"
+      },
+      {
+        "term": "DXY / USD Index: N/A (data unavailable)",
+        "category": "fx",
+        "bullets": [
+          "DXY data missing from brief; however, geopolitical de-escalation (Netanyahu ouster, Iran war resolution) typically weakens USD as risk-off trade unwinds",
+          "Normally: de-escalation = risk-on = USD weakens (EM demand rises, carry trades funded); but today, equity selloff is offsetting that — creates mixed signals",
+          "If DXY is flat or weaker, it supports commodity prices and helps US multinationals (foreign earnings convert to more USD) — but crude is down on Iran relief, so commodity bid is NOT dominating",
+          "EUR/USD likely flat-to-higher if DXY is weaker; ECB remains hawkish, so USD weakness is relative (EM benefit more than EUR)",
+          "Watch DXY into FOMC: if Powell is dovish, DXY falls sharply (risk-on + Fed easing = USD weakness); if hawkish, DXY rallies"
+        ],
+        "so_what": "FX traders need to see DXY data to position Thursday; absence from brief suggests it's not dramatically moving. For S&T: if pitching cross-currency bonds or EM credit, explain that geopolitical relief is a one-day tailwind but Fed policy (Thursday) is the real driver. If DXY weakens, your USD-based clients get a boost on foreign holdings; if strengthens, headwind for exporters — position accordingly."
+      },
+      {
+        "term": "VIX: 20.73 (down 1.10)",
+        "category": "volatility",
+        "bullets": [
+          "VIX fell 1.10 to 20.73 — in the normal uncertainty band (15-25 range); shows equity selloff is profit-taking/rebalancing, NOT panic or structural risk",
+          "If markets were pricing in recession or crisis, VIX would spike to 25+; instead, it barely budged downward despite 2.93% S&P drop — indicates options market is calm",
+          "Calm VIX + big equity move = good environment for selling vol or buying cheap puts; if you think rally continues, buy call spreads (expensive outright calls)",
+          "Geopolitical de-escalation bid likely kept VIX from spiking despite equity weakness; if headline had been escalation, VIX would be 25-28 on same equity move",
+          "Thursday FOMC is a vol event; if Fed surprises, VIX could move 2-3 points rapidly; currently priced for status quo"
+        ],
+        "so_what": "Options traders: VIX at 20.73 is expensive enough to justify selling (IV Rank likely 50-70%), but not so high that shorts are death traps. Recommend put spreads over naked shorts; buy 19 puts, sell 17 puts (defined risk, 2-to-1 payoff). Sales teams: tell clients hedging costs are moderate; good window to put on tail risk before Thursday if they're nervous."
+      },
+      {
+        "term": "Geopolitical De-Escalation: Netanyahu Ouster & Iran War Resolution",
+        "category": "macro",
+        "bullets": [
+          "Israel's former military chief Eisenkot ousted Netanyahu, breaking political deadlock; new coalition signals shift from aggressive regional posture toward stability and negotiation",
+          "US House passed resolution seeking to end Iran war — legislative pushback on military engagement, reducing expectation of escalation into 2027",
+          "Mechanism: de-escalation removes geopolitical risk premium embedded in oil prices and equity volatility; markets price out tail risk (oil shock, rapid escalation)",
+          "Crude fell $0.63 on news; Middle East premium (Strait of Hormuz chokepoint risk) compressed; this is NOT demand destruction, but risk premium unwinding",
+          "Effect is directional but temporary: political coalitions are fragile; Eisenkot's government is minority-dependent; any internal shock could re-trigger escalation premium"
+        ],
+        "so_what": "Energy traders: crude relief is real but vulnerable to political shocks; use the bounce to cover shorts or take profits. S&T desk selling geopolitical hedges (oil calls, VIX calls, defense/aerospace puts) should recognize this relief is priced in now — if news deteriorates, those hedges snap back up. Macro strategists: frame this as removing a tail risk, not a structural economic improvement; don't extrapolate to energy sector earnings upgrades yet."
+      },
+      {
+        "term": "Safe-Haven Bond Rotation & Flight-to-Quality",
+        "category": "rates",
+        "bullets": [
+          "Bond inflows amid equity selloff is classic risk-off trade; 10Y yielding 4.92% is now attractive enough to pull equity allocators into fixed income",
+          "10Y real yield of ~260 bps (after inflation) is the highest in 2+ years; offers genuine compensation for duration risk — not a 'yield trap' — supports bid",
+          "Mechanism: equity volatility + geopolitical relief = investors reduce stock exposure, redeploy to Treasuries; not a recession bet (recession = Fed cuts = bond rally anyway), but a rebalancing trade",
+          "Safe-haven rotation is temporary if equities stabilize; bonds are vulnerable to reversal if earnings data is strong or FOMC is hawkish",
+          "Duration extension into year-end typical; pension funds, insurance, long-only funds rebalance annually — algorithmic buying into Treasuries likely automated"
+        ],
+        "so_what": "Bond salespeople: today's bond bid is algorithmic rebalancing + genuine yield value at 4.92%, not irrational flight-to-quality; clients can be confident in long positions. Traders: use strength to sell bonds into FOMC (hawkish bias likely); real yields are restrictive, and if Fed stays put, long-end reprices higher. Focus on 10Y 4.85-4.75% as support; break and it's a structural move."
+      },
+      {
+        "term": "AI Sector Concentration Risk & Profit-Taking",
+        "category": "equities",
+        "bullets": [
+          "AI mega-caps (Nvidia, Tesla, Meta, etc.) are outsized S&P 500 weights; concentration in 'Magnificent 7' means sector rotation can drive index moves without broad selloff",
+          "2.93% S&P decline may reflect 5-7% drop in AI names, offset by stability or gains elsewhere — indicates selective profit-taking, not capitulation",
+          "Valuation concern: AI stocks have run 30-50% in 2026; at current multiples (30-40x forward P/E for growth AI), any earnings miss or margin pressure triggers sharp repricing",
+          "Mechanism: momentum funds and volatility sellers get stopped out as AI stocks break key technical levels (e.g., 200-day moving averages); stops trigger more stops",
+          "Rotation into value/financials is healthy; long-term for AI remains intact (earnings growth supports valuations), but short-term 5-10% pullback is normal after such a run"
+        ],
+        "so_what": "Equity sales: frame AI selloff as consolidation, not breakdown; clients should use dips to add to AI holdings on fundamentals (Nvidia earnings still strong, capex cycle intact). Sector rotation specialists: momentum out of AI is opportunity to buy beaten-down financials (net interest margin expansion on steeper curve) and energy (geopolitical de-escalation = cheap hedge now). Avoid suggesting panic exits."
+      },
+      {
+        "term": "Basis Points (bps) & Yield Mechanics",
+        "category": "fundamental",
+        "bullets": [
+          "1 basis point (bps) = 0.01% = 1/100th of 1 percent; today's 10Y move of 9 bps = 0.09 percentage point move in yield",
+          "Bond price and yield move in opposite directions: 10Y yields down 9 bps means bond prices UP (longer-duration bonds gain ~$900 per $100k face value at current durations)",
+          "Duration: measure of a bond's price sensitivity to yield changes; 10Y Treasury has ~9 years of duration; every 1 bps yield move = ~9 bps price gain/loss",
+          "Spread: difference in yields; today 2s10s spread = 4.92% minus 4.78% = 14 bps; spread WIDENING (10Y fell more than 2Y) indicates long-end demand > short-end",
+          "Real yield = nominal yield minus expected inflation; at 10Y 4.92% and inflation expectations ~2.3%, real yield = ~260 bps = historically rich but non-negative"
+        ],
+        "so_what": "Essential literacy for any S&T role: clients ask 'what does it mean?' when you quote '9 bps move'; you explain that bond owners just made money on price appreciation, duration extends when yields fall, and that 14 bps 2s10s spread is relatively flat by history. Use bps constantly in conversation; it shows professionalism and helps clients visualize magnitude."
+      },
+      {
+        "term": "FOMC Press Release (Thursday) — High Importance Event",
+        "category": "macro",
+        "bullets": [
+          "Federal Reserve communications Thursday are THE driver of near-term market repricing; Powell's tone on inflation, rates, and growth will reset all expectations",
+          "Current market is pricing Fed holding rates (no cuts expected until 2027 Q1-Q2 at earliest); if Powell signals cuts incoming, 2Y yields fall sharply, curve steepens, risk-on rally",
+          "If Powell stays hawkish (inflation risks, restrictive stance needed), 2Y could actually rise, 10Y could sell off → bear flattener, equities under pressure, VIX rises",
+          "Economic Policy Uncertainty index also due Thursday; if uncertainty rises, VIX could spike even with flat Fed message — compounded volatility event",
+          "Guidance forward: watch for language shifts on 'data-dependent' (dovish/flexible), 'progress on inflation' (hawkish/restrictive), or 'financial conditions' (acknowledge tightening = cut bias)"
+        ],
+        "so_what": "Traders: position for Thursday by locking in levels now; if you think Fed will surprise dovish, leg into short 2Y duration, long curves. If you think hawkish, reverse it. Sales: prepare client calls for Friday morning; investors will want guidance on what FOMC means for their bond/equity allocations for 2027. Have talking points ready on rate cut timeline, curve steepening expectations, and credit spread impact."
+      }
+    ],
+    "narrative": "US equities fell 2.93% to 7035 as AI sector profit-taking and concentrated valuation concerns overwhelmed a broader safe-haven bond rally driven by geopolitical de-escalation. Netanyahu's ouster and the House resolution on Iran conflict removed risk premiums from oil and equities, sending 10Y Treasury yields down 9 bps to 4.92% and creating a classic bull-flattener pattern (2Y down only 5 bps to 4.78%, spreading the 2s10s to +14 bps). The VIX edged down just 1.10 to 20.73, signaling rebalancing rather than panic; the market is waiting for Thursday's FOMC press release and Economic Policy Uncertainty data to reset rate-cut expectations and determine whether the bond bid is structural (recession hedge) or tactical (temporary de-escalation relief). With real yields near 260 bps and Fed credibility intact, the near-term narrative hinges on Powell's tone: dovish surprise = equity bounce and curve steepening, hawkish hold = further bond selloff and energy sector consolidation."
+  },
+  {
     "date": "2026-12-10",
     "blocks": [
       {
