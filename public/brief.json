@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T05:29:10.841Z",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T05:23:02.547Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7035",
-      "change": "-213 (-2.93%)",
-      "up": false
+      "value": "7053",
+      "change": "18 (0.25%)",
+      "up": true
     },
     {
       "name": "10Y UST",
-      "value": "4.92%",
-      "change": "-9.0 bps",
+      "value": "4.93%",
+      "change": "1.0 bps",
       "up": true
     },
     {
       "name": "2Y UST",
       "value": "4.78%",
-      "change": "-5.0 bps",
+      "change": "0.0 bps",
       "up": true
     },
     {
@@ -28,53 +28,53 @@
     },
     {
       "name": "VIX",
-      "value": "20.73",
-      "change": "-1.10",
-      "up": false
+      "value": "26.23",
+      "change": "5.50",
+      "up": true
     }
   ],
   "stories": [
     {
-      "headline": "[2026-12-11] Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
+      "headline": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
       "source": "Reuters",
-      "summary": "Israel's former military chief Eisenkot has replaced Netanyahu as prime minister, establishing a new government coalition. The transition marks a significant political shift in the region amid ongoing geopolitical tensions.",
-      "why_matters": "Political instability in the Middle East can affect oil prices, defense spending, and broader market risk sentiment.",
-      "tag": "Macro"
-    },
-    {
-      "headline": "[2026-12-10] Stocks sell off with AI shares, bonds get safe-haven bid",
-      "source": "Reuters",
-      "summary": "Equities declined sharply with technology and AI-related stocks leading losses, while investors rotated into bonds as a risk-off trade. The selloff reflects broader market uncertainty and demand for lower-risk assets.",
-      "why_matters": "Concentration in AI equities and their sharp reversal signals potential valuation concerns and volatility in key market drivers.",
+      "summary": "US equities posted modest gains as technology selling pressure eased and oil prices declined. The S&P 500 advanced 18 points to 7053 on the session.",
+      "why_matters": "Market stabilization after volatility suggests risk appetite returning; tech strength is critical for equity valuations.",
       "tag": "Equities"
     },
     {
-      "headline": "[2026-12-10] US House backs resolution seeking to end Iran war",
+      "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "source": "CNBC",
+      "summary": "The FDA has approved Eli Lilly's Foundayo for Type 2 diabetes treatment, expanding its therapeutic scope beyond obesity indications. This regulatory approval opens new revenue streams for the pharmaceutical company.",
+      "why_matters": "Biotech regulatory wins drive sector sentiment and can support healthcare equity valuations amid broader market volatility.",
+      "tag": "Equities"
+    },
+    {
+      "headline": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
       "source": "Reuters",
-      "summary": "The US House of Representatives passed a resolution aimed at ending military engagement in Iran, signaling a shift in Congressional sentiment. This move reflects growing legislative pressure to de-escalate regional conflict.",
-      "why_matters": "De-escalation expectations reduce geopolitical risk premiums in oil and equities, supporting the decline in crude and broader risk-off positioning.",
+      "summary": "Crude oil declined as geopolitical tensions eased following a US House vote to limit Iran escalation and Netanyahu's political shift. WTI fell $0.63 to $84.21 per barrel.",
+      "why_matters": "Energy price relief reduces inflation risk and supports consumer purchasing power, benefiting broader macro growth expectations.",
       "tag": "Macro"
     }
   ],
   "calendar": [
     {
       "day": "Thu",
-      "event": "FOMC Press Release",
+      "event": "Federal Funds Data",
       "importance": "high",
-      "note": "Federal Reserve communications drive near-term rate expectations and volatility across fixed income and equities."
+      "note": "Federal funds effective rates provide real-time insight into Fed policy implementation and overnight rate market functioning."
     },
     {
       "day": "Thu",
-      "event": "Economic Policy Uncertainty",
+      "event": "H.15 Selected Interest Rates",
       "importance": "high",
-      "note": "Elevated uncertainty indices correlate with VIX spikes and equity selloffs, particularly relevant given current geopolitical and fiscal headwinds."
+      "note": "Broad interest rate snapshot tracks money market conditions and influences to Fed policy transmission across the yield curve."
     }
   ],
   "concept": {
-    "title": "Safe-Haven Rotation & Geopolitical De-Escalation",
-    "one_liner": "Political shifts in the Middle East and Congressional pushback on Iran conflict drive bond inflows, equities lower, and reduce oil risk premium.",
-    "explanation": "Netanyahu's ouster and the House resolution seeking to end Iran war reduce geopolitical risk, explaining why crude fell $0.63 and 10Y yields compressed 9 bps despite a 2.93% stock selloff. The VIX decline of -1.10 and bond safe-haven bid suggest investors are rotating out of equity risk rather than pricing in recession fears. This geopolitical relief is competing with AI-sector weakness and Treasury supply concerns.",
-    "market_link": "Bonds rallied (yields down) on reduced conflict premium; equities fell on AI weakness and profit-taking; oil fell on Iran de-escalation expectations."
+    "title": "Geopolitical Risk Deflation & Tech Stabilization",
+    "one_liner": "De-escalation in Iran tensions and pause in tech selloff support equity recovery despite elevated volatility backdrop.",
+    "explanation": "Oil's decline on reduced Iran war risk and House action signals easing geopolitical premium, while equities paused their tech downturn yesterday. VIX remains elevated at 26.23 (up 5.5 pts), indicating lingering caution, but the modest S&P 500 gain (0.25%) and strength in names like Meta suggest risk appetite may be stabilizing. This creates room for yields to settle as inflation expectations ease with energy prices.",
+    "market_link": "Energy disinflationary pressure + tech repricing + calmer geopolitical tone → potential for equities to hold recent gains and long-end yields to stabilize around 4.90%+"
   },
-  "narrative": "US equities fell 2.93% as AI shares sold off and investors rotated to safe-haven bonds, with 10Y yields declining 9 bps. Geopolitical de-escalation from Netanyahu's ouster and House passage of an Iran war resolution reduced regional risk, pulling crude down and supporting the equity-to-bond shift despite persistent fiscal uncertainty."
+  "narrative": "US equities ended modestly higher as a pause in tech selling and declining oil prices—driven by Iran escalation de-escalation—offset persistent elevated volatility (VIX 26.23). The 10Y Treasury held above 4.90% with minimal curve flattening, suggesting markets are pricing in a more stable growth trajectory as geopolitical and energy risks ease."
 }
