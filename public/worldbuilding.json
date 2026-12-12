@@ -1,5 +1,131 @@
 [
   {
+    "date": "2026-12-12",
+    "blocks": [
+      {
+        "term": "S&P 500 at 7053 (+18, +0.25%)",
+        "category": "equities",
+        "bullets": [
+          "Index closed 7053 on pause in tech selloff and energy disinflationary tailwind from oil decline to $84.21/bbl",
+          "0.25% gain modest but signals stabilization after volatility — indicates risk appetite not broken despite elevated VIX",
+          "Tech strength (Meta et al.) critical because tech is highest duration equity sector; repricing higher rates downward supports valuations",
+          "Equities held gains despite 10Y at 4.93% and 2Y at 4.78% — real rates (nominal minus inflation) falling as oil deflates inflation expectations",
+          "Sector rotation dynamic: modest gain masks potential rotation from growth (rate-sensitive) to value/financials (benefit from yield curve stability)"
+        ],
+        "so_what": "Sales pitch energy clients on the equity rally narrative — lower oil removes inflation risk, which lets Fed hold/cut longer, supporting equity duration. Flag to traders that tech repricing into lower real rates is fragile; watch for oil rebound or inflation surprise to reverse the trade."
+      },
+      {
+        "term": "10Y UST at 4.93% (+1 bps); 2Y UST at 4.78% (flat)",
+        "category": "rates",
+        "bullets": [
+          "10Y up 1 bps to 4.93% = long-end responding to energy de-escalation reducing inflation premium; growth outlook stabilizing",
+          "2Y flat at 4.78% = Fed policy expectations unchanged; market not pricing imminent cuts or hikes, holding steady on current rate trajectory",
+          "2s10s spread = 15 bps (10Y 4.93% minus 2Y 4.78%) — positive slope but tight; signals neither bull-steepening (risk-off growth scare) nor bear-flattening (hawkish surprise)",
+          "Minimal curve flattening despite modest S&P gain suggests market betting on stable growth, not soft-landing euphoria or recession scare",
+          "Real rates (nominal minus inflation expectations) falling as oil deflation removes upside inflation risk — supportive for duration assets like bonds and growth equities"
+        ],
+        "so_what": "Fixed income traders use the 2s10s spread as a Fed-policy-free signal: flat-to-steepening with stable 2Y is a 'Goldilocks' macro setup. For client advisory, 4.93% on 10Y is not 'cheap' but no longer 'punitive' if inflation moderates — position client duration based on oil stability assumption."
+      },
+      {
+        "term": "VIX at 26.23 (+5.50)",
+        "category": "volatility",
+        "bullets": [
+          "VIX spiked 5.5 points to 26.23 — elevated fear/uncertainty backdrop, well above calm threshold of <15, in 'normal uncertainty' upper range (15-25 is baseline)",
+          "VIX rise despite S&P flat/up is atypical; signals tail-risk hedging still active — institutional options buyers protecting against unwind of geopolitical de-escalation trade",
+          "At 26.23, options are expensive relative to 'calm' baseline; traders rotate to spreads (put spreads, call spreads, collars) over outright long puts to manage premium cost",
+          "Elevated VIX consistent with lingering geopolitical uncertainty (Iran tensions haven't fully resolved) + macro calendar risks (Fed data Thu) creating uncertainty",
+          "Mean-reversion setup: if geopolitical and macro data confirm stabilization, VIX should compress hard (spikes tend to fade unless structural)"
+        ],
+        "so_what": "Options desk uses 26.23 VIX as signal to sell premium via spreads to clients hedging; flow traders watch for VIX compression as confirmation of geopolitical de-escalation thesis. If VIX won't fall despite positive equity close, that's a warning sign the market is pricing in a 'sucker rally.'"
+      },
+      {
+        "term": "Oil Decline & Iran De-escalation Risk Premium Removal",
+        "category": "energy",
+        "bullets": [
+          "WTI crude fell $0.63 to $84.21/bbl — driven by US House vote to curb Iran war escalation and Netanyahu political shift reducing regional conflict tail risk",
+          "Oil geopolitical risk premium (the extra price buyers pay when Middle East tensions spike) is being repriced downward as escalation path closes",
+          "Mechanism: Strait of Hormuz (40% of seaborne oil passes through) is a chokepoint; Iran conflict or Israel escalation = supply disruption fears = oil premium. De-escalation removes that premium.",
+          "Oil decline = disinflationary shock to economy; lowers input costs for transportation, plastics, energy, inflation expectations → supports real rates falling, equities gaining duration",
+          "Energy sector headwind: oil explorers, upstream drillers benefit from higher oil but lose from de-escalation premium removal; downstream refiners, airlines, manufacturers benefit from lower oil prices"
+        ],
+        "so_what": "Commodity traders and macro strategists use oil moves as a leading inflation indicator — $0.63 drop confirms disinflationary tailwind, justifying longer-duration positioning in equities and bonds. Brief geopolitical clients on 'Iran premium gone' narrative but flag: if tensions reignite, oil can spike back above $85 fast, invalidating the disinflation thesis."
+      },
+      {
+        "term": "FDA Approval of Eli Lilly Foundayo (Type 2 Diabetes)",
+        "category": "equities",
+        "bullets": [
+          "Foundayo approved for Type 2 diabetes treatment (not just obesity) — expands addressable market, new revenue stream for Lilly; regulatory win in biotech",
+          "Mechanism: GLP-1 receptor agonist class (Ozempic, Mounjaro competitors) now has expanded indication label; more patients eligible = volume upside + pricing power",
+          "Approval removes regulatory overhang on Lilly stock; signals FDA comfort with safety/efficacy profile across broader patient population",
+          "Biotech regulatory wins drive sector sentiment because approval = de-risking of commercial thesis; support healthcare equity valuations in uncertain macro",
+          "Within context of brief: Eli Lilly strength is support for modest S&P 500 gain; healthcare is defensive sector less rate-sensitive than mega-cap tech, so Foundayo approval helps rotation to stability"
+        ],
+        "so_what": "Healthcare specialist salespeople use Foundayo approval as a fresh catalyst to pitch Lilly long and to frame healthcare as 'steady earnings visibility' vs. rate-sensitive tech. Equity derivatives desk flags that Lilly implied vol may compress post-approval, creating vol-selling opportunity."
+      },
+      {
+        "term": "Real Rates & Disinflationary Macro Regime",
+        "category": "fundamental",
+        "bullets": [
+          "Real rate = nominal yield minus inflation expectations (e.g., if 10Y is 4.93% and CPI breakeven is 2.3%, real rate ≈ 2.6%)",
+          "Oil decline to $84.21 lowers near-term inflation expectations; breakeven inflation rates across curve compress → real rates effectively fall even if nominal yields flat/up",
+          "Falling real rates = loosening financial conditions; makes growth assets (equities, credit) more attractive because discount rate on future cash flows falls",
+          "Disinflationary pressure from energy removes tail-risk of Fed staying hawkish longer; reduces likelihood of bear-flattening surprise (2Y spiking on hawkish shock)",
+          "Real rate regime shift from restrictive (2024-2025 hiking) to neutral/loose (now) is fundamental macro tailwind for duration assets; explains why bonds not selling off despite modest equity gain"
+        ],
+        "so_what": "Macro traders use real-rate calculation to build conviction on rate outlook independent of Fed guidance; falling real rates from energy disinflationary shock justify buying 10Y duration. Pitch to PM clients: 'Energy tailwind lowers terminal real rate, supports bond and long-equity positioning.'"
+      },
+      {
+        "term": "Risk-On / Risk-Off Framework & Today's Regime",
+        "category": "macro",
+        "bullets": [
+          "Today is 'Risk-On Lite' — equities modestly up (+0.25%), but VIX elevated (+5.50) = market buying risk assets but not confident yet",
+          "Classic risk-on signature: oil down (commodities), spreads likely tighter (credit), USD stable/weaker (safe-haven demand low) — consistent with risk appetite returning",
+          "NOT full risk-on because VIX >25 persists; indicates hedges still in place, tail-risk buyers still active, geopolitical tail hasn't fully resolved",
+          "Mechanism: Investors buy equities/credit because geopolitical premium removed (Iran), but keep hedges (long VIX, put spreads) because macro uncertainty (Fed data Thu, inflation trajectory) remains",
+          "If geopolitical fear fully resolves AND macro data confirm soft landing → VIX compression + curve steepen (10Y up more than 2Y) + broader risk-on (EM, HY outperform)"
+        ],
+        "so_what": "Traders use risk-on/risk-off framework to sanity-check today's moves — elevated VIX + modest equity gain = markets being cautiously optimistic, not euphoric. Flag to clients: if VIX falls to <20 without fresh bad news, curve steepens, and EM rallies, then geopolitical de-escalation thesis is 'live' and duration/risk positioning validates."
+      },
+      {
+        "term": "Federal Funds Rate & Monetary Policy Transmission (Thu Calendar Event)",
+        "category": "rates",
+        "bullets": [
+          "Federal Funds Data (Thu): actual effective Fed funds rate (overnight interbank lending rate) reflects Fed's real-time policy implementation, not just the Fed's 'target' range",
+          "Mechanism: Fed doesn't directly set rate; instead it conducts open-market operations (buying/selling Treasuries, reverse repo, lending facilities) to defend the target. Data shows whether Fed is successfully keeping overnight rate within target.",
+          "If effective Fed funds rate consistently above/below target → Fed tightness issues or policy drift; signals operational concern, not just policy intent",
+          "H.15 Selected Interest Rates (Thu): snapshot of money market rates (prime rate, SOFR, LIBOR equivalent) that underpin corporate lending; tracks transmission of Fed policy into real-world borrowing costs",
+          "These releases are 'high' importance because they confirm Fed policy is actually working as intended; can reveal if markets are losing faith in Fed control (rates drifting above target = hawkish surprise)"
+        ],
+        "so_what": "Fixed income traders watch Federal Funds Data for signs of Fed implementation failure (if effective rate too high, it's tightening unintended; if too low, loosening unintended). Sales use H.15 to brief clients on actual borrowing-cost environment — if SOFR spiking, credit stress is emerging despite Treasuries calm."
+      },
+      {
+        "term": "Duration Sensitivity & Price-Yield Relationship",
+        "category": "fundamental",
+        "bullets": [
+          "Duration = weighted-average time to receive bond cash flows; higher duration = more price-sensitive to yield changes (e.g., 10Y bond has ~8.5 yrs duration, falls ~8.5% if yields rise 1%)",
+          "Bond price and yield move OPPOSITE: 10Y Treasury at 4.93% means if yield falls to 4.80%, bond price rises; if yield rises to 5.10%, price falls",
+          "Rising real rates = tightening financial conditions; makes long-duration bonds (10Y, 30Y) fall in price, equities (esp. growth, long-duration cash flows) under pressure",
+          "Falling real rates (like today, from oil disinflationary shock) = loosening; duration assets rally (bond prices up, long-equity outperforms)",
+          "Tech/growth stocks are 'long duration' because earnings are far in future; they behave like bonds. Rising rates = tech falls. Falling real rates = tech rallies (explains Meta strength today despite market volatility)"
+        ],
+        "so_what": "Portfolio managers use duration to match bond/equity positioning; if real rates falling, overweight duration (long Treasuries, growth stocks). Traders use duration math to hedge: if long tech, short duration via selling long-end Treasuries or buying puts on 10Y futures."
+      },
+      {
+        "term": "Geopolitical Risk Premium & Inflation Expectations",
+        "category": "macro",
+        "bullets": [
+          "Geopolitical risk premium = extra yield/price that markets demand when conflict/supply-disruption risk rises (e.g., Iran tensions → oil premium → inflation premium on bonds)",
+          "Iran escalation → Strait of Hormuz closure risk → oil supply shock → inflation scare → 10Y yields rise, real rates rise, duration assets fall",
+          "De-escalation (US House Iran vote, Netanyahu shift) = risk premium removed → oil falls, inflation expectations ease, real rates fall, duration assets rally",
+          "Mechanism is non-linear: premium builds slowly (risk accumulates) but collapses fast (relief trades crowded). Today's $0.63 oil drop is day-1 unwind; could accelerate if geopolitical calm confirmed",
+          "Inflation breakeven (5Y breakeven inflation rate is ~2.3% now) is also embedded in nominal yields; as geopolitical premium exits, breakevens compress → 10Y up 1 bps despite oil collapse means real rate fell ~1-2 bps"
+        ],
+        "so_what": "Macro strategists use geopolitical premium framework to size positions: when premium high (Iran conflict), overweight defensive inflation hedges (TIPS, commodities, value stocks). When premium removed (today), rotate to duration/growth. Flag to clients: if geopolitical tensions reignite, premium snaps back and disinflationary trade unwinds fast."
+      }
+    ],
+    "narrative": "US equities stabilized at 7053 (+0.25%) as geopolitical de-escalation in Iran tensions and declining oil prices ($84.21, -$0.63) removed inflation risk premium from markets, lowering real rates despite flat 2Y at 4.78% and 10Y at 4.93%. The 2s10s spread remained tight at 15 bps with minimal curve flattening, suggesting markets are pricing a stable-growth scenario where energy disinflationary pressure allows the Fed to hold policy steady. However, elevated VIX at 26.23 (+5.50) and Thursday's key Federal Funds and H.15 interest rate releases signal lingering macro uncertainty—if geopolitical calm persists and data confirm soft landing, expect VIX compression and curve steepening to validate the de-escalation thesis, but any reignition of Iran conflict or inflation surprise would snap the premium back."
+  },
+  {
     "date": "2026-12-11",
     "blocks": [
       {
