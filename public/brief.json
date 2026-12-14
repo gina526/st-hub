@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T05:23:02.547Z",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T01:06:23.693Z",
   "market_levels": [
     {
       "name": "S&P 500",
@@ -22,8 +22,8 @@
     },
     {
       "name": "~DXY",
-      "value": "N/A",
-      "change": "N/A",
+      "value": "1.0782",
+      "change": "0.0021",
       "up": false
     },
     {
@@ -35,46 +35,52 @@
   ],
   "stories": [
     {
-      "headline": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-      "source": "Reuters",
-      "summary": "US equities posted modest gains as technology selling pressure eased and oil prices declined. The S&P 500 advanced 18 points to 7053 on the session.",
-      "why_matters": "Market stabilization after volatility suggests risk appetite returning; tech strength is critical for equity valuations.",
-      "tag": "Equities"
-    },
-    {
-      "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "headline": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
       "source": "CNBC",
-      "summary": "The FDA has approved Eli Lilly's Foundayo for Type 2 diabetes treatment, expanding its therapeutic scope beyond obesity indications. This regulatory approval opens new revenue streams for the pharmaceutical company.",
-      "why_matters": "Biotech regulatory wins drive sector sentiment and can support healthcare equity valuations amid broader market volatility.",
-      "tag": "Equities"
+      "summary": "Commentary suggests a shift in Fed policy stance under new leadership, with implications for how investors should position equity portfolios. The removal of downside protection expectations may alter risk-taking behavior in markets.",
+      "why_matters": "Direct impact on US equity valuations and market structure if Fed backstop is no longer assumed.",
+      "tag": "Rates"
     },
     {
-      "headline": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
+      "headline": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
       "source": "Reuters",
-      "summary": "Crude oil declined as geopolitical tensions eased following a US House vote to limit Iran escalation and Netanyahu's political shift. WTI fell $0.63 to $84.21 per barrel.",
-      "why_matters": "Energy price relief reduces inflation risk and supports consumer purchasing power, benefiting broader macro growth expectations.",
+      "summary": "Iran claimed to have deployed mines that damaged tankers in a strategic shipping chokepoint, though US officials disputed the account. The incident raises tensions around Middle East maritime security and energy supply routes.",
+      "why_matters": "Geopolitical risk in energy logistics could support crude volatility and inflation concerns for US markets.",
+      "tag": "Macro"
+    },
+    {
+      "headline": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+      "source": "Reuters",
+      "summary": "Canada and India reached a bilateral trade agreement including agricultural tariff reductions and cross-border investment commitments. The deal signals continued multilateral trade negotiation momentum outside traditional US frameworks.",
+      "why_matters": "Trade normalization in key sectors may ease global supply-chain pressures and support commodity and equity sentiment.",
       "tag": "Macro"
     }
   ],
   "calendar": [
     {
       "day": "Thu",
-      "event": "Federal Funds Data",
+      "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Federal funds effective rates provide real-time insight into Fed policy implementation and overnight rate market functioning."
+      "note": "Central bank policy announcement and forward guidance will directly drive rate expectations and equity repricing, especially given recent commentary on Fed put removal."
     },
     {
       "day": "Thu",
-      "event": "H.15 Selected Interest Rates",
+      "event": "Federal Funds Data",
       "importance": "high",
-      "note": "Broad interest rate snapshot tracks money market conditions and influences to Fed policy transmission across the yield curve."
+      "note": "Official Fed funds rate and policy stance publication impacts all fixed-income and equity valuation anchors."
+    },
+    {
+      "day": "Thu",
+      "event": "Economic Policy Uncertainty",
+      "importance": "medium",
+      "note": "Measure of policy-driven uncertainty can signal market stress and affect risk appetite for equities and credit."
     }
   ],
   "concept": {
-    "title": "Geopolitical Risk Deflation & Tech Stabilization",
-    "one_liner": "De-escalation in Iran tensions and pause in tech selloff support equity recovery despite elevated volatility backdrop.",
-    "explanation": "Oil's decline on reduced Iran war risk and House action signals easing geopolitical premium, while equities paused their tech downturn yesterday. VIX remains elevated at 26.23 (up 5.5 pts), indicating lingering caution, but the modest S&P 500 gain (0.25%) and strength in names like Meta suggest risk appetite may be stabilizing. This creates room for yields to settle as inflation expectations ease with energy prices.",
-    "market_link": "Energy disinflationary pressure + tech repricing + calmer geopolitical tone → potential for equities to hold recent gains and long-end yields to stabilize around 4.90%+"
+    "title": "Fed Put Erosion & VIX Repricing",
+    "one_liner": "Loss of downside protection expectations reshapes equity risk premiums in a higher-volatility regime.",
+    "explanation": "With commentary suggesting the Fed backstop (the 'put') has been removed under new leadership, markets are repricing tail-risk protection—evidenced by VIX jumping 5.5 points to 26.23 despite modest S&P gains. When investors lose the assumption of central-bank rescue, equity multiples compress and volatility expands. This 48-hour shift reflects a regime change in how market structure operates, with Thursday's FOMC release likely to crystallize policy direction.",
+    "market_link": "S&P 500 +0.25% (resilience amid uncertainty) vs VIX +5.50 (fear premium), 10Y steady at 4.93% (rates locked in by new regime expectations)"
   },
-  "narrative": "US equities ended modestly higher as a pause in tech selling and declining oil prices—driven by Iran escalation de-escalation—offset persistent elevated volatility (VIX 26.23). The 10Y Treasury held above 4.90% with minimal curve flattening, suggesting markets are pricing in a more stable growth trajectory as geopolitical and energy risks ease."
+  "narrative": "Equities edged higher (+0.25%) despite a sharp VIX spike (+5.50), reflecting market digestion of a potential Fed policy regime shift in which traditional downside protections may no longer apply. With FOMC guidance due Thursday and geopolitical tensions lingering (Strait of Hormuz, Ukraine), rates have stabilized around 4.93–4.78% while the dollar weakens slightly, signaling a rebalancing away from safe-haven positioning."
 }
