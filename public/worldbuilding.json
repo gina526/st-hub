@@ -1,5 +1,131 @@
 [
   {
+    "date": "2026-12-14",
+    "blocks": [
+      {
+        "term": "The Fed Put & Regime Shift",
+        "category": "fundamental",
+        "bullets": [
+          "Fed put = implicit market assumption that central bank will cut rates/inject liquidity if markets crash, creating downside protection for equities",
+          "Warsh commentary signals removal of this backstop under new Fed leadership — investors can no longer assume rescue in tail-risk scenarios",
+          "Mechanism: without put, equity risk premium must rise to compensate for unhedged downside → multiples compress, volatility expands",
+          "Market repricing is FORWARD-LOOKING: S&P only +0.25% but VIX +5.50 reflects immediate hedging demand and position adjustment",
+          "Regime shift from 'central bank as safety net' to 'central bank as neutral/hawkish player' fundamentally changes how to price tail risks and structure portfolios"
+        ],
+        "so_what": "On the desk: hedge ratios and downside protection assumptions you've been using for 2 years are now stale — recalibrate client risk models and pitch hedges (puts, collars, VIX calls) as new 'insurance baseline' rather than optional add-ons"
+      },
+      {
+        "term": "S&P 500 at 7053 (+0.25% resilience amid volatility spike)",
+        "category": "equities",
+        "bullets": [
+          "S&P closed +18 points to 7053 despite +5.50 VIX jump — suggests institutional bid supporting large-cap/mega-cap vs panic selling",
+          "Decoupling of price and vol (equities flat, fear premium up sharply) is classic 'repricing without forced liquidation' — portfolio managers rotating to hedges, not selling outright",
+          "Sector call: defensives (staples, healthcare) likely outperformed cyclicals yesterday as investors reduced beta exposure without fully exiting equities",
+          "Duration argument applies to equities too — if real rates stay high and Fed backstop removed, long-duration growth stocks (mega-cap tech, unprofitable names) face multiple compression risk",
+          "Thursday FOMC will confirm or deny the regime shift; if hawkish, equities have structural headwind; if dovish, this bounce could be sustained"
+        ],
+        "so_what": "Equity sales pitch: clients asking 'do we buy this dip?' need a two-part answer — (1) are we in a soft-landing scenario (Fed puts backstop back, equities rally) or (2) are we in a structural higher-rates, higher-vol regime (rotation into value/quality/dividends, not broad-market buying)? Use FOMC timing as your forcing function"
+      },
+      {
+        "term": "10Y UST at 4.93% (+1.0 bps) — the regime anchor",
+        "category": "rates",
+        "bullets": [
+          "10Y represents long-term growth + inflation + term premium expectations; +1 bps move is modest despite massive VIX and volatility in narratives",
+          "Stability of 10Y signals market CONVICTION that Fed will stay higher for longer — no flight-to-safety bond rally yet, suggesting equities repricing is volatility/structure play, not recession bet",
+          "10Y level of 4.93% implies discount rate for equity cash flows ~5-6% real (after inflation adjustments), tightening financial conditions vs 3% rates from 2 years ago",
+          "Positive carry on 10Y (locked in 4.93% yield) appeals to fixed-income buyers; lack of rally suggests institutional money sees rates staying sticky, not falling",
+          "If Fed cuts in 2027, 10Y should fall; if inflation re-emerges or deficits blow out, 10Y could rise above 5.5% — Thursday FOMC guidance is critical signal"
+        ],
+        "so_what": "Fixed-income desk pitch: 10Y at 4.93% is a 'hold' anchor — there's yield, there's not (yet) a growth scare driving flight-to-quality. For rates duration calls, watch if 10Y breaks above 5.0% (inflation/deficit risk) or falls below 4.75% (growth scare triggered by VIX repricing). Clients holding barbell (short duration + long Treasuries) are protected if yields fall; clients chasing yield in corporates are vulnerable"
+      },
+      {
+        "term": "2Y UST at 4.78% (flat, 0.0 bps) — the Fed policy signal",
+        "category": "rates",
+        "bullets": [
+          "2Y is pure Fed policy bet — no move today (0.0 bps) despite VIX spike tells you market is NOT betting on imminent Fed cuts despite removed put",
+          "2s10s spread = 4.93% - 4.78% = 15 bps, still positive (normal slope, not inverted) — market pricing gradual economic resilience, not recession",
+          "Flat 2Y despite Warsh commentary suggests consensus is Fed holds rates at current level or hikes further; cuts are priced for late 2027 at earliest",
+          "Mechanism: if Fed put truly removed AND 2Y stays flat, then market is pricing 'higher for longer' as new normal, not a temporary regime",
+          "2Y-10Y flattness (only 15 bps) is tight; if Fed cuts materialize, 2Y will fall much faster than 10Y → strong steepening signal (bull steepener if both fall modestly)"
+        ],
+        "so_what": "Rates trader pitch: 2Y at 4.78% is your 'no Fed put' confirmation — if market truly feared imminent cuts to rescue equities, 2Y would be rallying. Steepening trade (long 10Y, short 2Y) is attractive IF you believe Fed eventually pivots; flattening trade (short 10Y, long 2Y) if you think Fed holds/hikes and growth rolls over later"
+      },
+      {
+        "term": "DXY at 1.0782 (down 0.0021) — USD stabilization in regime shift",
+        "category": "fx",
+        "bullets": [
+          "DXY weakness (-0.21% move) despite 'higher for longer' Fed signals = risk-off alpha for dollar, not carry-trade unwind (yet)",
+          "EUR is ~57% weight in DXY; EUR/USD likely edging higher as ECB already dovish and US Fed potentially losing put backstop (USD typically strong in risk-off, but Fed credibility loss can paradoxically weaken USD if Fed seen as reactive/panicked)",
+          "Weak dollar + 10Y still at 4.93% = ECB likely cutting while Fed holds → term premium flipping to EUR favor over medium term",
+          "For US multinationals (60% of S&P earnings from overseas): weaker USD is 2-3% earnings tailwind, offsetting some of the multiple compression from higher rates",
+          "If Fed cuts in 2027 while ECB cuts more aggressively, DXY could break to 1.03-1.04 range (5-6% move), material headwind for exporters even with vol repricing"
+        ],
+        "so_what": "FX desk pitch: USD weakness into higher rates is a 'regime loss' signal — the dollar is not behaving as a pure rate-play. Clients hedging USD revenue exposure should NOT chase FX lower; implied vols are spiking (make hedges expensive). Those with long USD books have a 2-3 month window before Fed divergence vs ECB justifies covering; after that, structural fade likely"
+      },
+      {
+        "term": "VIX at 26.23 (+5.50 spike) — fear premium repricing",
+        "category": "volatility",
+        "bullets": [
+          "VIX jumped +5.50 points to 26.23 in a single day on modest S&P move (+0.25%) — this is structural repricing, not panic-forced liquidation",
+          "26.23 is elevated (normal is 12-18, stressed is 25+) but not crisis (crisis is >35); market is saying 'higher baseline vol, not crash scenario'",
+          "Mechanism: Fed put removal = tail risks no longer hedged by central bank → options demand spikes for downside protection (puts get more expensive) → implied vol rises → VIX rises",
+          "Current 26.23 level attractive for selling vol (if you believe regime stabilizes) but risky if Strait of Hormuz or other geopolitical flares up — keep position sizes modest",
+          "Thursday FOMC is massive vol event; if Fed signals cuts, VIX could collapse 3-5 points same day (mean reversion); if Fed stays hawkish, vol might push to 28-30 range"
+        ],
+        "so_what": "Volatility desk pitch: VIX at 26.23 is your sell signal IF you believe Fed put was just 'narrative' and market re-equilibrates; but DO NOT be overconfident — geopolitical triggers (Hormuz) or earnings disappointments can push this to 30+ quickly. Recommend selling 1-month VIX (front contract) rather than term structure until Thursday FOMC clarity; spreads (put spreads, call spreads) beat outright shorts in this regime"
+      },
+      {
+        "term": "Strait of Hormuz Geopolitical Risk & Oil Supply",
+        "category": "macro",
+        "bullets": [
+          "Iran claims mines hit five tankers in Strait of Hormuz; US denies — incident raises supply-chain risk in region responsible for ~30% of global maritime oil transit",
+          "Even unconfirmed incidents create risk premium: oil shippers demand higher insurance, refiners build inventory buffers, commodity options traders bid up tail hedges",
+          "Mechanism: oil supply disruption (or fear of it) → crude prices up → inflationary → Fed must stay higher longer (can't cut into inflation) → equities compress, bonds underperform, real rates stay elevated",
+          "Geopolitical risk premium is typically 5-15% of WTI price in Hormuz scenarios; if conflict escalates, $80 WTI could hit $95-100+ in 24-48 hours",
+          "Current energy market is NOT pricing acute crisis (oil didn't spike yesterday despite Hormuz news) — suggests market sees de-escalation risk as high; watch for hard escalation evidence (ship sinking, US military deployment) to confirm premium pricing"
+        ],
+        "so_what": "Commodities/energy desk pitch: Hormuz risk is a 'tail hedge for rates complex' story — brief your equity clients that oil >$90 kills 2027 Fed cut expectations and extends higher-rates regime 12 months. For traders, long-dated crude calls (3-6 month) offer asymmetric payoff; physical traders and refiners should NOT let geopolitical noise force inventory builds yet (premiums not fat enough to justify carry costs)"
+      },
+      {
+        "term": "Canada-India Trade Deal & Multilateral De-escalation",
+        "category": "macro",
+        "bullets": [
+          "Canada and India clinched tariff concessions + investment pledges — signals trade normalization OUTSIDE US frameworks, reducing supply-chain stress",
+          "Mechanism: bilateral deals between non-US players = less US dollar reliance, less US hegemonic pricing power, but also = more global trade flows = easier logistics = lower freight costs = disinflation tailwind",
+          "For US equities: disinflation from improved trade flow supports lower long-end rates (10Y could drift toward 4.75-4.85% if trend broadens) and lower inflation expectations → less pressure on Fed to stay hawkish",
+          "For commodities: normalized trade = more EM demand, steady commodity flows, reduces supply-shock tail risks (complements the Hormuz offset)",
+          "Risk: if US tariffs INCREASE (Trump 2.0 policy), bilateral deals elsewhere don't matter — US exceptionalism returns and terms-of-trade shift to US favor (USD stronger, inflation in US weaker, inflation in RoW higher)"
+        ],
+        "so_what": "Macro/emerging markets desk pitch: this deal is a 'soft landing' bull signal IF US avoids protectionism — brief clients that normalized global trade = slower Fed cuts (no crisis unwind) but also = steady equity earnings growth (not boom, not bust). If US tariffs spike, this deal becomes irrelevant; watch Trump transition period (Jan-Mar 2025+) for signals. Commodity exporters (Canada, India, Brazil) benefit; US import-competing sectors (manufacturing, labor-intensive goods) stay under pressure"
+      },
+      {
+        "term": "Bear Flattener Setup — Hawkish Fed + Rate Stability",
+        "category": "rates",
+        "bullets": [
+          "Classic bear flattener unfolding: 2Y FLAT (0.0 bps move) while 10Y up 1 bps on structural 'higher for longer' narrative — curve FLATTENING into Fed put removal",
+          "2s10s spread is only 15 bps (tight, historically); if 2Y stays at 4.78% and 10Y rises to 5.10%+, spread can tighten to <5 bps (inversion risk if 10Y rises faster)",
+          "Bear flattener mechanism: Fed NOT cutting (Warsh, removed put) → 2Y stays high. Long-end driven by deficits, term premium (investors demand higher yield to hold duration) → 10Y rises. Result: flattening.",
+          "Curve inversion (2Y > 10Y) is NOT immediate risk (still +15 bps buffer) but inversion process takes 2-4 months — plenty of time to position ahead",
+          "In bear flattener: duration-heavy bond portfolios underperform (10Y rises = prices fall more than 2Y); short-duration barbell strategies (short intermediate bonds, long front end) outperform"
+        ],
+        "so_what": "Fixed-income strategist pitch: curve flattening is your STRUCTURAL CALL, not a timing call — recommend moving duration to front-end (2Y), owning 10Y calls (or payer swaptions) if you believe term premium pushes 10Y above 5.1%, and avoiding 7-10Y intermediate bonds. Clients in barbell positioning (short duration + long Treasuries) are WRONG if duration is defined as 7-10Y; rebalance to 2Y longs + 10Y longs instead"
+      },
+      {
+        "term": "Real Rates & Financial Conditions Tightening",
+        "category": "fundamental",
+        "bullets": [
+          "Real rate = nominal yield minus inflation expectations; at 10Y 4.93% and CPI ~2.5%, real rate ~2.4% — HISTORICALLY HIGH vs 2010-2021 average of 0-0.5%",
+          "High real rates = tight financial conditions = headwind for growth, leverage, duration assets (long-duration equities, REITs, bonds); ONLY attractive for savers/retirees",
+          "Fed put removal exacerbates tightening: if Fed won't cut on weakness, real rates stay STICKY even if nominal rates fall (because inflation doesn't re-accelerate without demand shock)",
+          "Mechanism: real rates high + Fed put gone = dual squeeze on leverage: (1) financing costs up (can't roll cheap), (2) downside unhedged (can't rely on Fed). This is why VIX spiked despite modest equity move — leverage is repricing.",
+          "For 2027: if Fed does cut (soft landing), real rates fall IF inflation cooperates; if inflation re-accelerates or Fed overdoes hiking, real rates stay elevated → structural headwind for equities, credit, any leveraged asset"
+        ],
+        "so_what": "Credit/leverage desk pitch: real rates at 2.4% are a constraint on LBO financing, covenant flexibility, and EM FX borrowing. Brief PE clients that deal underwriting must assume higher WACC (weighted average cost of capital) — cost of equity up, cost of debt up, terminal multiples down. Existing leveraged positions (HY, syndicated loans, structured credit) are under pressure if Fed stays hawkish; refinancing risk is acute for 2026-2027 maturities. Defensive stance on new issuance; selective on stressed/distressed opportunities if cap tables rupture"
+      }
+    ],
+    "narrative": "Markets are pricing a regime shift: the removal of Fed backstop protection (the 'put') under new leadership is forcing equity risk premiums higher and volatility repricing upward, as evidenced by VIX spiking +5.50 to 26.23 despite S&P only +0.25%. The 2-10 year curve is flattening into this narrative, with 2Y locked flat at 4.78% and 10Y stable at 4.93%, signaling 'higher for longer' policy with no near-term cut relief — a classic bear flattener setup. Meanwhile, geopolitical tension in the Strait of Hormuz and trade normalization outside US frameworks (Canada-India deal) create offsetting pressures on oil and global supply chains, while real rates hover near 2.4% (10Y 4.93% minus inflation), constrain leverage and financial conditions, and anchor Tuesday's outcome to Thursday's FOMC guidance: a dovish pivot would relieve the repricing, but continued hawkish signaling will lock equities and credit into a structurally tighter regime."
+  },
+  {
     "date": "2026-12-12",
     "blocks": [
       {
