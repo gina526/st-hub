@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T01:06:23.693Z",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T01:09:39.086Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7053",
-      "change": "18 (0.25%)",
-      "up": true
+      "value": "6974",
+      "change": "-79 (-1.11%)",
+      "up": false
     },
     {
       "name": "10Y UST",
-      "value": "4.93%",
-      "change": "1.0 bps",
+      "value": "4.88%",
+      "change": "-5.0 bps",
       "up": true
     },
     {
       "name": "2Y UST",
-      "value": "4.78%",
-      "change": "0.0 bps",
+      "value": "4.74%",
+      "change": "-4.0 bps",
       "up": true
     },
     {
       "name": "~DXY",
-      "value": "1.0782",
-      "change": "0.0021",
+      "value": "1.0741",
+      "change": "-0.0041",
       "up": false
     },
     {
       "name": "VIX",
-      "value": "26.23",
-      "change": "5.50",
-      "up": true
+      "value": "23.25",
+      "change": "-2.98",
+      "up": false
     }
   ],
   "stories": [
     {
-      "headline": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
-      "source": "CNBC",
-      "summary": "Commentary suggests a shift in Fed policy stance under new leadership, with implications for how investors should position equity portfolios. The removal of downside protection expectations may alter risk-taking behavior in markets.",
-      "why_matters": "Direct impact on US equity valuations and market structure if Fed backstop is no longer assumed.",
-      "tag": "Rates"
-    },
-    {
-      "headline": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
+      "headline": "Trump says US working on deal to send oil to China",
       "source": "Reuters",
-      "summary": "Iran claimed to have deployed mines that damaged tankers in a strategic shipping chokepoint, though US officials disputed the account. The incident raises tensions around Middle East maritime security and energy supply routes.",
-      "why_matters": "Geopolitical risk in energy logistics could support crude volatility and inflation concerns for US markets.",
+      "summary": "The Trump administration is negotiating a deal to export oil to China, signaling a potential shift in energy trade policy. This comes as WTI crude remains near four-month lows amid forecasts of an oil surplus.",
+      "why_matters": "Oil export deals and energy trade policy directly affect commodity prices, USD strength, and inflation expectations that influence Fed policy.",
       "tag": "Macro"
     },
     {
-      "headline": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+      "headline": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
       "source": "Reuters",
-      "summary": "Canada and India reached a bilateral trade agreement including agricultural tariff reductions and cross-border investment commitments. The deal signals continued multilateral trade negotiation momentum outside traditional US frameworks.",
-      "why_matters": "Trade normalization in key sectors may ease global supply-chain pressures and support commodity and equity sentiment.",
+      "summary": "Gold prices have declined amid stronger dollar conditions, while rising energy costs are rekindling market expectations for a more hawkish Federal Reserve stance. This dynamic reflects tension between deflationary and inflationary pressures.",
+      "why_matters": "Energy inflation and Fed hawkishness expectations drive Treasury yields, equity valuations, and safe-haven demand across asset classes.",
+      "tag": "Rates"
+    },
+    {
+      "headline": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
+      "source": "Reuters",
+      "summary": "Iran has directed military actions to counter US naval presence in the region. This escalation adds geopolitical uncertainty to Middle East stability and energy supply lines.",
+      "why_matters": "Geopolitical tensions in the Persian Gulf directly threaten crude oil supply and prices, with spillover effects on global inflation and risk sentiment.",
       "tag": "Macro"
     }
   ],
@@ -61,26 +61,26 @@
       "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Central bank policy announcement and forward guidance will directly drive rate expectations and equity repricing, especially given recent commentary on Fed put removal."
-    },
-    {
-      "day": "Thu",
-      "event": "Federal Funds Data",
-      "importance": "high",
-      "note": "Official Fed funds rate and policy stance publication impacts all fixed-income and equity valuation anchors."
+      "note": "Fed policy guidance and rate decision directly drive Treasury yields, equity valuations, and volatility across all asset classes."
     },
     {
       "day": "Thu",
       "event": "Economic Policy Uncertainty",
       "importance": "medium",
-      "note": "Measure of policy-driven uncertainty can signal market stress and affect risk appetite for equities and credit."
+      "note": "EPU index reflects market concern about policy shifts and geopolitical risk, correlated with VIX and equity drawdowns."
+    },
+    {
+      "day": "Thu",
+      "event": "Federal Funds Data",
+      "importance": "high",
+      "note": "Overnight funding rates and reserve balances signal monetary conditions and stress in short-term credit markets."
     }
   ],
   "concept": {
-    "title": "Fed Put Erosion & VIX Repricing",
-    "one_liner": "Loss of downside protection expectations reshapes equity risk premiums in a higher-volatility regime.",
-    "explanation": "With commentary suggesting the Fed backstop (the 'put') has been removed under new leadership, markets are repricing tail-risk protection—evidenced by VIX jumping 5.5 points to 26.23 despite modest S&P gains. When investors lose the assumption of central-bank rescue, equity multiples compress and volatility expands. This 48-hour shift reflects a regime change in how market structure operates, with Thursday's FOMC release likely to crystallize policy direction.",
-    "market_link": "S&P 500 +0.25% (resilience amid uncertainty) vs VIX +5.50 (fear premium), 10Y steady at 4.93% (rates locked in by new regime expectations)"
+    "title": "Energy Inflation vs. Rate Cuts: The 2026 Policy Dilemma",
+    "one_liner": "Rising oil and geopolitical risk threaten to reignite inflation expectations, complicating Fed dovishness and equity support.",
+    "explanation": "Oil is steady near four-month lows at $84.21, yet geopolitical tensions (Iran blockade, US-China energy deals) threaten supply. Meanwhile, gold is falling on dollar strength and hawkish Fed bets, suggesting markets see energy cost risks outweighing rate-cut optimism. This tension—where commodity shocks could force the Fed to stay higher for longer—explains why equities fell 1.11% and VIX remains elevated at 23.25 despite a 5 bps drop in 10Y yields.",
+    "market_link": "Energy supply shocks and geopolitical risk premiums drive inflation breakevens, constraining Treasury rally and equity multiple expansion."
   },
-  "narrative": "Equities edged higher (+0.25%) despite a sharp VIX spike (+5.50), reflecting market digestion of a potential Fed policy regime shift in which traditional downside protections may no longer apply. With FOMC guidance due Thursday and geopolitical tensions lingering (Strait of Hormuz, Ukraine), rates have stabilized around 4.93–4.78% while the dollar weakens slightly, signaling a rebalancing away from safe-haven positioning."
+  "narrative": "US equities declined 1.11% as geopolitical tensions in the Middle East and trade negotiations with China stoke energy inflation concerns, offsetting modest dovishness in Treasury yields. The Fed press release on Thursday will be critical: energy-driven inflation could force the central bank to remain hawkish despite market hopes for rate relief."
 }
