@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T01:09:39.086Z",
+  "generated_at": "2026-12-15T09:41:05.350Z",
   "market_levels": [
     {
       "name": "S&P 500",
@@ -21,39 +21,39 @@
       "up": true
     },
     {
-      "name": "~DXY",
-      "value": "1.0741",
-      "change": "-0.0041",
-      "up": false
-    },
-    {
       "name": "VIX",
       "value": "23.25",
       "change": "-2.98",
       "up": false
+    },
+    {
+      "name": "WTI Crude",
+      "value": "$84.21",
+      "change": "+$0.63",
+      "up": true
     }
   ],
   "stories": [
     {
-      "headline": "Trump says US working on deal to send oil to China",
+      "headline": "Berlin's economic reform drive stalls as pressure from far right rises",
       "source": "Reuters",
-      "summary": "The Trump administration is negotiating a deal to export oil to China, signaling a potential shift in energy trade policy. This comes as WTI crude remains near four-month lows amid forecasts of an oil surplus.",
-      "why_matters": "Oil export deals and energy trade policy directly affect commodity prices, USD strength, and inflation expectations that influence Fed policy.",
+      "summary": "Germany's economic reform efforts are losing momentum amid rising political pressure from far-right parties. The stalled reforms could weaken eurozone growth prospects.",
+      "why_matters": "Eurozone policy uncertainty may weigh on broader global risk sentiment and US equity valuations amid cross-Atlantic growth concerns.",
       "tag": "Macro"
-    },
-    {
-      "headline": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
-      "source": "Reuters",
-      "summary": "Gold prices have declined amid stronger dollar conditions, while rising energy costs are rekindling market expectations for a more hawkish Federal Reserve stance. This dynamic reflects tension between deflationary and inflationary pressures.",
-      "why_matters": "Energy inflation and Fed hawkishness expectations drive Treasury yields, equity valuations, and safe-haven demand across asset classes.",
-      "tag": "Rates"
     },
     {
       "headline": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
       "source": "Reuters",
-      "summary": "Iran has directed military actions to counter US naval presence in the region. This escalation adds geopolitical uncertainty to Middle East stability and energy supply lines.",
-      "why_matters": "Geopolitical tensions in the Persian Gulf directly threaten crude oil supply and prices, with spillover effects on global inflation and risk sentiment.",
+      "summary": "Iran's top security official has issued directives to counter US naval operations in the region. The escalation reflects ongoing regional tensions and strategic competition.",
+      "why_matters": "Geopolitical risk in the Middle East directly impacts oil markets and risk-on/risk-off sentiment affecting US equities and credit spreads.",
       "tag": "Macro"
+    },
+    {
+      "headline": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+      "source": "CNBC",
+      "summary": "Google is expanding its AI agent capabilities while Disney integrates TikTok content into its platform. These moves signal continued technology sector evolution and platform competition.",
+      "why_matters": "AI and media technology advancements drive valuation expectations for mega-cap tech equities, a key S&P 500 component amid current market weakness.",
+      "tag": "Equities"
     }
   ],
   "calendar": [
@@ -61,26 +61,26 @@
       "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Fed policy guidance and rate decision directly drive Treasury yields, equity valuations, and volatility across all asset classes."
+      "note": "FOMC policy announcement and guidance will directly drive rate expectations; critical for 2Y/10Y UST positioning given recent yield compression."
     },
     {
       "day": "Thu",
       "event": "Economic Policy Uncertainty",
-      "importance": "medium",
-      "note": "EPU index reflects market concern about policy shifts and geopolitical risk, correlated with VIX and equity drawdowns."
+      "importance": "high",
+      "note": "EPU data release coincides with FOMC decision; elevated uncertainty could amplify market volatility in equities and fixed income."
     },
     {
       "day": "Thu",
       "event": "Federal Funds Data",
       "importance": "high",
-      "note": "Overnight funding rates and reserve balances signal monetary conditions and stress in short-term credit markets."
+      "note": "Actual fed funds rates and overnight rates feed into post-FOMC market repricing across the yield curve."
     }
   ],
   "concept": {
-    "title": "Energy Inflation vs. Rate Cuts: The 2026 Policy Dilemma",
-    "one_liner": "Rising oil and geopolitical risk threaten to reignite inflation expectations, complicating Fed dovishness and equity support.",
-    "explanation": "Oil is steady near four-month lows at $84.21, yet geopolitical tensions (Iran blockade, US-China energy deals) threaten supply. Meanwhile, gold is falling on dollar strength and hawkish Fed bets, suggesting markets see energy cost risks outweighing rate-cut optimism. This tension—where commodity shocks could force the Fed to stay higher for longer—explains why equities fell 1.11% and VIX remains elevated at 23.25 despite a 5 bps drop in 10Y yields.",
-    "market_link": "Energy supply shocks and geopolitical risk premiums drive inflation breakevens, constraining Treasury rally and equity multiple expansion."
+    "title": "Yield Curve Flattening in Risk-Off Environment",
+    "one_liner": "Both 2Y and 10Y yields fell today, with the curve compressing as equities sold off and geopolitical risks persist.",
+    "explanation": "The S&P 500 declined 1.11% while both 2Y UST (-4 bps) and 10Y UST (-5 bps) rallied, signaling a flight to safety and expectations of lower-for-longer rates. Geopolitical headlines from Iran, Saudi Arabia, and Middle East shipping disruptions—combined with European policy uncertainty—are driving risk-off rotation out of equities into Treasuries. This flattening typically precedes periods of rate cuts or economic slowdown.",
+    "market_link": "With the FOMC decision on 2026-12-18, markets are pricing in dovish guidance; the 2Y/10Y spread compression reflects investor hedging ahead of policy clarity and holiday-season liquidity concerns."
   },
-  "narrative": "US equities declined 1.11% as geopolitical tensions in the Middle East and trade negotiations with China stoke energy inflation concerns, offsetting modest dovishness in Treasury yields. The Fed press release on Thursday will be critical: energy-driven inflation could force the central bank to remain hawkish despite market hopes for rate relief."
+  "narrative": "US equities fell 1.11% on 2026-12-15 amid geopolitical tensions (Iran, Middle East shipping, Saudi Arabian missile intercepts) and European economic reform stalls, while Treasury yields rallied sharply across both 2Y and 10Y, compressing the yield curve as investors rotated to safety ahead of Thursday's FOMC decision. Oil held gains despite equity weakness, reflecting supply-risk premiums from regional instability."
 }
