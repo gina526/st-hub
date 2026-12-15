@@ -1,5 +1,151 @@
 [
   {
+    "date": "2026-12-15",
+    "blocks": [
+      {
+        "term": "10-Year US Treasury Yield (10Y UST)",
+        "category": "rates",
+        "bullets": [
+          "10Y at 4.88%, down 5 bps today — rallied sharply as equities sold off",
+          "10Y is the market's bet on long-term growth, inflation, and Fed term premium (compensation for holding bonds far into future)",
+          "Falls when investors flee equities into safe-haven bonds, signaling growth recession fears ahead of FOMC decision Thursday",
+          "More stable than 2Y because longer-maturity bonds less sensitive to pure Fed policy shocks; moves reflect structural growth concerns",
+          "5 bps move is meaningful in Treasury market; combined with 2Y decline, signals flight-to-safety not just dovish rate-cut positioning",
+          "Duration headwind: bond prices rise when yields fall, so portfolio managers holding 10Y longs profit from today's 5 bps rally",
+          "FOMC on 12-18 will be critical anchor; if Fed signals cuts, 10Y could move lower, but if data remains sticky, term premium (long-end risk) could re-price higher"
+        ],
+        "so_what": "On a rates desk, you're using 10Y to hedge long-duration client portfolios and to price derivative positions; a 5 bps move reprices all 10Y-sensitive swaps and futures, so you recalibrate your curve positioning and client hedge ratios immediately after FOMC."
+      },
+      {
+        "term": "2-Year US Treasury Yield (2Y UST)",
+        "category": "rates",
+        "bullets": [
+          "2Y at 4.74%, down 4 bps today — most sensitive barometer of Fed policy expectations",
+          "2Y decline smaller than 10Y decline (-4 bps vs -5 bps), meaning curve FLATTENED by 1 bps today in a bull-flattener regime",
+          "2Y reprices rapidly on Fed pivot signals; today's 4 bps drop reflects market pricing in potential rate cuts or held rates after Thursday's FOMC",
+          "Geopolitical risk-off and eurozone stagnation fears pushed safety rotation, but 2Y didn't plumb as deep as 10Y because Fed policy expectations remain uncertain",
+          "2Y/10Y spread now tighter; spreads below 10 bps are historically associated with growth scares or recession signals 12-24 months forward",
+          "Options traders pricing in FOMC volatility: if Fed sounds dovish, 2Y could spike lower (cutting cycle priced in); if hawkish, 2Y yields would rise sharply",
+          "Real rate = nominal minus inflation expectations; at 4.74%, real 2Y is very high, restricting consumer/corporate borrowing and pressuring risk assets"
+        ],
+        "so_what": "On a trading desk, 2Y is your Fed-pivot barometer; every FOMC speech and data print moves 2Y 2-5 bps, so you trade Fed funds futures, 2Y swaptions, and curve flatteners/steepeners based on 2Y repricing; salespeople use 2Y guidance to advise clients on when to lock in funding rates."
+      },
+      {
+        "term": "Yield Curve Flattening (2s10s Spread Compression)",
+        "category": "rates",
+        "bullets": [
+          "2s10s spread narrowed 1 bps today (10Y fell 5 bps, 2Y fell 4 bps) — classic bull-flattener signature",
+          "Bull-flattener = both yields fall but longer end falls more, signaling flight-to-safety NOT Fed pivot; investors buying bonds across curve but front-end stickier due to Fed uncertainty",
+          "Spread compression below ~15 bps is historically a recession signal; we are now in warning zone for 12-24 month recession risk",
+          "Flattening benefits barbell strategies (own 2Y and 10Y, short 5Y/7Y) and curve flatteners (long 2Y/short 10Y duration-neutral trade)",
+          "Steepening would look opposite: 10Y rises more than 2Y (or 2Y falls less) — that is NOT today's picture despite geopolitical shocks; confirms growth slowdown is bigger fear than inflation",
+          "FOMC decision Thursday will determine whether flattening continues (if dovish) or reverses (if hawkish shock); currently 2Y/10Y at levels consistent with 50-75 bps of cuts priced in over 12 months",
+          "Portfolio managers hedge curve risk via curve flatteners, paying 10Y and receiving 2Y to lock in spread floor; if spread inverts, bond losses accelerate"
+        ],
+        "so_what": "Rates traders use curve flattening to position curve trades and recommend clients rotate from 10Y longs into 2Y/5Y barbell; salespeople pitch duration/curve derivative strategies to fixed income clients expecting further compression; analysts flag recession risk to portfolio managers."
+      },
+      {
+        "term": "S&P 500 Equity Index",
+        "category": "equities",
+        "bullets": [
+          "S&P 500 at 6974, down 79 points (-1.11%) today — driven by geopolitical risk-off and macro uncertainty ahead of FOMC",
+          "Decline despite Treasury rally shows this is a GROWTH SCARE sell-off, not a simple 'rates up = stocks fall' dynamic; investors rotating out of equities to bonds",
+          "Mega-cap tech (Google AI agents, Disney/TikTok integrations) driving some sector resilience, but broader weakness in financials and cyclicals reflects uncertainty on Fed policy and growth outlook",
+          "Higher real rates (4.74% 2Y nominal minus inflation expectations of ~2.5%) = ~2.2% real rate, well above historical average; pressures growth stock valuations (long-duration cash flows worth less)",
+          "VIX only down 2.98 to 23.25, so equity decline not accompanied by capitulation volatility spike; suggests measured profit-taking rather than panic liquidation",
+          "If FOMC signals cuts Thursday, equities could rally IF market believes it's soft-landing (rate cuts to support growth, not panic cuts due to recession)",
+          "Downside risk: if FOMC is hawkish or holds rates, equities could re-test lows as growth recession fears deepen and real rates stay elevated"
+        ],
+        "so_what": "Equity sales traders use S&P moves to pitch hedging (put spreads, collars) to portfolio managers; quant desks recalibrate factor loadings (how much of equity return comes from duration vs growth surprise); portfolio strategists re-weight equity/bond allocations based on 2s10s compression warning signal."
+      },
+      {
+        "term": "Volatility Index (VIX)",
+        "category": "volatility",
+        "bullets": [
+          "VIX at 23.25, down 2.98 (not up despite -1.11% S&P move) — signals that equity decline is not panic-driven, more of orderly risk-off rotation",
+          "VIX in 20-25 range is elevated but not crisis; historically 15 is complacent, 20+ is warning, 30+ is fear, 40+ is panic; we are in yellow-flag zone",
+          "Inverse correlation to equities held today: S&P down 1.11%, VIX down 2.98 — this INVERSE move is unusual and suggests vol sellers were covering shorts or vega-negative hedges expired",
+          "Options market pricing in FOMC volatility for Thursday; swaption vol (interest rate option vol) likely spiked more than equity vol, as rate expectations carry huge uncertainty",
+          "VIX <25 makes outright puts/calls expensive relative to spreads; salespeople recommend put spreads (sell OTM puts, buy further-OTM puts) to reduce premium cost and hedge tail risk",
+          "Mean-reversion in VIX is powerful — if FOMC removes uncertainty (dovish or hawkish clarity), VIX could compress to 15-18 range; if more chaos, could spike to 30+",
+          "Elevated VIX is positive for volatility sellers (covered calls, short vol strategies) but requires tight stop-losses given geopolitical tail risks (Iran standoff, Middle East shipping)"
+        ],
+        "so_what": "Volatility traders use VIX term structure to sell near-term vol and buy longer-dated vol (vol curve likely steep); derivative salespeople recommend collars (buy puts, sell calls) to clients as VIX >20 makes tail hedges attractive; risk managers flag that VIX <25 may lull investors into complacency before FOMC shock."
+      },
+      {
+        "term": "Geopolitical Risk Premium & Supply Shock (Iran, Middle East, Oil)",
+        "category": "macro",
+        "bullets": [
+          "Iran security official issued orders to counter US naval blockade; escalation reflects ongoing strategic competition in Strait of Hormuz, world's most critical chokepoint for oil transit",
+          "Strait of Hormuz handles ~21% of global oil supply; any blockade or military clash could spike oil 10-30% overnight, starving global refineries and causing supply shock",
+          "Risk premium is embedded in WTI crude at $84.21 (up $0.63 today); if Iran escalation contained, premium deflates; if conflict widens, oil could spike to $100+",
+          "Oil supply shock = stagflation risk (high inflation + slow growth): Fed forced to stay higher for longer (hawkish) despite growth recession fears = bear steepening risk for curve",
+          "Saudi Arabia and Middle East shipping disruptions add tail risk; market pricing protection via Brent-WTI spread widening and tanker rates rising",
+          "Geopolitical de-escalation (diplomacy breakthrough) would remove premium immediately, allowing 10Y/2Y to reflate and equities to recover; this is key upside scenario for risk assets",
+          "Corporate earnings guidance will cite energy cost inflation risk if oil stays elevated; multinationals with Middle East exposure (Boeing, oil companies, shipping) face margin pressure"
+        ],
+        "so_what": "Macro strategists use Iran/Middle East risk to justify oil hedge recommendations (long crude, long energy stocks) to portfolio managers; credit analysts monitor energy sector CDS spreads for spike signals; salespeople pitch oil options (call spreads, collars) to energy companies and refiners as supply-shock insurance."
+      },
+      {
+        "term": "Flight-to-Safety & Risk-Off Rotation",
+        "category": "fundamental",
+        "bullets": [
+          "Classic risk-off: equities down 1.11%, Treasury yields DOWN (not up) — investors dumping stocks and rotating into 'safety' (US bonds), not selling everything",
+          "Risk-off ≠ panic; it's an orderly repricing of growth expectations downward, with capital flowing from equities → Treasuries → real assets (gold likely up, not shown)",
+          "eurozone stagnation + Iran tensions + US macro uncertainty = three macro headwinds hitting simultaneously, triggering institutional de-risking (reduce equity allocations, increase duration)",
+          "Treasuries rally in risk-off because US bonds are global safe-haven (even with 4.88% yield, rate is attractive vs eurozone/Japan and Treasury default risk is nil)",
+          "Duration of bond holdings is key metric: a 60/40 equity/bond portfolio gains on risk-off because bond gains (+2% from yield rally) offset stock losses (-3% move), buying time before reallocation",
+          "Carry trades unwind risk-off: investors borrowing in JPY (near-zero rates) to invest in higher-yielding assets sell those assets fast, boosting JPY/weakening other currencies",
+          "Risk-off persists until ONE catalyst removes uncertainty: Fed clarity (Thursday FOMC is make-or-break), geopolitical de-escalation, or strong economic surprise that justifies staying in equities"
+        ],
+        "so_what": "Portfolio managers use risk-off days to rebalance (buy dips if equities hit targets, raise cash), and strategic allocators to pitch increasing bond duration; fixed income salespeople position higher-yielding corporates as 'more attractive on tighter spreads'; hedge fund managers use risk-off vol spikes to execute long-vol strategies."
+      },
+      {
+        "term": "Economic Policy Uncertainty (EPU) & FOMC Decision Timing",
+        "category": "macro",
+        "bullets": [
+          "EPU data release coincides with FOMC press release Thursday 12-18; this dual uncertainty creates 'event risk' that could amplify market swings by 100-200 bps in rates/equities",
+          "Economic Policy Uncertainty Index measures newspaper-based tracking of policy shocks; elevated EPU typically precedes equity volatility spikes and credit spread widening",
+          "FOMC decision on Thursday will telegraph Fed's reaction to: inflation stickiness (above 2% target), labor market resilience, geopolitical oil shock risk, and eurozone growth contagion",
+          "Market is pricing ~40% odds of rate cut by mid-2027 and ~20% odds of hold-then-cut; if FOMC 'skips' (no cut signaled), 2Y could spike 10+ bps higher, flattening curve aggressively",
+          "EPU release simultaneously will show investor/business uncertainty on taxes, trade (Trump tariff threats if relevant), and deficit spending — if EPU surges, credit spreads widen immediately",
+          "Fed communication is the lever: dovish surprise (cuts coming) = 2Y down 15 bps, 10Y down 10 bps, curve steepens, equities rally 1-2%; hawkish surprise = reverse",
+          "Portfolio managers and traders clearing calendars Thursday for 2:00 PM EST FOMC release; all positioning (hedges, curve trades, sector tilts) will be re-evaluated within minutes"
+        ],
+        "so_what": "Sales traders and strategists brief clients Wednesday on FOMC scenarios (dovish/base/hawkish) and suggested hedges; volatility traders load up on swaption calendars (buy vol, fade into FOMC); risk managers enforce position limits and stop-losses to avoid 'being caught' by surprise; economists and strategists publish FOMC preview notes to position clients for outcome."
+      },
+      {
+        "term": "WTI Crude Oil & Commodity Risk Premium",
+        "category": "energy",
+        "bullets": [
+          "WTI crude at $84.21, up $0.63 today — price held steady despite equity sell-off, showing supply-disruption premium overriding demand-destruction fears",
+          "If equity decline was driven purely by growth scare (recession), oil should fall; oil holding up signals market is pricing Iran/geopolitical risk as more immediate than macro slowdown",
+          "Supply-side risk (Iran blockade, Saudi Arabia tensions, refinery outages) pushed oil bid; demand-side risk (recession, lower miles driven, manufacturing slowdown) is secondary concern",
+          "Oil at $84 is well above $60-75 range that would signal oil glut and deflationary pressures; current level supports inflation 2.5-3% core PCE, keeping real rates high",
+          "$0.63 up move is modest (0.75%), but sticky price action shows technical support and geopolitical hedge demand from portfolio managers buying oil as inflation hedge",
+          "If geopolitical tensions escalate further, oil could gap higher $5-10 overnight; if de-escalation, oil corrects lower to $75-78 and fed funds market reprices cuts faster",
+          "Downstream pressure: higher oil → higher gas prices → consumer spending weakness → earnings recession for retailers/restaurants → equity downside; oil is leading indicator of consumer pain"
+        ],
+        "so_what": "Energy salespeople pitch long crude positions and call spreads to hedge funds and corporate clients; fixed income analysts monitor oil-sensitive sectors (airlines, transportation, chemical) for margin compression warnings; macro strategists use oil as early warning signal for inflation re-acceleration that could trap Fed into 'higher for longer' stance."
+      },
+      {
+        "term": "Real Interest Rates & Financial Conditions",
+        "category": "rates",
+        "bullets": [
+          "Real rate = nominal yield minus inflation expectations; 2Y UST at 4.74% minus ~2.5% core PCE inflation = ~2.24% real short-rate",
+          "Real 2Y rate of 2.24% is ELEVATED (historical average is 0.5-1.5%); high real rates = tightening financial conditions, suppressing investment, credit demand, and equity valuations",
+          "Equity discount rate rises when real rates climb; a 100 bps higher real rate can depress P/E multiples 15-25% assuming same earnings growth (structural headwind for growth stocks)",
+          "High real rates also boost incentive for savers to hold cash/Treasuries instead of equities; opportunity cost of equity risk premium shrinks when T-bills yield 4.74% real-adjusted",
+          "If FOMC cuts by 50 bps over 2027, real 2Y could compress to ~1.74%, significantly easing financial conditions and re-rating equities higher; this is base case in dovish scenario",
+          "Risk: if Fed holds rates (hawkish, inflation remains sticky), real rates stay at 2.2%+ for years, structural anchor on equity/credit multiples and housing (high mortgage rates)",
+          "Mortgage rates, corporate borrowing costs, credit card rates all track off 2Y/5Y UST; every 25 bps change in real rates flows through consumer/corporate balance sheets within 6-12 months"
+        ],
+        "so_what": "Portfolio strategists use real-rate calculation to justify asset allocation calls (overweight bonds if real rates set to fall, underweight equities if sticky); fixed income salespeople pitch duration extension when real rates are high (future capital gains when rates fall); economists include real-rate forecasts in quarterly macro reviews to flag regime shifts."
+      }
+    ],
+    "narrative": "US equities declined 1.11% to 6974 as geopolitical escalation in Iran and Middle East shipping, combined with eurozone economic reform stalls, triggered a flight-to-safety rotation out of stocks into Treasuries. Both 2Y UST and 10Y UST fell sharply (2Y down 4 bps to 4.74%, 10Y down 5 bps to 4.88%), compressing the yield curve in a classic bull-flattener that signals growth recession fears, not Fed pivot optimism. Oil held gains at $84.21 (+$0.63), reflecting supply-disruption risk premium from Iran tensions overriding demand-destruction signals. With FOMC decision and EPU data release on Thursday 12-18, markets are positioning for policy clarity on rate cuts; current 2s10s spread compression below 14 bps is historically a recession warning 12-24 months forward, leaving traders and strategists in a holding pattern for the Fed's signal on whether elevated real rates (2.24% on 2Y) are justified by growth resilience or should be cut to ease financial conditions."
+  },
+  {
     "date": "2026-12-14",
     "blocks": [
       {
