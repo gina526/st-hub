@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T09:41:05.350Z",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T01:09:57.572Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "6974",
-      "change": "-79 (-1.11%)",
+      "value": "6886",
+      "change": "-89 (-1.27%)",
       "up": false
     },
     {
       "name": "10Y UST",
-      "value": "4.88%",
-      "change": "-5.0 bps",
+      "value": "4.86%",
+      "change": "-2.0 bps",
       "up": true
     },
     {
       "name": "2Y UST",
-      "value": "4.74%",
-      "change": "-4.0 bps",
+      "value": "4.72%",
+      "change": "-2.0 bps",
       "up": true
     },
     {
-      "name": "VIX",
-      "value": "23.25",
-      "change": "-2.98",
+      "name": "~DXY",
+      "value": "1.0762 EUR/USD",
+      "change": "+0.0021",
       "up": false
     },
     {
-      "name": "WTI Crude",
-      "value": "$84.21",
-      "change": "+$0.63",
+      "name": "VIX",
+      "value": "24.61",
+      "change": "+1.36",
       "up": true
     }
   ],
   "stories": [
     {
-      "headline": "Berlin's economic reform drive stalls as pressure from far right rises",
+      "headline": "S&P 500 posts lowest close since April",
       "source": "Reuters",
-      "summary": "Germany's economic reform efforts are losing momentum amid rising political pressure from far-right parties. The stalled reforms could weaken eurozone growth prospects.",
-      "why_matters": "Eurozone policy uncertainty may weigh on broader global risk sentiment and US equity valuations amid cross-Atlantic growth concerns.",
-      "tag": "Macro"
-    },
-    {
-      "headline": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
-      "source": "Reuters",
-      "summary": "Iran's top security official has issued directives to counter US naval operations in the region. The escalation reflects ongoing regional tensions and strategic competition.",
-      "why_matters": "Geopolitical risk in the Middle East directly impacts oil markets and risk-on/risk-off sentiment affecting US equities and credit spreads.",
-      "tag": "Macro"
-    },
-    {
-      "headline": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
-      "source": "CNBC",
-      "summary": "Google is expanding its AI agent capabilities while Disney integrates TikTok content into its platform. These moves signal continued technology sector evolution and platform competition.",
-      "why_matters": "AI and media technology advancements drive valuation expectations for mega-cap tech equities, a key S&P 500 component amid current market weakness.",
+      "summary": "The S&P 500 fell 89 points (-1.27%) to 6886, marking its lowest close since April 2026. Equity weakness reflects broader market uncertainty amid mixed economic signals.",
+      "why_matters": "Sharp equity selloff signals risk-off sentiment and potential headwind for corporate earnings guidance into year-end.",
       "tag": "Equities"
+    },
+    {
+      "headline": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
+      "source": "Reuters",
+      "summary": "Crude prices have declined to four-month lows despite geopolitical tensions, as demand concerns dominate market sentiment. Lower energy costs could ease inflation pressure on the Fed.",
+      "why_matters": "Falling oil reduces headline inflation and may allow the Federal Reserve more flexibility in future rate decisions.",
+      "tag": "Rates"
+    },
+    {
+      "headline": "World leaders chart own course, expose rifts with Trump at G20",
+      "source": "Reuters",
+      "summary": "G20 leaders are diverging on policy direction and revealing divisions with the Trump administration on key issues. These geopolitical fractures add uncertainty to global trade and capital flows.",
+      "why_matters": "Trade policy fragmentation and geopolitical uncertainty can increase volatility in FX and equity markets, particularly for multinational US firms.",
+      "tag": "Macro"
     }
   ],
   "calendar": [
@@ -61,26 +61,26 @@
       "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "FOMC policy announcement and guidance will directly drive rate expectations; critical for 2Y/10Y UST positioning given recent yield compression."
-    },
-    {
-      "day": "Thu",
-      "event": "Economic Policy Uncertainty",
-      "importance": "high",
-      "note": "EPU data release coincides with FOMC decision; elevated uncertainty could amplify market volatility in equities and fixed income."
+      "note": "FOMC communication is the most market-moving event this week; any guidance on rates or policy stance will drive bond and equity repricing."
     },
     {
       "day": "Thu",
       "event": "Federal Funds Data",
       "importance": "high",
-      "note": "Actual fed funds rates and overnight rates feed into post-FOMC market repricing across the yield curve."
+      "note": "Updates on overnight funding rates reflect monetary policy transmission and banking system liquidity conditions."
+    },
+    {
+      "day": "Thu",
+      "event": "Economic Policy Uncertainty",
+      "importance": "medium",
+      "note": "EPU index readings may correlate with elevated VIX (now 24.61) and help explain recent equity weakness."
     }
   ],
   "concept": {
-    "title": "Yield Curve Flattening in Risk-Off Environment",
-    "one_liner": "Both 2Y and 10Y yields fell today, with the curve compressing as equities sold off and geopolitical risks persist.",
-    "explanation": "The S&P 500 declined 1.11% while both 2Y UST (-4 bps) and 10Y UST (-5 bps) rallied, signaling a flight to safety and expectations of lower-for-longer rates. Geopolitical headlines from Iran, Saudi Arabia, and Middle East shipping disruptions—combined with European policy uncertainty—are driving risk-off rotation out of equities into Treasuries. This flattening typically precedes periods of rate cuts or economic slowdown.",
-    "market_link": "With the FOMC decision on 2026-12-18, markets are pricing in dovish guidance; the 2Y/10Y spread compression reflects investor hedging ahead of policy clarity and holiday-season liquidity concerns."
+    "title": "Demand-Driven Commodity Deflation & Fed Policy Pivot Risk",
+    "one_liner": "Falling oil and Treasury yields suggest markets are pricing in weaker growth and potential Fed accommodation, but equity weakness indicates uncertainty about the timing and size of any pivot.",
+    "explanation": "Oil has collapsed to four-month lows despite geopolitical risk, signaling demand destruction rather than supply fear. Simultaneously, the 10Y and 2Y Treasury both fell 2 bps, flattening the curve in a risk-off environment. The S&P 500's 1.27% drop to its lowest since April, combined with VIX rising to 24.61, reflects equity investors' anxiety about growth, not confidence in Fed cuts. Lower inflation from energy could ease Fed pressure, but the equity selloff suggests markets fear a growth recession more than they welcome rate relief.",
+    "market_link": "FOMC guidance on 2026-12-18 will be critical to resolve this disconnect: if the Fed signals confidence in a 2027 soft landing, equities could stabilize; if hawkish on growth data, further weakness is likely."
   },
-  "narrative": "US equities fell 1.11% on 2026-12-15 amid geopolitical tensions (Iran, Middle East shipping, Saudi Arabian missile intercepts) and European economic reform stalls, while Treasury yields rallied sharply across both 2Y and 10Y, compressing the yield curve as investors rotated to safety ahead of Thursday's FOMC decision. Oil held gains despite equity weakness, reflecting supply-risk premiums from regional instability."
+  "narrative": "US equities posted their lowest close since April, falling 1.27% as risk-off sentiment took hold, while crude collapsed to four-month lows on demand concerns rather than geopolitical relief. Treasury yields fell 2 bps across the curve and the VIX rose to 24.61, suggesting markets are grappling with stagflation risks: commodity deflation that could ease Fed pressure, but equity weakness pointing to growth deceleration. The upcoming FOMC release on December 18 will be pivotal to clarify whether this is a healthy correction or a signal of deeper economic deterioration."
 }
