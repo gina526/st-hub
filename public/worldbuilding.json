@@ -1,5 +1,141 @@
 [
   {
+    "date": "2026-12-17",
+    "blocks": [
+      {
+        "term": "S&P 500 Rally & Policy Uncertainty Collision",
+        "category": "equities",
+        "bullets": [
+          "S&P 500 +76 points (+1.10%) overnight to 6962; broad-based risk-on move despite elevated macro uncertainty",
+          "Senate ban on Chinese automakers signals protectionist shift — directly threatens supply chains and profit margins for US auto OEMs with China exposure",
+          "Equity strength contradicts bond market caution: stocks rally while 2Y and 10Y both decline, suggesting institutional hedging against tail risk from trade escalation",
+          "Trump's conditional AI safeguard openness hints at negotiation framework rather than hard confrontation, supporting equity sentiment but leaving policy outcome uncertain",
+          "Growth stocks (long-duration cash flows) benefit most from falling rates, but policy risk creates earnings uncertainty for multinational tech and industrial exporters",
+          "Sector watch: financials benefit from curve flattening (net interest margin compression offset by equity rally sentiment); autos and China-exposed industrials under pressure"
+        ],
+        "so_what": "On an S&T desk, you're fielding client calls on whether this is a durable risk-on setup or a 'sell the rip' moment — the VIX/equity disconnect (rally + 25.4 VIX) tells you to hedge client long exposure with puts/collars and upsell volatility products while IV is cheap on the equity rally."
+      },
+      {
+        "term": "10-Year Treasury Yield & Long-End Policy Pricing",
+        "category": "rates",
+        "bullets": [
+          "10Y UST at 4.84%, down 2 bps overnight; smaller move than 2Y (-5 bps) indicates curve flattening not driven by hawkish Fed shock",
+          "Bond market is pricing downside tail risk: equities rally but long-duration bond buyers are hedging against trade-shock recession or slowdown scenario",
+          "10Y primarily reflects long-term growth expectations, inflation expectations, and term premium (compensation for holding bonds through uncertainty); 2 bp drop suggests modest erosion of term premium as risk-off hedging rises",
+          "Flattening 2s10s spread is BULL FLATTENER signature: both yields falling, but 2Y falls MORE, typical of growth-scare or flight-to-safety (not dovish Fed cut expectations, which would show steeper declines)",
+          "FOMC press release and Federal Funds Data coming Thursday — if Fed signals hawkish hold or inflation concern, long-end could reprice higher, steepening curve and pressuring growth equities",
+          "Duration positioning: 10Y at 4.84% offers ~5 year carry; long-bond buyers locking in real rates in a potential slowdown, preparing for eventual Fed cuts later"
+        ],
+        "so_what": "Fixed-income salespeople are using this 2 bp decline to pitch core duration exposure to clients expecting growth deceleration, while emphasizing FOMC timing risk; traders are watching for 2s10s spread to widen/narrow as the leading indicator of whether this rally sustains or rolls over into risk-off."
+      },
+      {
+        "term": "2-Year Treasury Yield & Fed Policy Expectations",
+        "category": "rates",
+        "bullets": [
+          "2Y UST at 4.67%, down 5 bps overnight — sharp decline signals market is shifting Fed expectations dovish relative to prior close",
+          "2Y is the most sensitive instrument to near-term Fed policy surprises; 5 bp move suggests traders are pricing reduced odds of hawkish hold or hike, or forward guidance on future cuts",
+          "Current Fed Funds rate is implicit in this 4.67% yield — market is betting Fed will cut or hold steady; if Thursday FOMC confirms cuts incoming, 2Y will likely fall further",
+          "2Y's larger decline vs 10Y (5 bps vs 2 bps) is classic BULL FLATTENER: Fed policy dovish, but long-end not moving as much because growth/inflation concerns are restraining long-end rally",
+          "Real short rates: 2Y at 4.67% minus ~2.5-3% inflation expectations = ~1.6-2.2% real 2Y rate; still restrictive but falling, signaling Fed pivot is on the table",
+          "Policy traders: watch FOMC for forward guidance on cuts; if Fed flags 2027 cuts or pauses, 2Y could drop to 4.4-4.5%, steepening curve and extending equity rally"
+        ],
+        "so_what": "Sales teams use the 2Y as the Fed-pivot barometer — if 2Y keeps falling into Thursday's FOMC, you're confident pitching duration extension and floating-rate selling to clients; if 2Y bounces after FOMC, you're flattening flatteners or going bearish curve."
+      },
+      {
+        "term": "VIX at 25.40 & Policy-Driven Volatility Disconnect",
+        "category": "volatility",
+        "bullets": [
+          "VIX at 25.40 (+0.79), up slightly despite S&P +1.10%, indicates elevated uncertainty persisting through equity rally — classic risk-on/risk-off tension",
+          "VIX in 20-30 range = 'high normal' — signals market is pricing meaningful tail risk (trade escalation, policy shock, geopolitical flare) but not panic; mean-reversion is possible if FOMC reassures",
+          "Equity rally on falling rates normally pushes VIX lower; VIX staying sticky at 25+ means option markets are pricing Senate auto ban and trade-truce uncertainty as tangible downside risk that rate cuts alone won't erase",
+          "Elevated VIX creates opportunity: options are expensive (high implied vol) → favor credit spreads (put spreads, call spreads) over outright puts; large Vol sellers may be pinned short gamma if S&P rips higher",
+          "FOMC guidance Thursday: dovish surprise → VIX could collapse toward 20; hawkish surprise → VIX could spike to 30+, piercing complacency and triggering volatility unwind of carry positions",
+          "Current regime favors vol sellers with short-gamma hedging or structure specialists designing vol-harvesting solutions for clients"
+        ],
+        "so_what": "Volatility traders are using the 25.40 level as a congestion zone — if VIX breaks above 27, you're covering short positions and pitching tail hedges (OTM puts, variance swaps); if it falls below 23 on FOMC, you're fading the IV and legging into short vol strategies."
+      },
+      {
+        "term": "Protectionist Trade Policy & Supply Chain Revaluation",
+        "category": "macro",
+        "bullets": [
+          "Senate ban on Chinese automakers is a structural shift: reshuffles supply chains, raises tariff risk, and forces domestic auto OEM margin compression (must absorb tariff or raise prices; both hurt earnings)",
+          "Policy uncertainty mechanism: traders cannot model future tariff schedules, retaliatory measures, or compliance costs; this creates earnings volatility and justifies risk premium (higher beta, lower P/E multiples) on exposed stocks",
+          "Chinese auto imports (EVs, luxury models) represent ~8-10% of US auto market; ban accelerates shift to domestic and allied-nation (Mexico, South Korea, Japan) supply chains, raising capex for US OEMs",
+          "Downstream impact: auto suppliers with China exposure (electronics, rare earths, components) face margin pressure; tier-2 suppliers may face consolidation or bankruptcy if can't pivot quickly",
+          "Tariff pass-through mechanics: domestic auto prices will rise, reducing consumer purchasing power for cars relative to other discretionary spending; potential headwind to consumer cyclicals and auto sector earnings growth",
+          "Trump's conditional openness to AI safeguards signals negotiation room: if trade truce is signed, this policy risk evaporates quickly and equities could re-rate higher; if negotiations fail, escalation cycle begins"
+        ],
+        "so_what": "Equity sales are running scenario analysis for clients on tariff costs: by stock (which OEMs/suppliers have China exposure), by tariff rate (10%, 25%, 50%), and by timeline (Jan 2027 vs. phased); winning trade here is rotating into domestic auto supply chains and away from China-exposed players."
+      },
+      {
+        "term": "Curve Flattening & Bull Flattener Mechanics",
+        "category": "rates",
+        "bullets": [
+          "2s10s spread = 10Y (4.84%) minus 2Y (4.67%) = 17 bps spread; spread narrowing (flattening) as 2Y falls -5 bps vs 10Y -2 bps is BULL FLATTENER signature",
+          "Bull flattener = both yields fall, but short end falls MORE; mechanism is Fed pivot dovish (2Y reprices lower) while long-end growth/inflation concerns limit 10Y decline (term premium sticky)",
+          "Normal (pre-stress) 2s10s spread is 50-80 bps; at 17 bps, curve is very flat — historically only sustainable in late-cycle (Fed cuts into slowdown) or early-recession (expectations flipped bearish)",
+          "Steepening would require 10Y to rise faster than 2Y: occurs if Fed holds/hikes (2Y stuck) while long-end reprices higher on inflation/deficit fears OR if long-end reprices lower (2Y stable) on supply-driven term premium compression",
+          "Flattening headwind for bank NIM (net interest margins): banks borrow short (Fed Funds), lend long (mortgages, corporate loans); flatter curve compresses spread and profits — explains why KRE (bank ETF) underperforms in flattening scenarios",
+          "Trader watch: if Thursday FOMC is dovish, 2s10s could flatten to <10 bps, pushing curve into inversion territory again; this is a recession signal and triggers equity selling despite falling rates"
+        ],
+        "so_what": "Fixed-income and equities traders are front-running the curve: if you believe FOMC is dovish Thursday, you're buying 2Y/selling 10Y (flattener trade) or buying front-end duration outright; if you believe FOMC surprises hawkish, you're selling 2Y and letting long-end take carry, anticipating steepening."
+      },
+      {
+        "term": "WTI Crude Oil Down $1.46 & Energy Demand Risk",
+        "category": "energy",
+        "bullets": [
+          "WTI at $77.73, down $1.46 (1.9%) overnight; decline suggests markets are pricing slower global growth (demand destruction) rather than OPEC supply surge",
+          "Oil selling on trade uncertainty: if US-China tariff escalation slows manufacturing and logistics, demand for transport fuel and industrial energy falls; oil is leading indicator of growth expectations",
+          "USD strength relative to energy: strong dollar makes US oil exports cheaper globally, reducing price pressure, but also signals risk-off (which typically reduces oil demand as growth expectations fall)",
+          "Oil at $77-78 is below 2026 average (~$82-85); at this level, US shale producers still profitable but marginal producers (high-cost deepwater, international) face pressure; capex guidance will reset lower in 2027",
+          "Energy sector earnings: each $5 swing in oil = ~$3-5/share impact on integrated majors (XLE); current $1.46 drop is ~$1-2 per barrel of price compression, modest but accumulating into profit headwind",
+          "Geopolitical risk premium: oil typically carries buffer for Middle East tension (Strait of Hormuz closure would spike oil to $100+); current tariff/trade focus is dominating short-term demand narrative over supply-shock risk"
+        ],
+        "so_what": "Energy sector traders and corporate financing teams use oil declines as early warning on global growth: at $77, you're briefing clients that 2027 capex guidance will be conservative; energy credit spreads should widen if oil stays below $80 through earnings season."
+      },
+      {
+        "term": "Risk-On Rally Contradicting Bond Market Caution",
+        "category": "fundamental",
+        "bullets": [
+          "Classic risk-on signal: S&P +1.10%, equities rallying broadly, suggesting investor appetite for growth and cyclical exposure despite headline policy uncertainty",
+          "Risk-off hedge pricing: 2Y down 5 bps and 10Y down 2 bps (despite equity rally) suggests institutional investors are simultaneously buying protection; asymmetric positioning — long equities, long duration bonds",
+          "Mechanism: equity buyers are betting trade truce or soft outcome on auto ban; bond buyers are hedging against escalation or slowdown; market is bifurcated on outcome probability",
+          "VIX at 25.4 (not 15-20) validates this split view: if everyone was truly risk-on, VIX would be <18; at 25, options market is pricing meaningful tail risk, not complacency",
+          "This setup is unstable: either trade news resolves positively (bonds sell off, equities continue higher, VIX falls, 'steeper bear rally') OR trade fears accelerate (both equities and bonds sell off in risk-off spike, VIX >30, 'rate-shock panic')",
+          "FOMC Thursday is the key: dovish = supports equity rally and bonds together (Goldilocks scenario); hawkish = equities fall (rate shock), bonds fall (term premium reprices), VIX spikes (classic bear flattener into volatility unwind)"
+        ],
+        "so_what": "Portfolio managers are using this split signal to test conviction: if you think trade truce is likely, rotate long equities and sell bonds (steepening trade); if you think escalation is likely, buy long-duration protection and trim cyclical exposure. FOMC is the tell — watch for shift in fund flows Thursday afternoon into positioning."
+      },
+      {
+        "term": "Trump Trade Negotiations & Conditional AI Safeguards",
+        "category": "macro",
+        "bullets": [
+          "Trump's Reuters comment on AI safeguards conditional on China agreement signals negotiation framework, not hard confrontation; markets interpret as 'trade deal likely'",
+          "Mechanism: by offering AI regulation carrot, US signals willingness to trade off regulatory concessions for market access or tariff relief; classic negotiation setup that reduces binary escalation risk",
+          "AI regulation detail: US has not passed comprehensive AI safety rules; using this as leverage in China trade talks is strategic — tie market access or tariff schedules to AI governance compliance",
+          "Market implication: if China agrees to AI safeguards + tariffs stay low, tech stocks rally (less China risk, regulatory clarity); if China refuses, risk-on reverses and Tech falls (escalation path, regulatory uncertainty)",
+          "Timeline: Trump takes office late Jan 2027; major trade announcements likely late Jan through Mar 2027; current uncertainty is pricing this out into calendar — expect volatility through Q1 2027",
+          "Senate auto ban precedent: even if Trump negotiates trade truce, Congress is pushing protectionism independently; two-track policy (Executive negotiation + Congressional protectionism) creates uncertainty moat that lasts months"
+        ],
+        "so_what": "Macro strategists are building trade-deal probability trees: 60% soft landing (truce signed, modest tariffs, equities higher); 30% escalation (tariffs 25%+, equities lower); 10% drawn-out talks (volatility persists). Position sizing and hedging ratios into FOMC Thursday and Jan 2027 policy clarity window."
+      },
+      {
+        "term": "FOMC Press Release & Thursday Policy Pivot Risk",
+        "category": "rates",
+        "bullets": [
+          "FOMC meeting Thursday is high-importance event; Fed communication on rates, inflation, growth outlook will reset market expectations for 2027 policy path",
+          "Dovish scenario (probability ~40%): Fed signals pause on hikes, notes disinflation progress, hints at 2027 cuts; 2Y could drop 10-20 bps, 10Y stable/down, curve steepens, equities rally further, VIX falls",
+          "Hawkish scenario (probability ~25%): Fed holds language on inflation concerns, maintains hawkish forward guidance, signals no cuts near-term; 2Y rallies (+10 bps), 10Y rallies (+5-10 bps), curve flattens further, equities correct 1-2%, VIX spikes to 28-30",
+          "Neutral/patient scenario (probability ~35%): Fed data-dependent message, no major pivot; market reprices on economic data surprise (employment, inflation print); rates and equities trade sideways, VIX holds 24-26 range",
+          "Trader positioning: shorts (net short equities, long bonds, short VIX) are vulnerable if FOMC is dovish; longs are vulnerable if hawkish; Thursday is unwind risk — expect vol spike into 2 PM ET release, then sustained move post-release based on guidance tone",
+          "Credit and equity derivatives traders: if dovish, HY spreads tighten, CDX rallies, implied Vol contracts (VIX futures, vol swaps) sell off; if hawkish, everything reverses"
+        ],
+        "so_what": "Sales and traders are pre-positioning client calls for Thursday: briefing fixed-income clients on rate scenarios and hedging decisions; briefing equity clients on earnings discount-rate sensitivity; briefing vol clients on vega/gamma risk. After FOMC, you're executing client allocation trades based on new rate/growth path clarity."
+      }
+    ],
+    "narrative": "U.S. equities rallied 1.10% to 6962 overnight on optimism around trade negotiation framework, but Treasury yields fell sharply (2Y -5 bps to 4.67%, 10Y -2 bps to 4.84%), indicating bond markets are hedging against trade-escalation tail risk or growth slowdown — a classic bull-flattener pattern. Meanwhile, VIX remains elevated at 25.40 despite the equity rally, confirming that Senate protectionism (Chinese auto ban) and uncertain trade outcomes are creating bifurcated positioning: equity buyers betting soft landing, bond buyers hedging downside. The flattening curve (2s10s at 17 bps) and falling short rates suggest markets are pricing dovish Fed pivot Thursday (FOMC press release), but if the Fed surprises hawkish on inflation, both equities and bonds could sell off simultaneously, triggering volatility unwind and re-testing support."
+  },
+  {
     "date": "2026-12-16",
     "blocks": [
       {
