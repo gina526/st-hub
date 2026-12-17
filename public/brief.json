@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T20:52:02.098Z",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T01:10:04.442Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "6972",
-      "change": "+86 (+1.25%)",
+      "value": "6962",
+      "change": "+76 (+1.10%)",
       "up": true
     },
     {
       "name": "10Y UST",
-      "value": "4.86%",
+      "value": "4.84%",
       "change": "-2.0 bps",
       "up": false
     },
     {
       "name": "2Y UST",
-      "value": "4.72%",
-      "change": "-2.0 bps",
+      "value": "4.67%",
+      "change": "-5.0 bps",
       "up": false
     },
     {
-      "name": "~DXY",
-      "value": "1.0762 EUR/USD",
-      "change": "+0.0021",
+      "name": "WTI Crude",
+      "value": "$77.73",
+      "change": "-$1.46",
       "up": false
     },
     {
@@ -35,24 +35,24 @@
   ],
   "stories": [
     {
-      "headline": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
-      "source": "Reuters",
-      "summary": "The incoming House Speaker has endorsed mandatory AI safety testing protocols. This signals potential regulatory tightening in the AI sector ahead of the new legislative session.",
-      "why_matters": "AI regulation could impact valuations of mega-cap tech firms like Nvidia and reshape competitive dynamics in the sector.",
-      "tag": "Equities"
-    },
-    {
-      "headline": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
-      "source": "Reuters",
-      "summary": "Drone strikes targeted multiple oil tankers near Iraq's Basra port and offshore positions. The attacks underscore regional geopolitical tensions and energy infrastructure risk.",
-      "why_matters": "Energy supply disruptions can drive WTI volatility and inflationary pressures, affecting Fed policy and bond yields.",
+      "headline": "Senate passes bill banning Chinese automakers in U.S.",
+      "source": "CNBC",
+      "summary": "The U.S. Senate has passed legislation to prohibit Chinese automakers from operating in the American market. This represents a significant protectionist policy move amid ongoing trade tensions.",
+      "why_matters": "Protectionist auto policy could reshape supply chains, support domestic manufacturers, and influence trade negotiations with China.",
       "tag": "Macro"
     },
     {
-      "headline": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
+      "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+      "source": "Reuters",
+      "summary": "Trump has signaled conditional openness to AI safety regulations contingent on Chinese cooperation, though a broader trade ceasefire remains uncertain. This suggests ongoing bilateral trade negotiations with strategic tech sector considerations.",
+      "why_matters": "AI regulation and trade truce outcomes directly affect tech valuations and broader equity market risk sentiment.",
+      "tag": "Equities"
+    },
+    {
+      "headline": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
       "source": "CNBC",
-      "summary": "Market commentary challenges bearish calls on Salesforce amid broader market positioning questions. The piece addresses investor sentiment on mega-cap software valuations amid recent strength.",
-      "why_matters": "Sentiment on enterprise software and market breadth are key indicators of equity momentum sustainability given the 1.25% S&P 500 rally.",
+      "summary": "Despite recent share price declines, prominent analyst Jim Cramer has recommended Starbucks as a buying opportunity, citing improving business fundamentals. The commentary suggests underlying operational strength despite near-term stock weakness.",
+      "why_matters": "Stock-specific analyst calls can influence retail and institutional positioning in consumer discretionary equities within the broader S&P 500.",
       "tag": "Equities"
     }
   ],
@@ -61,26 +61,32 @@
       "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "FOMC communications and policy guidance will drive Treasury yields and risk sentiment; critical with 10Y at 4.86% and VIX elevated at 25.40."
+      "note": "FOMC communications directly drive Treasury yields and equity volatility; with the 10Y and 2Y both down, markets may be pricing in forward guidance expectations."
+    },
+    {
+      "day": "Thu",
+      "event": "Economic Policy Uncertainty",
+      "importance": "high",
+      "note": "EPU releases track market uncertainty and can correlate with VIX movements; current VIX at 25.40 suggests elevated uncertainty warranting close monitoring."
     },
     {
       "day": "Thu",
       "event": "Federal Funds Data",
       "importance": "high",
-      "note": "Official Fed funds rate and reserve data provide immediate context for monetary policy stance ahead of year-end positioning."
+      "note": "Fed funds data underpin short-end yields (2Y at 4.67%) and inform expectations for near-term monetary policy direction."
     },
     {
       "day": "Thu",
-      "event": "Economic Policy Uncertainty",
+      "event": "H.15 Selected Interest Rates",
       "importance": "medium",
-      "note": "EPU index reflects investor anxiety and policy headwinds; relevant given geopolitical risks and regulatory discussions in headlines."
+      "note": "Comprehensive rate data supports Treasury curve analysis and informs fixed-income and equity relative valuation."
     }
   ],
   "concept": {
-    "title": "Volatility Persistence Amid Regulatory and Geopolitical Headwinds",
-    "one_liner": "Market strength (+1.25% S&P) coexists with elevated VIX (25.40) as AI regulation, oil supply risks, and political transitions collide.",
-    "explanation": "Despite the S&P 500's solid 86-point rally, the VIX remains elevated at 25.40 (up 0.79), suggesting investors are hedging tail risks. Treasury yields compressed 2 bps across the 2Y–10Y curve, signaling flight-to-safety demand. The confluence of incoming AI safety mandates (Jeffries), drone strikes on oil infrastructure near Basra, and high-profile corporate/government transitions (Lutnick testimony, Nvidia CEO disclosures) is keeping volatility sticky even as equities grind higher.",
-    "market_link": "Elevated VIX and compressed yields despite equity gains indicate a market repricing geopolitical and regulatory risk; watch FOMC communications Thursday to anchor rate expectations."
+    "title": "Protectionism vs. Growth: Policy Risk in a Risk-On Rally",
+    "one_liner": "Senate auto protectionism and uncertain trade truce collide with 1.10% S&P rally and compressed Treasury yields.",
+    "explanation": "The S&P 500's +1.10% overnight gain reflects broad equity optimism, but VIX at 25.40 and headlines on Chinese auto bans signal unresolved policy uncertainty. The 2Y and 10Y both fell (flatter curve) despite equity strength, suggesting bond markets may be hedging downside tail risk from trade escalation. Trump's conditional AI safeguard openness hints at negotiation rather than confrontation, but the Senate auto bill anchors protectionist reality.",
+    "market_link": "Policy-driven volatility in equities vs. safety-bid Treasury weakness creates a risk-on/risk-off tension; FOMC guidance on 2026-12-18 will likely reset expectations for both equity duration and rate trajectory."
   },
-  "narrative": "Equities gained 1.25% to 6972 as the S&P 500 ended the prior session strong, but elevated VIX (25.40) and 2–10 bps yield compression reflect persistent hedging demand amid AI regulation debates, regional energy supply threats, and political transitions. With FOMC guidance due Thursday, year-end positioning and macro clarity will be critical."
+  "narrative": "U.S. equities rallied 1.10% overnight on optimism, but VIX remains elevated at 25.40 as Senate protectionism and uncertain trade negotiations create policy headwinds; Treasury yields fell across the curve (10Y -2 bps, 2Y -5 bps) despite the rally, suggesting bond markets are pricing in downside risk or slowing growth amid trade uncertainty."
 }
