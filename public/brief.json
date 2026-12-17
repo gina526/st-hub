@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T01:10:04.442Z",
+  "generated_at": "2026-12-17T17:45:09.088Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "6962",
-      "change": "+76 (+1.10%)",
+      "value": "7163",
+      "change": "+201 (2.89%)",
       "up": true
     },
     {
@@ -21,39 +21,39 @@
       "up": false
     },
     {
-      "name": "WTI Crude",
-      "value": "$77.73",
-      "change": "-$1.46",
+      "name": "~DXY",
+      "value": "1.0666 EUR/USD",
+      "change": "-0.0096",
       "up": false
     },
     {
       "name": "VIX",
-      "value": "25.40",
-      "change": "+0.79",
-      "up": true
+      "value": "23.77",
+      "change": "-1.63",
+      "up": false
     }
   ],
   "stories": [
     {
-      "headline": "Senate passes bill banning Chinese automakers in U.S.",
+      "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
       "source": "CNBC",
-      "summary": "The U.S. Senate has passed legislation to prohibit Chinese automakers from operating in the American market. This represents a significant protectionist policy move amid ongoing trade tensions.",
-      "why_matters": "Protectionist auto policy could reshape supply chains, support domestic manufacturers, and influence trade negotiations with China.",
+      "summary": "Iran hit at least eight oil tankers in a day, driving WTI crude up more than 3% amid supply concerns. Middle East geopolitical tensions are fanning fears of broader energy market disruption.",
+      "why_matters": "Oil price spikes feed into inflation expectations and corporate margin pressures, offsetting equity gains.",
       "tag": "Macro"
     },
     {
-      "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
-      "source": "Reuters",
-      "summary": "Trump has signaled conditional openness to AI safety regulations contingent on Chinese cooperation, though a broader trade ceasefire remains uncertain. This suggests ongoing bilateral trade negotiations with strategic tech sector considerations.",
-      "why_matters": "AI regulation and trade truce outcomes directly affect tech valuations and broader equity market risk sentiment.",
-      "tag": "Equities"
+      "headline": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "source": "CNBC",
+      "summary": "Congress has passed protectionist legislation targeting Chinese automotive imports and forwarded it to the President. The move reflects ongoing trade tensions and industrial policy shifts.",
+      "why_matters": "Tariffs and trade restrictions raise input costs and consumer prices, pressuring both equities and Fed policy expectations.",
+      "tag": "Macro"
     },
     {
-      "headline": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
+      "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
       "source": "CNBC",
-      "summary": "Despite recent share price declines, prominent analyst Jim Cramer has recommended Starbucks as a buying opportunity, citing improving business fundamentals. The commentary suggests underlying operational strength despite near-term stock weakness.",
-      "why_matters": "Stock-specific analyst calls can influence retail and institutional positioning in consumer discretionary equities within the broader S&P 500.",
-      "tag": "Equities"
+      "summary": "A major retail trading platform experienced an outage tied to suspicious cybersecurity findings. The incident highlights operational risk in core financial infrastructure.",
+      "why_matters": "Broker outages undermine market access and confidence during volatile periods, amplifying systemic risk concerns.",
+      "tag": "Credit"
     }
   ],
   "calendar": [
@@ -61,32 +61,26 @@
       "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "FOMC communications directly drive Treasury yields and equity volatility; with the 10Y and 2Y both down, markets may be pricing in forward guidance expectations."
-    },
-    {
-      "day": "Thu",
-      "event": "Economic Policy Uncertainty",
-      "importance": "high",
-      "note": "EPU releases track market uncertainty and can correlate with VIX movements; current VIX at 25.40 suggests elevated uncertainty warranting close monitoring."
+      "note": "Federal Reserve policy announcement directly sets Fed funds rate and forward guidance, anchoring all bond and equity valuations."
     },
     {
       "day": "Thu",
       "event": "Federal Funds Data",
       "importance": "high",
-      "note": "Fed funds data underpin short-end yields (2Y at 4.67%) and inform expectations for near-term monetary policy direction."
+      "note": "Official Fed funds data confirms realized policy execution and informs market expectations for near-term rate paths."
     },
     {
       "day": "Thu",
       "event": "H.15 Selected Interest Rates",
       "importance": "medium",
-      "note": "Comprehensive rate data supports Treasury curve analysis and informs fixed-income and equity relative valuation."
+      "note": "Broad interest rate snapshot helps contextualize yield curve dynamics and credit market repricing."
     }
   ],
   "concept": {
-    "title": "Protectionism vs. Growth: Policy Risk in a Risk-On Rally",
-    "one_liner": "Senate auto protectionism and uncertain trade truce collide with 1.10% S&P rally and compressed Treasury yields.",
-    "explanation": "The S&P 500's +1.10% overnight gain reflects broad equity optimism, but VIX at 25.40 and headlines on Chinese auto bans signal unresolved policy uncertainty. The 2Y and 10Y both fell (flatter curve) despite equity strength, suggesting bond markets may be hedging downside tail risk from trade escalation. Trump's conditional AI safeguard openness hints at negotiation rather than confrontation, but the Senate auto bill anchors protectionist reality.",
-    "market_link": "Policy-driven volatility in equities vs. safety-bid Treasury weakness creates a risk-on/risk-off tension; FOMC guidance on 2026-12-18 will likely reset expectations for both equity duration and rate trajectory."
+    "title": "Geopolitical Oil Shock vs. Fed Pivot",
+    "one_liner": "Iranian tanker attacks push energy inflation higher while Treasury yields fall on rate-cut bets—a stagflationary squeeze.",
+    "explanation": "Oil surged 3%+ on Middle East escalation, raising near-term inflation risk. Simultaneously, 10Y and 2Y Treasuries fell 2 and 5 bps respectively, signaling markets are pricing Fed accommodation despite energy headwinds. The S&P 500's +2.89% rally and VIX decline suggest risk appetite is overriding stagflation concerns for now, but the tension between supply shocks and monetary easing could widen volatility ahead of today's FOMC decision.",
+    "market_link": "Fed policy clarity today will determine whether the rally is tactical (easing into weakness) or structural (earnings growth trumps inflation)."
   },
-  "narrative": "U.S. equities rallied 1.10% overnight on optimism, but VIX remains elevated at 25.40 as Senate protectionism and uncertain trade negotiations create policy headwinds; Treasury yields fell across the curve (10Y -2 bps, 2Y -5 bps) despite the rally, suggesting bond markets are pricing in downside risk or slowing growth amid trade uncertainty."
+  "narrative": "Equities surged 2.89% and VIX fell to 23.77 as markets priced in potential Fed cuts, even as Iranian attacks lifted oil 3%+ and trade protectionism loomed. Treasury yields compressed sharply (10Y -2 bps, 2Y -5 bps), signaling a pivot toward growth concerns over inflation—a bet that will be tested by today's FOMC announcement."
 }
