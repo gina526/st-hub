@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T17:45:09.088Z",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T17:29:00.604Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7163",
-      "change": "+201 (2.89%)",
+      "value": "7283",
+      "change": "+92 (1.28%)",
       "up": true
     },
     {
       "name": "10Y UST",
-      "value": "4.84%",
-      "change": "-2.0 bps",
-      "up": false
+      "value": "4.90%",
+      "change": "+6.0 bps",
+      "up": true
     },
     {
       "name": "2Y UST",
-      "value": "4.67%",
-      "change": "-5.0 bps",
-      "up": false
+      "value": "4.71%",
+      "change": "+4.0 bps",
+      "up": true
     },
     {
       "name": "~DXY",
-      "value": "1.0666 EUR/USD",
-      "change": "-0.0096",
+      "value": "1.0723",
+      "change": "-0.0057",
       "up": false
     },
     {
       "name": "VIX",
-      "value": "23.77",
-      "change": "-1.63",
+      "value": "20.38",
+      "change": "-3.39",
       "up": false
     }
   ],
   "stories": [
     {
-      "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "source": "CNBC",
-      "summary": "Iran hit at least eight oil tankers in a day, driving WTI crude up more than 3% amid supply concerns. Middle East geopolitical tensions are fanning fears of broader energy market disruption.",
-      "why_matters": "Oil price spikes feed into inflation expectations and corporate margin pressures, offsetting equity gains.",
-      "tag": "Macro"
+      "summary": "Fed officials are signaling that artificial intelligence could drive inflation pressures requiring sustained higher rates. This suggests the Fed is reconsidering its inflation outlook and may keep policy restrictive longer than recent expectations.",
+      "why_matters": "Direct guidance on future monetary policy path; impacts rate expectations and equity valuation multiples.",
+      "tag": "Rates"
     },
     {
-      "headline": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "headline": "We're buying again in a market still oversold even after Thursday's incredible rally",
       "source": "CNBC",
-      "summary": "Congress has passed protectionist legislation targeting Chinese automotive imports and forwarded it to the President. The move reflects ongoing trade tensions and industrial policy shifts.",
-      "why_matters": "Tariffs and trade restrictions raise input costs and consumer prices, pressuring both equities and Fed policy expectations.",
-      "tag": "Macro"
+      "summary": "Market participants are adding equity exposure despite the 1.28% S&P rally, suggesting sentiment remains cautious and valuations attractive. Oversold technicals and capitulation may be supporting a renewed bid.",
+      "why_matters": "Signals potential for continued equity strength if negative sentiment continues to clear.",
+      "tag": "Equities"
     },
     {
-      "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "headline": "The Fed is rethinking how it signals interest rates. What could replace the 'dot plot'?",
       "source": "CNBC",
-      "summary": "A major retail trading platform experienced an outage tied to suspicious cybersecurity findings. The incident highlights operational risk in core financial infrastructure.",
-      "why_matters": "Broker outages undermine market access and confidence during volatile periods, amplifying systemic risk concerns.",
-      "tag": "Credit"
+      "summary": "Federal Reserve is exploring changes to its forward guidance framework, potentially moving away from the dot plot methodology. This reflects ongoing debate over how to communicate policy intentions more effectively.",
+      "why_matters": "Changes to Fed communication protocols could reduce rate volatility and improve market predictability around FOMC decisions.",
+      "tag": "Rates"
     }
   ],
   "calendar": [
@@ -61,26 +61,26 @@
       "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Federal Reserve policy announcement directly sets Fed funds rate and forward guidance, anchoring all bond and equity valuations."
+      "note": "Central bank rate decision and forward guidance directly determine bond yields and equity risk premium."
     },
     {
       "day": "Thu",
-      "event": "Federal Funds Data",
-      "importance": "high",
-      "note": "Official Fed funds data confirms realized policy execution and informs market expectations for near-term rate paths."
-    },
-    {
-      "day": "Thu",
-      "event": "H.15 Selected Interest Rates",
+      "event": "Economic Policy Uncertainty",
       "importance": "medium",
-      "note": "Broad interest rate snapshot helps contextualize yield curve dynamics and credit market repricing."
+      "note": "High EPU readings often correlate with VIX spikes and reduced risk appetite in equities."
+    },
+    {
+      "day": "Thu",
+      "event": "Key ECB Interest Rates",
+      "importance": "medium",
+      "note": "ECB policy shifts influence EUR/USD and global rate differentials affecting capital flows."
     }
   ],
   "concept": {
-    "title": "Geopolitical Oil Shock vs. Fed Pivot",
-    "one_liner": "Iranian tanker attacks push energy inflation higher while Treasury yields fall on rate-cut bets—a stagflationary squeeze.",
-    "explanation": "Oil surged 3%+ on Middle East escalation, raising near-term inflation risk. Simultaneously, 10Y and 2Y Treasuries fell 2 and 5 bps respectively, signaling markets are pricing Fed accommodation despite energy headwinds. The S&P 500's +2.89% rally and VIX decline suggest risk appetite is overriding stagflation concerns for now, but the tension between supply shocks and monetary easing could widen volatility ahead of today's FOMC decision.",
-    "market_link": "Fed policy clarity today will determine whether the rally is tactical (easing into weakness) or structural (earnings growth trumps inflation)."
+    "title": "Fed Forward Guidance in Transition",
+    "one_liner": "Central bank communication methods are evolving as AI inflation risks force a rethink on rate signaling.",
+    "explanation": "With New York Fed President Williams flagging AI-driven inflation risks requiring sustained higher rates, the Fed is simultaneously reconsidering how it communicates these expectations. The move away from the dot plot reflects uncertainty over inflation dynamics and suggests future guidance may be more conditional. This uncertainty likely explains today's modest VIX compression (-3.39) despite the 1.28% equity rally—markets are pricing in clarity pending today's FOMC announcement.",
+    "market_link": "Fed communication changes reduce guidance fog; combined with higher real rates (+6 bps in 10Y), equity multiples face pressure unless earnings growth accelerates."
   },
-  "narrative": "Equities surged 2.89% and VIX fell to 23.77 as markets priced in potential Fed cuts, even as Iranian attacks lifted oil 3%+ and trade protectionism loomed. Treasury yields compressed sharply (10Y -2 bps, 2Y -5 bps), signaling a pivot toward growth concerns over inflation—a bet that will be tested by today's FOMC announcement."
+  "narrative": "Equities rallied 1.28% with VIX cooling 3.39 points as markets await today's FOMC decision, though Fed officials are signaling AI-driven inflation risks may require sustained higher rates, keeping 10Y and 2Y yields firm. EUR weakness (-0.0057) reflects sticky rate differentials as the Fed contemplates recalibrating its forward guidance framework."
 }
