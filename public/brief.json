@@ -1,86 +1,64 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T17:29:00.604Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T20:53:23.611Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7283",
-      "change": "+92 (1.28%)",
+      "value": "7314",
+      "change": "40 (+0.55%)",
       "up": true
     },
     {
       "name": "10Y UST",
-      "value": "4.90%",
-      "change": "+6.0 bps",
+      "value": "4.99%",
+      "change": "+9.0 bps",
       "up": true
     },
     {
       "name": "2Y UST",
-      "value": "4.71%",
-      "change": "+4.0 bps",
+      "value": "4.81%",
+      "change": "+10.0 bps",
       "up": true
     },
     {
       "name": "~DXY",
-      "value": "1.0723",
-      "change": "-0.0057",
+      "value": "1.0665 EUR/USD",
+      "change": "-0.0058",
       "up": false
     },
     {
       "name": "VIX",
-      "value": "20.38",
-      "change": "-3.39",
+      "value": "17.39",
+      "change": "-2.99",
       "up": false
     }
   ],
-  "stories": [
-    {
-      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "source": "CNBC",
-      "summary": "Fed officials are signaling that artificial intelligence could drive inflation pressures requiring sustained higher rates. This suggests the Fed is reconsidering its inflation outlook and may keep policy restrictive longer than recent expectations.",
-      "why_matters": "Direct guidance on future monetary policy path; impacts rate expectations and equity valuation multiples.",
-      "tag": "Rates"
-    },
-    {
-      "headline": "We're buying again in a market still oversold even after Thursday's incredible rally",
-      "source": "CNBC",
-      "summary": "Market participants are adding equity exposure despite the 1.28% S&P rally, suggesting sentiment remains cautious and valuations attractive. Oversold technicals and capitulation may be supporting a renewed bid.",
-      "why_matters": "Signals potential for continued equity strength if negative sentiment continues to clear.",
-      "tag": "Equities"
-    },
-    {
-      "headline": "The Fed is rethinking how it signals interest rates. What could replace the 'dot plot'?",
-      "source": "CNBC",
-      "summary": "Federal Reserve is exploring changes to its forward guidance framework, potentially moving away from the dot plot methodology. This reflects ongoing debate over how to communicate policy intentions more effectively.",
-      "why_matters": "Changes to Fed communication protocols could reduce rate volatility and improve market predictability around FOMC decisions.",
-      "tag": "Rates"
-    }
-  ],
+  "stories": [],
   "calendar": [
     {
-      "day": "Thu",
+      "day": "Fri",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Central bank rate decision and forward guidance directly determine bond yields and equity risk premium."
+      "note": "Federal Reserve communication on monetary policy stance directly impacts Treasury yields and equity valuation."
     },
     {
-      "day": "Thu",
+      "day": "Fri",
+      "event": "State Unemployment Insurance Weekly Claims Report",
+      "importance": "high",
+      "note": "Labor market data influences Fed rate expectations and near-term economic growth outlook."
+    },
+    {
+      "day": "Fri",
       "event": "Economic Policy Uncertainty",
       "importance": "medium",
-      "note": "High EPU readings often correlate with VIX spikes and reduced risk appetite in equities."
-    },
-    {
-      "day": "Thu",
-      "event": "Key ECB Interest Rates",
-      "importance": "medium",
-      "note": "ECB policy shifts influence EUR/USD and global rate differentials affecting capital flows."
+      "note": "Market uncertainty gauge affects risk-on/risk-off positioning and volatility expectations."
     }
   ],
   "concept": {
-    "title": "Fed Forward Guidance in Transition",
-    "one_liner": "Central bank communication methods are evolving as AI inflation risks force a rethink on rate signaling.",
-    "explanation": "With New York Fed President Williams flagging AI-driven inflation risks requiring sustained higher rates, the Fed is simultaneously reconsidering how it communicates these expectations. The move away from the dot plot reflects uncertainty over inflation dynamics and suggests future guidance may be more conditional. This uncertainty likely explains today's modest VIX compression (-3.39) despite the 1.28% equity rally—markets are pricing in clarity pending today's FOMC announcement.",
-    "market_link": "Fed communication changes reduce guidance fog; combined with higher real rates (+6 bps in 10Y), equity multiples face pressure unless earnings growth accelerates."
+    "title": "Steepening Yield Curve into Year-End",
+    "one_liner": "Both 2Y and 10Y yields rose sharply (10bps+) while equities climbed 55bps and VIX fell, signaling confidence despite higher rates.",
+    "explanation": "The 10Y moved +9bps to 4.99% and 2Y rose +10bps to 4.81%, reflecting market repricing of Fed policy or fiscal outlook. Simultaneously, the S&P 500 gained 0.55% and VIX dropped 2.99 points, indicating investors are absorbing higher rates without panic. EUR/USD weakness (DXY strength) and WTI down $1.46 suggest a broadly risk-resilient setup as markets head into the FOMC press release on Friday.",
+    "market_link": "Fed communications and labor data this week will test whether recent yield moves are sustainable or trigger equity consolidation."
   },
-  "narrative": "Equities rallied 1.28% with VIX cooling 3.39 points as markets await today's FOMC decision, though Fed officials are signaling AI-driven inflation risks may require sustained higher rates, keeping 10Y and 2Y yields firm. EUR weakness (-0.0057) reflects sticky rate differentials as the Fed contemplates recalibrating its forward guidance framework."
+  "narrative": "US equities and credit are rallying into year-end despite a steeper 2–10Y curve, as Treasury yields climbed 9–10bps overnight on stronger economic or policy signals; VIX compression and a firmer dollar reinforce a risk-on tone ahead of Friday's FOMC release and jobless claims data."
 }
