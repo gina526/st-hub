@@ -1,5 +1,141 @@
 [
   {
+    "date": "2026-12-21",
+    "blocks": [
+      {
+        "term": "10-Year Treasury Yield (10Y UST)",
+        "category": "rates",
+        "bullets": [
+          "10Y at 4.99% today, up 9 bps overnight — largest move in multi-day trend",
+          "10Y reflects long-term growth expectations, inflation trajectory, and term premium (extra compensation for holding 10 years vs rolling 2Y)",
+          "9 bps move driven by either stronger economic data, fiscal outlook concerns, or Fed policy signaling — market pricing in stickier inflation or persistent growth",
+          "Up 9 bps while S&P 500 rose 0.55% = market absorbing higher rates without equity panic, signaling confidence in earnings resilience",
+          "10Y less volatile than 2Y because long-end is dominated by growth/inflation/risk premium, not pure Fed policy expectations",
+          "At 4.99%, near multi-month highs — bond investors demand higher yield to compensate for uncertainty heading into FOMC Friday"
+        ],
+        "so_what": "On a rates desk, you're monitoring whether 4.99% is a natural resting point or a capitulation move; Friday's FOMC will test if this yield sticks or reverses — your flow desk needs to know if primary dealers are running long or repositioning short into the print."
+      },
+      {
+        "term": "2-Year Treasury Yield (2Y UST)",
+        "category": "rates",
+        "bullets": [
+          "2Y at 4.81% today, up 10 bps — marginally more than 10Y's 9 bps, indicating a BEAR FLATTENER dynamic",
+          "2Y is the Fed's instrument: it reprices every time market changes expectations for near-term policy (rate cuts, holds, hikes in next 12-24 months)",
+          "10 bps move suggests Fed is NOT expected to cut aggressively at Friday's FOMC; market is pricing in lower cuts or even a pause into 2027",
+          "2Y up MORE than 10Y = bear flattener = hawkish surprise already priced in, or expectations that Fed will keep rates higher for longer",
+          "2s10s spread narrowed: 10Y (4.99%) minus 2Y (4.81%) = 18 bps spread (was wider yesterday), indicating curve is flattening on the short end repricing",
+          "Bear flattener into year-end is typical when Fed signals hawkish hold; market has abandoned near-term cut expectations"
+        ],
+        "so_what": "Sales desk calling accounts: frame this as the Fed keeping optionality on the table—your clients' duration bets need adjustment if they were expecting a cut-driven rally; trading desk is positioning for 2s10s to stay compressed unless there's a growth shock Friday that changes the calculus."
+      },
+      {
+        "term": "Yield Curve Steepening/Flattening Mechanics",
+        "category": "fundamental",
+        "bullets": [
+          "2s10s spread = 10Y yield minus 2Y yield; today it's ~18 bps (4.99% − 4.81%)",
+          "STEEPENING = spread WIDENS (10Y up more than 2Y OR 2Y down more than 10Y). FLATTENING = spread NARROWS (2Y up more than 10Y OR 10Y down more than 2Y)",
+          "Today: 2Y up 10 bps, 10Y up 9 bps → 2Y up MORE → FLATTENING (spread narrowed by ~1 bp)",
+          "BEAR FLATTENER regime: both yields rising (bearish for bonds = rates up), but short end (2Y) rising faster — signals Fed staying higher for longer, cuts priced out, or inflation stickiness",
+          "Opposite would be BULL STEEPENER: both yields fall, 10Y falls MORE → dovish Fed cutting aggressively, long end rallies hardest on growth slowdown fears",
+          "Curve shape matters: steep curve = good for bank NIM (net interest margin; borrow short at low rates, lend long at high rates). Flat/inverted curve = banks struggle, recession risk"
+        ],
+        "so_what": "Explain to clients why a flattening curve into year-end is a signal to rotate out of long-duration bonds and into floaters or short-duration; for loan officers, flattening = opportunity to lock in steeper margins before curve steepens again on growth recovery."
+      },
+      {
+        "term": "S&P 500 Equity Index",
+        "category": "equities",
+        "bullets": [
+          "S&P 500 at 7314, up 40 points (+0.55%) today despite Treasury yields rising 9–10 bps",
+          "Equity rally into year-end typically driven by: (1) earnings resilience, (2) Fed staying patient (not aggressive tightening), (3) risk-on positioning, (4) year-end rebalancing/flows",
+          "Rally alongside rising rates = market is NOT pricing in recession; equities climbing because earnings outlook is firm enough to absorb higher discount rates",
+          "If this were a growth scare, equities would fall WITH bonds (both assets sold together = risk-off). Instead, equities UP = confidence in earnings, NOT fear",
+          "Tech (high-growth, long-duration) has been vulnerable to rate rises all year; today's modest S&P rally suggests large-cap resilience (defensive, dividend, financials outperforming growth)",
+          "VIX compression (-2.99 to 17.39) confirms no panic selling into year-end — equity positioning is constructive ahead of Friday's macro data"
+        ],
+        "so_what": "Equity sales desk: position this as a \"earnings resilience, not rate-shock\" rally to hedge fund clients—they're watching to see if S&P can hold 7300+ into FOMC; your prop desk is likely long, but ready to reduce if jobless claims Friday show labor market cooling (which would re-open the cut narrative)."
+      },
+      {
+        "term": "USD Strength & EUR/USD Exchange Rate",
+        "category": "fx",
+        "bullets": [
+          "EUR/USD at 1.0665, DOWN from prior level (shown as -0.0058 change) — USD strengthening, EUR weakening",
+          "DXY (US Dollar Index, ~57% euro-weighted) moves OPPOSITE to EUR/USD — DXY up when EUR/USD down, vice versa",
+          "USD strength into year-end driven by: (1) higher US Treasury yields (interest rate differential), (2) risk-on mood (USD less safe-haven demand but higher yields = capital inflow), (3) expectation that Fed stays higher for longer vs. ECB cutting",
+          "Strong dollar headwind for US multinationals: foreign earnings translated back to USD are worth less (accounting loss), plus foreign-currency borrowers' debt servicing costs rise",
+          "Energy, commodities, EM assets priced in USD become more expensive for non-US buyers when USD strengthens → demand falls → prices under pressure",
+          "1.0665 EUR/USD is weak for euro; suggests ECB is expected to ease further or EU growth concern, while US remains firm"
+        ],
+        "so_what": "FX sales team: big multinational exporters (tech, industrials, pharma) are under margin pressure from USD strength; hedge your clients' foreign revenue at 1.0650–1.07 levels before FOMC Friday repositions flows; emerging market desk is watching USD moves closely as a lead indicator for EM credit stress."
+      },
+      {
+        "term": "VIX (Volatility Index)",
+        "category": "volatility",
+        "bullets": [
+          "VIX at 17.39, down 2.99 points — sharp compression into year-end, indicating low fear/uncertainty in equity options market",
+          "VIX <20 = calm, complacent positioning; not crisis mode. Historic context: VIX spent much of 2026 in 12–18 range (low volatility regime)",
+          "VIX compression DESPITE rising Treasury yields = market is NOT interpreting rate moves as existential shock to earnings; equities holding up = no panic hedging demand",
+          "Low VIX environment = options are CHEAP → investors avoid buying outright puts/calls; instead use spreads or collars to manage risk cost-effectively",
+          "VIX mean-reverts — current 17.39 is below 20-30 normal band, so if any surprise Friday (hawkish FOMC, weak jobs data), VIX could spike 25–30 quickly",
+          "Year-end positioning: hedge funds and prop desks are NOT heavily hedged (VIX low); if macro shock Friday, liquidation could be swift"
+        ],
+        "so_what": "Options desk: sell premium into the FOMC (volatility sellers have edge when VIX <18); but set stops — if jobs data Friday is weak and cut narrative re-opens, VIX will spike and you'll need to buy back your shorts; wealth managers should NOT rely on VIX staying depressed into January."
+      },
+      {
+        "term": "Federal Reserve Monetary Policy & FOMC Communication",
+        "category": "macro",
+        "bullets": [
+          "FOMC Press Release Friday (2026-12-21) is HIGH importance — direct signal of Fed's policy stance (hold, cut, hike, forward guidance on 2027)",
+          "Fed communication impacts: (1) 2Y yields repriced immediately, (2) equity risk premium recalibrated, (3) credit spreads adjust, (4) FX flows shift",
+          "Current market pricing: 2Y at 4.81% suggests market expects Fed to hold or hint at fewer cuts than previously thought; not pricing in imminent easing",
+          "If FOMC is DOVISH (pivots to cuts in 2027): 2Y/10Y yields fall, equities rally (especially long-duration tech), USD weakens, credit spreads tighten — BULL STEEPENER",
+          "If FOMC is HAWKISH (keeps rates \"higher for longer\"): 2Y may spike further, 10Y stable or up, equities sell off, dollar strengthens, spreads widen — BEAR FLATTENER confirmed",
+          "\"Forward guidance\" = Fed's signal about future rate path; this Friday's guidance will make or break Q1 2027 positioning (hedge funds need clarity on 2027 rate outlook)"
+        ],
+        "so_what": "Sales desk to PMs: Friday is a live event; your rate hedge needs to reflect the Fed pivot — if hawkish, duration is under pressure (short bonds); if dovish, the 2Y/10Y curve will steepen and you want long bonds. Brief clients NOW before FOMC so they're not surprised."
+      },
+      {
+        "term": "Labor Market & Weekly Jobless Claims Data",
+        "category": "macro",
+        "bullets": [
+          "State Unemployment Insurance Weekly Claims Report released Friday (same day as FOMC) — HIGH importance for growth/Fed rate expectations",
+          "Jobless claims tell Fed whether labor market is still tight (low claims = Fed keeps rates up) or loosening (rising claims = recession fears = Fed must cut)",
+          "If claims spike: market will interpret as early recession signal → flight to safety → Treasuries rally (yields fall), equities sell off, credit spreads widen, USD weakens",
+          "If claims stay low/fall: confirms labor market resilience → no urgency for cuts → Fed can hold → rates stay elevated, equities consolidate, spreads stable",
+          "Current regime: Fed is data-dependent but biased hawkish (inflation sticky). One weak jobs print could flip the script to \"Fed will cut next year\"",
+          "Timing: claims data at 8:30 AM ET Friday, FOMC at 2:00 PM ET — market will initially price claims data, then FOMC press conference will confirm or contradict"
+        ],
+        "so_what": "Trading desk pre-market Friday: set your gamma risk and flow limits around the 8:30 AM jobless claims print — if claims worse than expected, you'll see 50+ bps rally in bonds and volatility spike in equities before FOMC commentary at 2 PM; have hedges ready."
+      },
+      {
+        "term": "Risk-On vs. Risk-Off Market Regime",
+        "category": "fundamental",
+        "bullets": [
+          "Today's market = RISK-ON: equities up, VIX compressed, USD strong, commodities weak (oil down $1.46), Treasury spreads tight",
+          "RISK-ON definition: investors comfortable taking duration/credit/equity risk, fleeing to yield; central banks supportive or at least not crashing markets",
+          "RISK-OFF regime would look opposite: equities selling, VIX spiking >25, credit spreads widening, flight to Treasuries, USD strength as safe-haven, commodities crushed",
+          "Today is a PARTIAL risk-on (equities, low VIX) with a HAWKISH twist (rates up, USD strong, oil weak) = not pure risk-on, but not full risk-off either",
+          "This regime can flip FAST if Friday's data signals recession (high claims, weak Fed guidance) → bonds and equities both sell off (rate-shock risk-off); VIX spikes, USD rises",
+          "Strategists call this \"Goldilocks\" momentum into year-end: growth OK, inflation contained enough for Fed pause, equities climbing on earnings"
+        ],
+        "so_what": "Portfolio managers: the current risk-on is fragile heading into Friday — your 60/40 or 70/30 equity/bond portfolio is vulnerable to a macro surprise that shifts to risk-off; rebalance NOW before FOMC to lock in some gains, don't wait until Friday afternoon volatility."
+      },
+      {
+        "term": "2s10s Curve Spread & Term Premium Implications",
+        "category": "rates",
+        "bullets": [
+          "2s10s spread today ~18 bps (10Y 4.99% − 2Y 4.81%); normal spread is 50–100 bps in stable growth; <20 bps is FLAT, near inversion zone",
+          "Flattening to 18 bps signals either: (1) Fed is expected to keep short rates very high (2Y bid), (2) long-term growth concerns (10Y not rallying as much), or (3) term premium is collapsing",
+          "Term premium = extra yield demanded to hold 10Y vs. rolling 2Y; when investors expect rates STAY high, term premium compresses → 10Y doesn't rally much even if 2Y falls",
+          "If curve stays flat, banks' NIM (net interest margin) stays compressed; if curve re-steepens (10Y rallies hard vs. 2Y), banks benefit immediately",
+          "FOMC Friday is make-or-break for 2s10s: dovish guidance → curve steepens (2Y down more than 10Y); hawkish → curve flattens further or inverts",
+          "Inverted curve (2Y > 10Y) has historically preceded recessions within 12-24 months; we're not inverted yet, but closer than most of 2026"
+        ],
+        "so_what": "Rates strategists: your 2s10s steepeners (long 10Y, short 2Y) are underwater; if FOMC is dovish Friday, unwind into the rally; if hawkish, consider doubling down — curve will steepen on growth scare in 2027 when Fed is forced to cut."
+      }
+    ],
+    "narrative": "US Treasury yields surged 9–10 bps overnight (10Y to 4.99%, 2Y to 4.81%), flattening the 2s10s curve to ~18 bps in a classic BEAR FLATTENER as the market prices out near-term Fed rate cuts and signals confidence that inflation remains sticky enough for the Fed to hold rates higher for longer. Equities rallied 0.55% and VIX compressed 2.99 points to 17.39, confirming that investors are absorbing higher real rates without panic — a risk-on posture supported by resilient earnings expectations and a strengthening US dollar (EUR/USD at 1.0665). Friday's FOMC press release and jobless claims data are pivotal: a weak labor report could flip the narrative back to cuts, re-steepening the curve and potentially triggering equity consolidation, while hawkish Fed guidance would validate the current bear-flattener positioning and keep rates elevated into 2027."
+  },
+  {
     "date": "2026-12-18",
     "blocks": [
       {
