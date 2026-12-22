@@ -1,64 +1,86 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T20:53:23.611Z",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T18:53:45.076Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7314",
-      "change": "40 (+0.55%)",
-      "up": true
+      "value": "7284",
+      "change": "-31 (-0.42%)",
+      "up": false
     },
     {
       "name": "10Y UST",
-      "value": "4.99%",
-      "change": "+9.0 bps",
+      "value": "4.98%",
+      "change": "-1.0 bps",
       "up": true
     },
     {
       "name": "2Y UST",
       "value": "4.81%",
-      "change": "+10.0 bps",
+      "change": "0.0 bps",
       "up": true
     },
     {
       "name": "~DXY",
-      "value": "1.0665 EUR/USD",
-      "change": "-0.0058",
+      "value": "1.0697",
+      "change": "0.0032",
       "up": false
     },
     {
       "name": "VIX",
-      "value": "17.39",
-      "change": "-2.99",
+      "value": "17.00",
+      "change": "-0.39",
       "up": false
     }
   ],
-  "stories": [],
+  "stories": [
+    {
+      "headline": "US consumer confidence falls in December as midterm elections euphoria fizzles",
+      "source": "Reuters",
+      "summary": "Consumer confidence has declined in December following a post-midterm election rally that has now lost momentum. The pullback signals weakening demand sentiment heading into year-end.",
+      "why_matters": "Fading consumer confidence poses downside risk to US GDP growth and corporate earnings, reinforcing the case for continued Fed rate stability.",
+      "tag": "Macro"
+    },
+    {
+      "headline": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+      "source": "CNBC",
+      "summary": "Specific provisions in US chip export control legislation are identified as most likely to provoke retaliatory measures from China. These tensions could escalate tech sector trade conflicts.",
+      "why_matters": "Semiconductor export restrictions and Chinese counter-measures create geopolitical headwinds for US tech stocks and supply chain stability.",
+      "tag": "Equities"
+    },
+    {
+      "headline": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+      "source": "Reuters",
+      "summary": "An upcoming meeting between Trump and Israeli leader Eisenkot will focus on Iran policy and Gaza developments. The talks signal renewed US-Israel coordination on Middle East strategy.",
+      "why_matters": "Geopolitical uncertainty around Iran and Middle East conflicts can impact oil prices and global risk sentiment.",
+      "tag": "Macro"
+    }
+  ],
   "calendar": [
     {
       "day": "Fri",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Federal Reserve communication on monetary policy stance directly impacts Treasury yields and equity valuation."
-    },
-    {
-      "day": "Fri",
-      "event": "State Unemployment Insurance Weekly Claims Report",
-      "importance": "high",
-      "note": "Labor market data influences Fed rate expectations and near-term economic growth outlook."
+      "note": "Federal Reserve communications will shape near-term rate expectations and bond market reaction as year-end nears."
     },
     {
       "day": "Fri",
       "event": "Economic Policy Uncertainty",
       "importance": "medium",
-      "note": "Market uncertainty gauge affects risk-on/risk-off positioning and volatility expectations."
+      "note": "Readings on policy uncertainty help gauge market risk appetite and equity volatility headwinds."
+    },
+    {
+      "day": "Fri",
+      "event": "State Unemployment Insurance Weekly Claims Report",
+      "importance": "high",
+      "note": "Weekly jobless claims data will provide the latest labor market health snapshot ahead of year-end."
     }
   ],
   "concept": {
-    "title": "Steepening Yield Curve into Year-End",
-    "one_liner": "Both 2Y and 10Y yields rose sharply (10bps+) while equities climbed 55bps and VIX fell, signaling confidence despite higher rates.",
-    "explanation": "The 10Y moved +9bps to 4.99% and 2Y rose +10bps to 4.81%, reflecting market repricing of Fed policy or fiscal outlook. Simultaneously, the S&P 500 gained 0.55% and VIX dropped 2.99 points, indicating investors are absorbing higher rates without panic. EUR/USD weakness (DXY strength) and WTI down $1.46 suggest a broadly risk-resilient setup as markets head into the FOMC press release on Friday.",
-    "market_link": "Fed communications and labor data this week will test whether recent yield moves are sustainable or trigger equity consolidation."
+    "title": "Confidence Fade and Geopolitical Overhang",
+    "one_liner": "Fading consumer sentiment and escalating US-China tech tensions offset benign bond yields and low volatility.",
+    "explanation": "Consumer confidence declining as midterm euphoria wears off signals potential demand weakness, yet the 10Y Treasury falling 1 bp and VIX down 0.39 suggest markets remain relatively calm. Simultaneous pressure from US chip export controls threatening Chinese retaliation and Middle East geopolitical meetings creates cross-currents: equity weakness (-0.42% S&P) reflects caution despite low VIX, implying contained but persistent unease over growth and trade policy rather than panic.",
+    "market_link": "S&P 500 slight decline coupled with falling long-end yields and muted volatility reflects rotation away from risk on macro concerns rather than broad-based selloff."
   },
-  "narrative": "US equities and credit are rallying into year-end despite a steeper 2–10Y curve, as Treasury yields climbed 9–10bps overnight on stronger economic or policy signals; VIX compression and a firmer dollar reinforce a risk-on tone ahead of Friday's FOMC release and jobless claims data."
+  "narrative": "US equities declined 0.42% on December 22 as consumer confidence fell post-election, while long-dated Treasuries rallied gently (10Y -1 bp) and volatility remained subdued (VIX 17.00), suggesting markets are pricing in tepid growth ahead amid lingering US-China chip tensions and Middle East geopolitical meetings."
 }
