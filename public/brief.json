@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T18:46:45.508Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T18:25:48.768Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7329",
-      "change": "+42 (0.57%)",
+      "value": "7403",
+      "change": "+58 (0.79%)",
       "up": true
     },
     {
       "name": "10Y UST",
       "value": "5.02%",
-      "change": "+4.0 bps",
+      "change": "0 bps",
       "up": true
     },
     {
       "name": "2Y UST",
-      "value": "4.86%",
-      "change": "+5.0 bps",
-      "up": true
+      "value": "4.85%",
+      "change": "-1 bps",
+      "up": false
     },
     {
       "name": "~DXY",
-      "value": "1.0698",
-      "change": "−0.0001",
+      "value": "1.0674 EUR/USD",
+      "change": "-0.0024",
       "up": false
     },
     {
       "name": "VIX",
-      "value": "17.35",
-      "change": "+0.35",
-      "up": true
+      "value": "15.68",
+      "change": "-1.67",
+      "up": false
     }
   ],
   "stories": [
     {
-      "headline": "Oil prices drop about 3% after Trump rules out immediate military action against Iran",
+      "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm",
       "source": "Reuters",
-      "summary": "Oil prices fell roughly 3% following Trump's statement that he will not pursue immediate military action against Iran. This eases near-term geopolitical risk in energy markets.",
-      "why_matters": "Lower oil reduces inflation pressure and supports consumer purchasing power, benefiting equity valuations.",
-      "tag": "Macro"
-    },
-    {
-      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-      "source": "CNBC",
-      "summary": "Bitcoin faces headwinds in 2027 from potential rate hikes and quantum computing concerns that could undermine institutional adoption. The asset's historical four-year cycle may not hold under these new pressures.",
-      "why_matters": "Crypto market stress can signal broader risk-off sentiment and capital reallocation away from growth assets.",
+      "summary": "Equities rallied on Christmas Eve supported by easing US-China trade tensions and a firmer dollar. The improvement in trade sentiment contributed to the S&P 500's 0.79% gain.",
+      "why_matters": "Trade normalization reduces uncertainty for US multinationals and supports equity valuations.",
       "tag": "Equities"
     },
     {
-      "headline": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+      "headline": "Oil slips as Trump eases Iran fears, but set for big annual gain",
       "source": "Reuters",
-      "summary": "Israel has agreed to pursue dialogue with Syria following a meeting with Trump, signaling potential de-escalation in Middle East tensions. This move complements the broader easing of regional conflicts.",
-      "why_matters": "Resolution of geopolitical conflicts reduces risk premiums in equities and commodities, supporting risk-on sentiment.",
+      "summary": "Crude oil declined as geopolitical tensions with Iran eased under Trump policy, though the commodity is on track for substantial annual gains. Lower energy costs may provide inflation relief.",
+      "why_matters": "Reduced oil volatility and lower energy prices support Fed rate-hold expectations and consumer purchasing power.",
       "tag": "Macro"
+    },
+    {
+      "headline": "Christmas Eve rally lifts our stocks — and why we're not sweating Meta's glasses setback",
+      "source": "CNBC",
+      "summary": "US stocks gained on Christmas Eve despite mixed tech fundamentals, with Meta's AR/VR challenges viewed as manageable. Market resilience reflects broad-based optimism rather than sector-specific concerns.",
+      "why_matters": "Tech sector strength remains central to S&P 500 performance; isolated product setbacks are not derailing investor confidence.",
+      "tag": "Equities"
     }
   ],
   "calendar": [
@@ -61,26 +61,20 @@
       "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Federal Reserve policy announcement directly drives interest rate expectations and Treasury yields; critical for 2Y/10Y curve positioning."
+      "note": "Central bank communications on policy stance will reset rate expectations; flat 10Y and declining 2Y suggest market is pricing in a held or dovish posture."
     },
     {
       "day": "Thu",
       "event": "Economic Policy Uncertainty",
-      "importance": "high",
-      "note": "Measure of policy-driven uncertainty affects equity volatility and risk asset demand heading into year-end."
-    },
-    {
-      "day": "Thu",
-      "event": "Recession Indicators Series",
-      "importance": "high",
-      "note": "Forward-looking recession signals inform equity allocation and bond demand for 2027."
+      "importance": "medium",
+      "note": "Policy uncertainty index readings matter for equity volatility and risk premia, especially amid Trump transition commentary."
     }
   ],
   "concept": {
-    "title": "Geopolitical De-escalation Premium",
-    "one_liner": "Trump's Iran pullback and Syria dialogue ease commodity and equity risk premiums as 2026 closes.",
-    "explanation": "Oil prices dropped ~3% on Trump's ruling out immediate military action against Iran, while Israel's agreement to Syria dialogue signals broader Middle East de-escalation. These developments reduce geopolitical tail risk, allowing equities to rally (+0.57% on S&P 500) and the VIX to remain contained at 17.35 despite a 5 bps rise in 2Y yields. With the FOMC decision due on 2026-12-25, the removal of military action risk provides a cleaner backdrop for Fed communications.",
-    "market_link": "Lower geopolitical risk premiums support equity valuations and reduce volatility hedging demand, while enabling yield curves to reflect pure monetary policy expectations rather than conflict-driven risk."
+    "title": "Risk-On Christmas Rally",
+    "one_liner": "Geopolitical easing and trade optimism drive equities higher while volatility compresses.",
+    "explanation": "The S&P 500 gained 0.79% on Christmas Eve as US-China trade tensions eased and Iran concerns receded, lifting both headline sentiment and crude oil stability. VIX fell 1.67 points to 15.68, reflecting lower perceived downside risk. The 2Y Treasury declined 1 bps while the 10Y held flat, suggesting investors are not repricing near-term rate expectations; instead, they are rotating into equities on reduced macro tail risks.",
+    "market_link": "Lower geopolitical risk premiums, stable long-end rates, and a firmer dollar (EUR/USD down) create an environment favoring US equities and risk appetite into year-end."
   },
-  "narrative": "US equities gained 0.57% as geopolitical tensions eased—Trump ruled out immediate Iran military action and Israel agreed to Syria dialogue—allowing oil to drop ~3% and risk appetite to stabilize. With the FOMC decision on deck (2026-12-25) and Treasury yields rising modestly (10Y at 5.02%, 2Y at 4.86%), markets are positioning for year-end clarity on 2027 rate expectations amid fading war-risk premiums."
+  "narrative": "US equities extended gains on Christmas Eve as a US-China trade truce and easing Iran tensions supported a broad risk-on rally, with the S&P 500 up 0.79% and VIX falling to 15.68. Crude oil declined on reduced geopolitical concerns, while the 10Y Treasury held steady at 5.02% and the 2Y ticked down 1 bp, indicating stable rate expectations amid modest disinflationary signals from energy."
 }
