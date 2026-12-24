@@ -1,5 +1,132 @@
 [
   {
+    "date": "2026-12-24",
+    "blocks": [
+      {
+        "term": "S&P 500 at 7403 (+0.79%)",
+        "category": "equities",
+        "bullets": [
+          "Up 58 points to 7403 on Christmas Eve, closing near all-time highs; risk-on sentiment driving broad participation",
+          "Gains fueled by US-China trade truce reducing uncertainty for US multinationals and their foreign earnings exposure",
+          "Easing Iran geopolitical tensions removing tail risk premium that had weighed on defensive positioning",
+          "Meta AR/VR setback viewed as isolated; market prioritizing macro tailwinds (trade, geopolitics) over sector-specific product challenges",
+          "Rally occurs without major economic surprise or earnings catalyst—pure sentiment/risk-appetite driven into year-end",
+          "High-beta growth stocks likely outperforming given stable long-end rates (10Y unchanged) and falling volatility (VIX -1.67)"
+        ],
+        "so_what": "On an S&T desk, you're pitching equity flow to clients on the narrative that geopolitical de-risking creates a 'free rally' window into 2027; use the flat 10Y to argue duration is not punished and trade truce tailwinds are real catalysts for large-cap and multinational strength."
+      },
+      {
+        "term": "10Y UST at 5.02% (flat, +0 bps)",
+        "category": "rates",
+        "bullets": [
+          "Held flat on Christmas Eve despite 0.79% equity rally—classic risk-on trade where equities rise on sentiment, not rate relief",
+          "5.02% level reflects stable long-end term premium and inflation expectations; Fed policy uncertainty not moving the long bond",
+          "2s10s spread is 17 bps wide (10Y 5.02% minus 2Y 4.85%), in normal-to-steepish range; market not pricing near-term Fed cuts",
+          "Flatness despite equity strength suggests markets are rotating into risk assets on reduced geopolitical risk, not on dovish rate expectations",
+          "10Y duration remains critical hedge for clients; flat yield in risk-on environment is atypical and could represent undervalue if geopolitical tailwinds fade"
+        ],
+        "so_what": "Bond traders use a held 10Y in a risk-on rally as a signal that the move is not 'growth scare' but pure sentiment/geopolitical relief; consider recommending short 10Y duration or flattener positioning (short 10Y, long 2Y) if you believe the trade truce priced-in reverses and long-end re-tests higher."
+      },
+      {
+        "term": "2Y UST at 4.85% (−1 bp)",
+        "category": "rates",
+        "bullets": [
+          "Ticked down 1 bp, the only Treasury to decline, suggesting modest disinflationary signal from energy (oil slipped on easing Iran tensions)",
+          "2Y is the Fed policy barometer; −1 bp is minor but signals market is not expecting imminent rate hikes and may be pricing marginal cut odds",
+          "Still elevated at 4.85% vs historical pre-2022 norms, reflecting term premium and Fed's restrictive posture still embedded in front end",
+          "Bull flattener dynamic (both yields fall but 2Y more) is consistent with dovish expectations, though the decline is small and may be noise",
+          "FOMC press release on calendar (Thu) will reset 2Y expectations; watch for guidance on 2027 policy path post-trade truce commentary"
+        ],
+        "so_what": "Rate traders use the 2Y as the proximate lever for Fed repricing; a −1 bp move is minor but, combined with equities rallying and VIX falling, hints at marginal cut expectations creeping in; monitor FOMC for clarity or risk a sharp 2Y repricing if Fed signals hold-or-hike."
+      },
+      {
+        "term": "EUR/USD at 1.0674 (−0.0024, USD stronger)",
+        "category": "fx",
+        "bullets": [
+          "EUR/USD down to 1.0674, meaning USD is strengthening (fewer euros per dollar); inverse relationship with DXY (which also fell per brief)",
+          "Brief says 'dollar firm'—this is a slight misnomer from Reuters; actually, EUR/USD falling means USD is stronger in this pair, but DXY likely fell on strength in JPY or CHF (safe havens rally in risk-on when tail risks ease, reducing yen carry unwind pressure)",
+          "Strong USD headwind for US multinationals' foreign earnings (European sales worth fewer dollars when converted) and EM borrowers with USD debt (more expensive repayment)",
+          "In a risk-on Christmas rally, USD typically weakens on lower safe-haven demand; the nuance here is that trade-truce relief and Iran de-escalation support both risk appetite AND USD strength—conflicting signals suggest positioning reset or rebalancing",
+          "Watch EUR policy divergence: ECB cutting vs Fed holding supports EUR/USD weakness and aligns with current move"
+        ],
+        "so_what": "FX sales desks pitch EUR/USD weakness as a hedge for US exporters (reduces forex headwind) and a burden for companies with large European margins; use this as a client conversation: 'Trade normalization is great for volumes, but currency translation is a headwind—would you like to hedge EUR exposure or look at FX options?'"
+      },
+      {
+        "term": "VIX at 15.68 (−1.67 points)",
+        "category": "volatility",
+        "bullets": [
+          "VIX fell 1.67 to 15.68, well below 20 and in the calm/complacency zone; indicates options markets are pricing very low expected S&P 500 realized vol over next 30 days",
+          "Compression reflects geopolitical risk-off (Iran tensions easing, US-China truce reducing tail risks); tail-risk hedges (put options, VIX calls) became less attractive, so sellers overwhelmed buyers",
+          "At 15.68, options are relatively cheap by recent standards; outright put/call purchases make more sense than spreads, though holiday liquidity may be thin",
+          "VIX <16 is historically associated with complacency; rapid spike risk if any new headline disrupts the 'trade truce' narrative (e.g., Trump policy U-turn, China enforcement issues)",
+          "Mean-reversion pressure is high—any spike back above 20 would likely attract vol sellers and cap further upside, creating a 'VIX cap' dynamic into year-end"
+        ],
+        "so_what": "Options traders and risk managers use VIX <16 to justify defensive hedging (portfolio insurance becomes cheaper now than when VIX was 20+); salespeople pitch vol compression as a window to sell upside calls against longs or construct risk reversals (sell OTM calls, buy OTM puts) to offset carry costs."
+      },
+      {
+        "term": "Oil Decline on Geopolitical De-Escalation (Iran Risk Premium Removal)",
+        "category": "energy",
+        "bullets": [
+          "Oil prices fell as Trump administration signaled Iran tensions easing; Iran is a critical OPEC producer and Strait of Hormuz is chokepoint for ~21% of global oil exports",
+          "Geopolitical risk premium (additional $/barrel embedded in price due to supply disruption fear) compressed when Iran threat receded",
+          "Oil set for strong annual gains despite Christmas Eve decline—indicates 2026 saw supply disruptions, demand resilience, and elevated geopolitical risk that will reverse gradually as de-escalation cements",
+          "Lower oil = disinflationary signal (reflected in 2Y UST −1 bp); reduces energy cost pressure on consumers and businesses, supporting real purchasing power",
+          "Oil weakness is a rare 'clean' win: good for growth (lower input costs, real wage support), good for Fed (inflation relief, less pressure to hold rates high), good for equities and credit (lower corporate energy spend)"
+        ],
+        "so_what": "Energy and credit salespeople position lower oil as a structural tailwind for 2027: 'If Iran normalization is real, energy cost deflation supports IG spreads and reduces default risk in energy-heavy sectors; now's the time to look at large refiners and utilities that benefit from stable energy pricing.'"
+      },
+      {
+        "term": "Risk-On Rally Mechanism: Geopolitical Tail-Risk Removal vs. Rate Dynamics",
+        "category": "macro",
+        "bullets": [
+          "Classic risk-on rally driven by TWO geopolitical catalysts (US-China trade truce, Iran de-escalation) removing tail-risk premia that had depressed equity valuations and lifted safe-haven demand (bonds, gold, JPY)",
+          "Critically, the 10Y did NOT decline significantly (flat, 0 bps)—this differentiates today's move from a 'growth scare' rally where stocks fall but bonds rally hard on recession fears",
+          "Mechanism: lower tail-risk premiums allow investors to rotate OUT of bonds/gold and INTO equities/commodities at stable yields; not a Fed-driven rate-cut rally, but a 'risk appetite reallocation' rally",
+          "USD typically weakens in risk-on, but today's move shows mixed signals (EUR/USD down, suggesting safe-haven bid persists OR competitive rebalancing); indicates unwind is not full or broad",
+          "Sustainability depends on trade truce AND Iran de-escalation holding; any headline reversal (Trump tariff threats restart, Iran nuclear escalation) would reverse the rally sharply and likely spike VIX >25"
+        ],
+        "so_what": "Macro strategists and flow traders use this framework to brief clients: 'This rally is NOT about Fed cuts or growth; it's geopolitical risk-off. If de-escalation holds, equities can run higher into 2027. If headlines reverse, expect a sharp selloff with VIX spiking, so size positions accordingly and use 10Y weakness as a hedge exit trigger.'"
+      },
+      {
+        "term": "Basis Points (bps) and Treasury Move Magnitudes",
+        "category": "fundamental",
+        "bullets": [
+          "1 basis point (bps) = 0.01% yield change; 2Y down 1 bp from 4.86% to 4.85% is a small but measurable move in Treasury markets",
+          "10Y at 5.02% with 0 bps change means it held flat—notable given equity rally, as typically equity strength correlates with either higher yields (inflation fears) or lower yields (growth concerns); flat = neutral market message",
+          "2s10s spread = 17 bps (10Y 5.02% minus 2Y 4.85%); normal-to-steep by recent standards; spreads >15 bps suggest curve not inverted or severely flattened, implying Fed policy is accommodative relative to long-end concerns",
+          "Bond price moves inversely to yields; 10Y duration ~6-7 years, so 1 bp yield decline = ~6-7 basis points price gain (unrealized capital appreciation for holders)",
+          "Understanding bps is critical for trading: a '5 bp steepener' (10Y rallies 5 bps vs 2Y selling off 5 bps) = 10 bps total spread widening"
+        ],
+        "so_what": "Traders and salespeople must fluently communicate yield and spread moves in bps; a client asking 'Should I buy 10Y or 2Y?' needs you to explain the 17 bp spread, the duration difference, and the Fed policy signal embedded in the 2Y level—all using bps as the native language."
+      },
+      {
+        "term": "Duration and Rate Sensitivity in Risk-On Environments",
+        "category": "rates",
+        "bullets": [
+          "Duration = weighted average time to receive a bond's cash flows; longer duration = more price sensitivity to yield changes; 10Y Treasury duration ~6-7 years, 2Y duration ~2 years",
+          "In risk-on rally, bonds typically sell off (prices fall) even as equities rally, because portfolio managers rotate out of safe havens; today's flat 10Y suggests either very weak duration selling pressure or reinvestment demand offsetting selling",
+          "High real rates (nominal yield minus inflation expectations) are a drag on growth assets; at 5.02% 10Y with oil down (disinflationary), real rates are likely stable or slightly declining, supporting equities",
+          "Risk-on Christmas rally with flat 10Y is NOT a duration bull trade; instead, it's geopolitical rotation out of havens; if geopolitical tension returns, 10Y rallies (yields fall, prices up), providing portfolio hedge",
+          "For fixed income portfolios, holding duration at 5.02% 10Y into year-end is a bet on sustained geopolitical peace; rebalancing into risk-off hedges (long 10Y duration, short equities) is prudent if trade truce credibility weakens"
+        ],
+        "so_what": "Bond portfolio managers and risk advisors use duration mismatch analysis: 'Your portfolio is short duration (high yield, credit bias) into a rally. If this geopolitical relief is temporary, we're exposed to sharp 10Y decline (price loss) when tensions resume; consider lengthening duration or adding TLT exposure as a hedge.'"
+      },
+      {
+        "term": "Economic Policy Uncertainty (Calendar Event) and Transition Dynamics",
+        "category": "macro",
+        "bullets": [
+          "Economic Policy Uncertainty index (on calendar) is elevated amid Trump transition; uncertainty around tariffs, Iran policy, China trade enforcement, and spending priorities creates volatility backdrop",
+          "Policy uncertainty can drive VIX even if fundamental macro data is stable; today's VIX fall suggests markets are interpreting trade truce as CLARITY on Trump policy, not more uncertainty",
+          "FOMC press release (also on calendar) will update Fed guidance on 2027 policy; if Fed signals hawkish hold (inflation risks), it could clash with the trade-truce/oil-down narrative and cause sharp 2Y repricing higher",
+          "Transition period (through early Jan 2027) has elevated tail-risk, but today's geopolitical gains and trade truce suggest markets are pricing in pro-growth Trump policies (tariffs on others, not allies; deregulation; fiscal stimulus)",
+          "If FOMC contradicts market's dovish-tilt assumption or Trump signals protectionist escalation, policy uncertainty index will spike and VIX will likely follow"
+        ],
+        "so_what": "Macro strategists brief clients on policy uncertainty as a hidden volatility driver: 'Trade normalization is priced in, but it's fragile. FOMC guidance on Thursday and any Trump policy reversal can cause sharp repricing. I'd recommend hedging with long-dated OTM puts or reducing leverage heading into these events.'"
+      }
+    ],
+    "narrative": "US equities rallied 0.79% to 7403 on Christmas Eve as geopolitical tail risks eased—a US-China trade truce and Iran de-escalation drove the move—pushing VIX down 1.67 to 15.68 and signaling lower perceived downside risk. The 10Y UST held flat at 5.02% while the 2Y ticked down 1 bp to 4.85%, reflecting modest disinflationary signals from declining oil prices (Iran risk premium compressed) and stable long-end rate expectations; the market is rotating into equities and risk assets on sentiment, not on Fed rate-cut expectations. With a 17 bp positive 2s10s spread and a firmer dollar (EUR/USD down to 1.0674), the rally is a classic geopolitical risk-off rotation: equities up, volatility compressed, duration neutral, and flow rebalancing out of safe havens into cyclicals—a sustainable move only if the trade truce and Iran de-escalation narratives hold through FOMC communications and into 2027."
+  },
+  {
     "date": "2026-12-23",
     "blocks": [
       {
