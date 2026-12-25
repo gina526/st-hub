@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T18:25:48.768Z",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T18:27:21.706Z",
   "market_levels": [
     {
       "name": "S&P 500",
       "value": "7403",
-      "change": "+58 (0.79%)",
+      "change": "58 (0.79%)",
       "up": true
     },
     {
@@ -17,13 +17,13 @@
     {
       "name": "2Y UST",
       "value": "4.85%",
-      "change": "-1 bps",
+      "change": "-1.0 bps",
       "up": false
     },
     {
       "name": "~DXY",
-      "value": "1.0674 EUR/USD",
-      "change": "-0.0024",
+      "value": "1.0703",
+      "change": "0.0029",
       "up": false
     },
     {
@@ -35,25 +35,25 @@
   ],
   "stories": [
     {
-      "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm",
+      "headline": "Russia to boost fuel supply with new equipment at oil plants",
       "source": "Reuters",
-      "summary": "Equities rallied on Christmas Eve supported by easing US-China trade tensions and a firmer dollar. The improvement in trade sentiment contributed to the S&P 500's 0.79% gain.",
-      "why_matters": "Trade normalization reduces uncertainty for US multinationals and supports equity valuations.",
-      "tag": "Equities"
-    },
-    {
-      "headline": "Oil slips as Trump eases Iran fears, but set for big annual gain",
-      "source": "Reuters",
-      "summary": "Crude oil declined as geopolitical tensions with Iran eased under Trump policy, though the commodity is on track for substantial annual gains. Lower energy costs may provide inflation relief.",
-      "why_matters": "Reduced oil volatility and lower energy prices support Fed rate-hold expectations and consumer purchasing power.",
+      "summary": "Russian government announced new equipment at oil plants aimed at increasing fuel supply. The move signals production expansion amid ongoing geopolitical tensions.",
+      "why_matters": "Supply-side energy moves affect global crude prices and inflation expectations relevant to US monetary policy.",
       "tag": "Macro"
     },
     {
-      "headline": "Christmas Eve rally lifts our stocks — and why we're not sweating Meta's glasses setback",
-      "source": "CNBC",
-      "summary": "US stocks gained on Christmas Eve despite mixed tech fundamentals, with Meta's AR/VR challenges viewed as manageable. Market resilience reflects broad-based optimism rather than sector-specific concerns.",
-      "why_matters": "Tech sector strength remains central to S&P 500 performance; isolated product setbacks are not derailing investor confidence.",
-      "tag": "Equities"
+      "headline": "Vessel struck at Yemen's Ras Isa port, military sources say",
+      "source": "Reuters",
+      "summary": "A vessel was struck at Yemen's Ras Isa port according to military sources. This incident adds to regional instability affecting maritime commerce.",
+      "why_matters": "Red Sea shipping disruptions impact global supply chains and energy transport costs critical to US inflation dynamics.",
+      "tag": "Macro"
+    },
+    {
+      "headline": "China's central bank vows to maintain financial market stability",
+      "source": "Reuters",
+      "summary": "China's central bank committed to maintaining financial market stability. This signals policy support for markets amid broader economic conditions.",
+      "why_matters": "China's monetary stance affects global capital flows, USD strength, and emerging market risk appetite relevant to US equities.",
+      "tag": "Rates"
     }
   ],
   "calendar": [
@@ -61,20 +61,32 @@
       "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Central bank communications on policy stance will reset rate expectations; flat 10Y and declining 2Y suggest market is pricing in a held or dovish posture."
+      "note": "Federal Reserve policy decisions and guidance directly influence Treasury yields and equity valuations."
+    },
+    {
+      "day": "Thu",
+      "event": "State Unemployment Insurance Weekly Claims Report",
+      "importance": "high",
+      "note": "Labor market data affects Fed rate expectations and broader economic growth outlook."
     },
     {
       "day": "Thu",
       "event": "Economic Policy Uncertainty",
       "importance": "medium",
-      "note": "Policy uncertainty index readings matter for equity volatility and risk premia, especially amid Trump transition commentary."
+      "note": "Policy uncertainty index influences investor risk sentiment and volatility."
+    },
+    {
+      "day": "Thu",
+      "event": "Truflation: Real-time Inflation Indexes",
+      "importance": "high",
+      "note": "Real-time inflation data informs Fed policy trajectory and bond market repricing."
     }
   ],
   "concept": {
-    "title": "Risk-On Christmas Rally",
-    "one_liner": "Geopolitical easing and trade optimism drive equities higher while volatility compresses.",
-    "explanation": "The S&P 500 gained 0.79% on Christmas Eve as US-China trade tensions eased and Iran concerns receded, lifting both headline sentiment and crude oil stability. VIX fell 1.67 points to 15.68, reflecting lower perceived downside risk. The 2Y Treasury declined 1 bps while the 10Y held flat, suggesting investors are not repricing near-term rate expectations; instead, they are rotating into equities on reduced macro tail risks.",
-    "market_link": "Lower geopolitical risk premiums, stable long-end rates, and a firmer dollar (EUR/USD down) create an environment favoring US equities and risk appetite into year-end."
+    "title": "Energy Supply Shocks & Regional Disruption",
+    "one_liner": "Geopolitical supply disruptions (Red Sea, Russia) collide with central bank stability commitments, creating dual pressure on inflation and risk appetite.",
+    "explanation": "Russia's announced fuel supply expansion and Red Sea maritime strikes represent competing energy narratives—production growth versus logistical risk. China's PBOC stability pledge suggests emerging market support, but energy cost pass-through remains a Fed concern. The 10Y holding at 5.02% despite VIX compression (-1.67) reflects cautious positioning ahead of FOMC guidance, with the 2Y yielding 4.85% indicating short-term rate expectations remain sticky.",
+    "market_link": "Energy-driven inflation expectations anchor long yields while geopolitical risk keeps volatility contained; S&P 500's +0.79% gain reflects risk-on bias tempered by stable rate structure."
   },
-  "narrative": "US equities extended gains on Christmas Eve as a US-China trade truce and easing Iran tensions supported a broad risk-on rally, with the S&P 500 up 0.79% and VIX falling to 15.68. Crude oil declined on reduced geopolitical concerns, while the 10Y Treasury held steady at 5.02% and the 2Y ticked down 1 bp, indicating stable rate expectations amid modest disinflationary signals from energy."
+  "narrative": "US equities gained 0.79% on Christmas Day with the VIX falling sharply (-1.67) as risk sentiment improved, though the 10Y Treasury held firm at 5.02% amid competing signals: Russian fuel supply expansion versus Red Sea shipping disruptions. China's PBOC stability commitment and muted yield moves (-1 bps on 2Y) suggest markets are pricing in a measured Fed hold, with energy supply dynamics and geopolitical tensions remaining key inflation wildcards for early 2027."
 }
