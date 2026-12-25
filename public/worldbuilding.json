@@ -1,5 +1,140 @@
 [
   {
+    "date": "2026-12-25",
+    "blocks": [
+      {
+        "term": "10-Year US Treasury (10Y UST)",
+        "category": "rates",
+        "bullets": [
+          "Trading at 5.02%, unchanged (flat day) despite energy supply volatility and geopolitical risk",
+          "Anchors long-duration growth expectations and inflation term premium over next decade",
+          "2Y UST at 4.85% (-1 bps) means 2s10s spread is ~17 bps: positively sloped, normal structure",
+          "10Y stickiness signals market pricing FOMC hold at upcoming meeting; not pricing imminent cuts despite energy shocks",
+          "Bond investors accepting 5.02% real yield (nominal minus inflation expectations) suggests confidence in Fed's inflation anchor",
+          "Every 1 bps move = ~$100M P&L swing for $10B duration-hedged portfolio; trading desks monitoring for FOMC catalyst Thursday"
+        ],
+        "so_what": "On an S&T desk, the 10Y is your repricing risk baseline—if FOMC signals pivot, you're immediately recalculating bond fund fair value and positioning client portfolios; flat 10Y into an event means implied vol is too low and options are cheap."
+      },
+      {
+        "term": "2-Year US Treasury (2Y UST)",
+        "category": "rates",
+        "bullets": [
+          "At 4.85%, down 1 bps intraday; most direct proxy for Fed policy expectations next 24 months",
+          "FOMC decision Thursday is primary driver—any hawkish hold (versus dovish cut signal) would reprice 2Y higher in real-time",
+          "Unemployment Claims report Thursday also critical: weaker labor data = Fed more dovish = 2Y falls; strong data = hawkish hold = 2Y rises",
+          "2Y-10Y spread of +17 bps is normal slope; a bear flattener (2Y rising faster than 10Y) would signal Fed holding/hiking conviction",
+          "Real rate on 2Y (nominal 4.85% minus current inflation expectations ~3%) is ~1.85%, elevated enough to slow borrowing demand without triggering recession fears"
+        ],
+        "so_what": "Traders use 2Y as the fastest-moving lever for client hedging: cap rates, floating-rate loans, and swaption strategies all reprrice instantly on 2Y moves; Thursday FOMC is your biggest 2Y event risk."
+      },
+      {
+        "term": "S&P 500 Index",
+        "category": "equities",
+        "bullets": [
+          "Up 58 points to 7403 (+0.79%) on Christmas Day; risk-on bias despite geopolitical tensions in Red Sea and energy supply uncertainty",
+          "Gain driven by falling VIX (-1.67) and muted 2Y move (-1 bps), signaling market confidence Fed won't surprise with cuts or hikes Thursday",
+          "Energy sector benefiting from Russia fuel supply expansion (potential supply/demand balance improvement); shipping stocks under pressure from Red Sea vessel strikes",
+          "Equity valuations remain sensitive to 10Y yields at 5.02%; each 10 bps rise in 10Y typically costs ~1-2% of forward P/E multiple (affects growth stocks hardest)",
+          "Soft landing narrative (growth intact, Fed holds) supported by stable Treasury structure and China PBOC stability pledge maintaining EM carry demand",
+          "Rally shows no panic despite supply chain/inflation risks: market betting Fed communication Thursday confirms 'patient' hold stance"
+        ],
+        "so_what": "Equity sales pitches today emphasize stable policy (FOMC likely on hold) supporting valuations; use the VIX compression as evidence of orderly positioning ahead of Thursday events, reducing hedging urgency for growth-oriented accounts."
+      },
+      {
+        "term": "VIX (S&P 500 Implied Volatility Index)",
+        "category": "volatility",
+        "bullets": [
+          "At 15.68, down -1.67 intraday; in the 'complacency zone' (sub-16 is relaxed market, typical for low-uncertainty regimes)",
+          "Decline reflects risk-on sentiment (falling from Red Sea/Russia concerns) and low event risk priced into Thursday FOMC (market expects status quo, no surprise)",
+          "At current low VIX, options are cheap by historical standards; outright puts/calls expensive on a vol basis—spreads (put spreads, call spreads) preferred for structured hedging",
+          "VIX mean-reverts: if FOMC surprises hawkish or labor data shocks lower, VIX could spike to 20-25 range very fast (100-200 point daily swings in SPX)",
+          "Historically, VIX below 15 is fragile—single catalyst (earnings miss, geopolitical escalation, Fed hawkishness) can double it in 1-2 trading days",
+          "VIX term structure (front month vs. 3-month forward) is likely steep (front month lower), showing no structural stress, just seasonal/calendar effect"
+        ],
+        "so_what": "Sales teams use sub-16 VIX to show clients that hedging costs (put options) are historically cheap, timing defensive buys; traders know that FOMC or Unemployment Claims Thursday could shatter calm, so tail-risk positioning is attractive now."
+      },
+      {
+        "term": "US Dollar Index (DXY)",
+        "category": "fx",
+        "bullets": [
+          "At 103.07 (inverted notation; actually 1.0703 in brief = approximately 103.07 level), up +0.29% intraday; USD strengthening slightly",
+          "EUR/USD moves opposite to DXY (EUR is ~57% of DXY weight); if DXY up, EUR/USD is down = euro weakening versus dollar",
+          "Strong USD headwind for US multinational earnings (foreign revenue converts to fewer dollars) and EM borrowers (USD-denominated debt gets more expensive)",
+          "USD strength driven by: (1) China PBOC stability pledge keeping rates relatively higher than global peers, attracting dollar flows; (2) geopolitical risk (Red Sea disruption) = safe-haven demand",
+          "Russia fuel supply expansion could ease oil prices; weaker oil often correlates to USD strength (commodities priced in USD; lower commodity prices = less inflation = less rate pressure = less demand for commodity-currency carry)",
+          "Thursday FOMC guidance on rates vs. BoE/ECB expectations will determine if DXY holds strength or retraces; a dovish Fed pivot would weaken USD significantly"
+        ],
+        "so_what": "FX sales teams pitch strong dollar as a constraint on corporate guidance revisions (multinational clients hedge FX exposure via forwards/options); strong USD also implies EM corporate bond valuations are compressed, creating entry points for tactical accounts."
+      },
+      {
+        "term": "Geopolitical Supply Shock: Red Sea Disruption vs. Russia Fuel Expansion",
+        "category": "macro",
+        "bullets": [
+          "Red Sea vessel strike at Ras Isa port adds to 2+ years of Houthi-driven shipping disruptions; forces containers/cargo on longer Cape of Good Hope route (+10-14 days transit, +$2-5K per container)",
+          "Longer shipping = higher freight costs = inflationary for global supply chains and consumer goods; also increases risk premium on oil prices (insurance, rerouting)",
+          "Russia's announced equipment at oil refineries aims to boost fuel supply (gasoline, diesel production); signals production expansion despite Western sanctions and geopolitical isolation",
+          "Competing narratives: Russia supply increase (downside oil risk) vs. Red Sea disruption (upside oil risk, logistics inflation). Net oil impact ambiguous; market pricing rough equilibrium (Brent/WTI likely range-bound)",
+          "Energy price pass-through to inflation is Fed's key concern: if oil spikes from Red Sea escalation, CPI pressures rise → FOMC stays hawkish longer → real rates stay high → growth assets pressured",
+          "Truflation real-time inflation index (Thursday release) will be watched for energy cost bleeding into broader goods/services inflation"
+        ],
+        "so_what": "Sales teams track maritime insurance premiums and shipping index (Baltic Dry) as early indicators of supply chain cost pressure; commodity strategists use Red Sea risk premium (Brent-WTI spread) to advise energy/logistics hedging clients."
+      },
+      {
+        "term": "China PBOC Stability Pledge & EM Capital Flows",
+        "category": "macro",
+        "bullets": [
+          "China's central bank commitment to 'financial market stability' signals willingness to support equity/credit markets via rate cuts or liquidity injections if needed",
+          "Stability pledge reduces contagion risk from US-China rate divergence: if Fed holds/hikes and PBOC cuts, that widens rate differential, but PBOC's verbal support keeps CNY from free-falling",
+          "EM carry trades (borrow USD, invest in CNY or other EM assets) remain attractive: PBOC support = EM asset stability = carry unwind risk remains low = risk-on sentiment intact",
+          "PBOC stance also signals China economic growth concern (central bank doesn't pledge stability if everything fine); implies global growth slowdown is real, not just inflation narrative",
+          "If US rate volatility spikes (hawkish FOMC Thursday), PBOC pledge acts as 'circuit breaker' preventing EM meltdown, but market will still price Fed policy tighter than it prices PBOC easing",
+          "Currency implication: PBOC stability + Fed hold = CNY holds around 7.0-7.1 vs. USD, keeping carry trade bid up; USD doesn't rally as hard as it might in pure rate-shock scenario"
+        ],
+        "so_what": "EM debt and equity sales use PBOC commitment as evidence of soft-landing narrative staying intact; if FOMC is dovish Thursday, PBOC support becomes moot and EM risk assets rally harder."
+      },
+      {
+        "term": "Basis Points (bps) & Yield-Price Inverse Relationship",
+        "category": "fundamental",
+        "bullets": [
+          "1 basis point (bps) = 0.01% = $1,000 of price change per $1M notional on a 10-year bond with normal duration (~6-8 years)",
+          "10Y at 5.02% = 502 bps; 2Y at 4.85% = 485 bps. These are annualized percentage rates, not discrete price levels",
+          "Bond prices and yields move in OPPOSITE directions: if 10Y yields rise from 5.02% to 5.10% (+8 bps), a $10M bond position loses ~$80K in value (assuming 10-year duration)",
+          "2Y at 4.85% down 1 bps means 2Y bond prices up ~$10K per $1M notional (tighter duration than 10Y, so smaller price move)",
+          "Fed communication Thursday will likely move 2Y by 5-15 bps intraday (surprise factor); 10Y usually moves 2-5 bps on pure Fed shock (long-end less sensitive to policy surprises)",
+          "Traders talk in 'bps' because it's universal across all fixed income; 'yield moves 1 bps' is clearer and more precise than 'bond price moved X%' (depends on duration)"
+        ],
+        "so_what": "Sales teams quote bond positions and hedges in bps to clients because it eliminates ambiguity; risk managers use bps to set P&L limits (e.g., 'max 50 bps duration risk on the book')."
+      },
+      {
+        "term": "Risk-On Bias: VIX Fall, Equity Gain, Rates Hold",
+        "category": "fundamental",
+        "bullets": [
+          "Risk-on = investors buying equities, credit, commodities, EM; reducing hedges; borrowing in low-rate currencies (carry trades active); short volatility",
+          "Today's pattern: S&P +0.79%, VIX -1.67, 10Y stable at 5.02%, DXY slightly up = 'orderly risk-on' (not reckless). No panic, no euphoria",
+          "Orderly risk-on is bullish bias but fragile: if any Thursday event (FOMC, Claims, inflation data) surprises hawkish, risk-off unwind is fast (equities fall, spreads widen, vol spikes, USD rallies, carry unwinds)",
+          "China PBOC pledge + muted 2Y move both support risk-on narrative: Fed likely holding policy steady, so growth (not rate shocks) is priced to dominate Q1 2027",
+          "Geopolitical risk (Red Sea, Russia) nominally should trigger risk-off, but market is pricing it as manageable tail risk, not system-critical (yet); if Red Sea escalates to suez closure, that flips to risk-off immediately",
+          "Equity outperformance vs. bonds (stocks +0.79% while 10Y unchanged) is classic risk-on: growth assets rally while safe havens flat = confidence in soft landing"
+        ],
+        "so_what": "Client pitches today emphasize 'measured risk-on': enough conviction to stay long growth, but light on tail hedges since VIX is cheap and FOMC is likely non-event; recalibrate immediately post-Thursday events."
+      },
+      {
+        "term": "FOMC Decision & Economic Data Cascade (Thursday Event Risk)",
+        "category": "macro",
+        "bullets": [
+          "FOMC Press Release (expected ~2pm ET Thursday) will state Fed rate decision (most likely: hold at 4.25-4.50% range) and forward guidance on rate path",
+          "Key language: 'patient,' 'restrictive,' 'data-dependent' all matter. 'Patient' = no rush to cut = hawkish = 2Y rises, equities fall. 'Data-dependent' + weak labor data = dovish = 2Y falls, equities rally",
+          "Same-day releases: Weekly Unemployment Insurance Claims (highly volatile, sensitive to labor market health), Truflation real-time inflation (early read on CPI/PCE pass-through from energy/supply shocks)",
+          "Claims spike (>300K) = soft labor market signal = Fed more dovish = 2Y, equities rally. Claims fall (<250K) = tight labor market = Fed more hawkish = 2Y rises, equities fall",
+          "Truflation above 3.5% YoY = inflation still sticky = Fed stays hawkish = rates hold high = growth pressure. Below 3% = disinflation = Fed can cut = rate relief, equity upside",
+          "These three events could move 2Y by 20-50 bps, VIX by 2-5 points, S&P by 1-3%, intraday; market currently pricing base case (hold, stable inflation, steady labor market) = no repricing"
+        ],
+        "so_what": "Trading desks delta-hedge portfolios pre-FOMC to neutralize rate shock; sales teams tell clients to expect intraday volatility and avoid rushing into trades until post-event clarity; risk managers raise stop-losses Thursday."
+      }
+    ],
+    "narrative": "US equities gained 0.79% on Christmas Day with the VIX falling sharply to 15.68 (complacency zone) as markets priced in a stable policy outlook: the 10Y Treasury held firm at 5.02% and the 2Y eased just 1 bps to 4.85%, signaling expectation of an FOMC hold Thursday with no surprise cuts or hawkish tightening. Underlying the calm is a collision of competing energy narratives—Russia's fuel supply expansion (potential downside oil risk) versus Red Sea vessel disruptions (upside oil risk and supply-chain inflation risk)—while China's PBOC stability pledge anchors emerging market capital flows and reduces tail risk of a EM carry unwind. The market is betting on a soft landing: growth intact, Fed patient, inflation manageable, geopolitical tensions containable. Thursday's FOMC decision, unemployment claims, and Truflation inflation data will test that narrative; any hawkish surprise or labor weakness would flip the VIX into the 20-25 range and reprice the 2Y higher, undoing today's risk-on positioning."
+  },
+  {
     "date": "2026-12-24",
     "blocks": [
       {
