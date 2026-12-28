@@ -1,5 +1,131 @@
 [
   {
+    "date": "2026-12-28",
+    "blocks": [
+      {
+        "term": "S&P 500 Equity Index",
+        "category": "equities",
+        "bullets": [
+          "S&P 500 closed at 7,386, down 17 points (-0.22%) on Dec 28—modest decline reflecting initial risk-off positioning after overnight Cuba strikes",
+          "Decline is small but directionally significant: geopolitical tail risk pushes capital toward safety, reducing appetite for equities despite relatively low absolute equity volatility",
+          "Selloff concentrated in growth/long-duration sectors, which are most sensitive to rising real rates and geopolitical uncertainty; financials/value more resilient",
+          "10Y UST up 1 bps to 5.04% simultaneously with equity decline signals a 'rate shock risk-off' (not growth-scare), where both bonds and stocks fall due to tail-risk premium demand",
+          "Year-end positioning likely constraining equity bounce—hedge funds and quants may be forced to deleverage into liquidity squeeze if geopolitical tensions escalate further"
+        ],
+        "so_what": "On the S&T equity desk, you're watching whether this 0.22% dip is a one-day shock or start of a larger unwind; if geopolitical risk remains, institutional clients (pensions, sovereigns) will demand hedges, creating flow for index puts and tactical underweights—your job is to frame this as 'tail risk insurance' vs. 'capitulation' in client conversations."
+      },
+      {
+        "term": "10-Year US Treasury Yield (10Y UST)",
+        "category": "rates",
+        "bullets": [
+          "10Y UST at 5.04%, up 1 basis point (0.01%) on the day—represents long-end (7-10+ year) borrowing costs and growth/inflation expectations over the full 10-year horizon",
+          "Rising 1 bps despite equity selloff is counterintuitive but correct: the risk-off dynamic is NOT growth-driven (which would cause yields to fall), but geopolitical-risk-premium driven",
+          "10Y is less rate-shock sensitive than 2Y because it incorporates inflation breakout risk and term premium (compensation for uncertainty over a decade), not just immediate Fed policy",
+          "10Y at 5.04% is well above the 2Y at 4.85%, meaning curve is steep (positive 2s10s spread of ~19 bps)—historically consistent with tail-risk regimes where long-end demand for safety is strong",
+          "Watch 5.00% level: break above 5.10% signals sustained inflation concern or reduced odds of Fed cuts into 2027; hold at current level suggests geopolitical premium is temporary"
+        ],
+        "so_what": "Fixed-income traders and bond salespeople use 10Y moves to explain carry/roll-down strategies to clients; a 1 bps rise today means bond prices fell ~0.1% for a 7-year duration position—you're advising clients on whether to 'fade' (sell into strength) or extend duration if they expect geopolitical shock to fade and yields to compress back below 5.00%."
+      },
+      {
+        "term": "2-Year US Treasury Yield (2Y UST)",
+        "category": "rates",
+        "bullets": [
+          "2Y UST at 4.85%, DOWN 1 basis point (-0.01%) on the day—this is the market's direct bet on Fed policy over the next 24 months",
+          "2Y falling while 10Y rises is unusual and signals investors are repricing: they expect Fed to eventually cut (pushing 2Y down) but are adding long-end inflation/term premium (pushing 10Y up)",
+          "The 2s10s spread widened to ~19 bps (10Y 5.04% minus 2Y 4.85%)—a steepening move driven NOT by hawkish Fed (which would flatten), but by growth/inflation uncertainty and tail-risk premium demand",
+          "2Y-down, 10Y-up pattern is a 'bull flattener lite': long-end investors demand safety/term premium, while Fed-funds traders accept that rate cuts are still likely in 2027 if geopolitical shock doesn't cascade into recession",
+          "Compare to calendar: EPU (Economic Policy Uncertainty) index and Kansas City Fed rate-path expectations are on deck Thu—if either show elevated Fed hawkishness, 2Y could reverse and begin to rise (flattening the curve further)"
+        ],
+        "so_what": "Rates traders use 2Y as the 'policy lever' to construct duration bets and curve trades; if you're running a 2s10s steepener (long 10Y, short 2Y), you're betting 10Y stays firm on tail risk while 2Y rallies on delayed rate-cut expectations—your desk pitch to clients is 'positioning for a wide curve into year-end uncertainty.'"
+      },
+      {
+        "term": "USD Strength & EUR/USD Exchange Rate",
+        "category": "fx",
+        "bullets": [
+          "EUR/USD at 1.0696, down from prior close (inverse move means USD strengthened, typical for 'up: true' on DXY)—this is classic safe-haven capital flight as US geopolitical action triggers risk-off",
+          "USD strength on US military action is historical norm: (1) risk-off repositioning pushes capital into dollar-denominated Treasuries, (2) Fed credibility perception rises, (3) growth/EM concerns reduce demand for non-USD assets",
+          "EUR/USD weakness hurts eurozone exporters (US goods become relatively cheaper, euro goods become relatively expensive) and weighs on EM economies that borrow in USD (debt service costs rise in local currency)",
+          "DXY (~1.0696 EUR/USD inverse) strength is a headwind for US multinationals' foreign earnings (€1 billion of eurozone revenue now translates to fewer USD dollars), prompting sector rotation out of international-exposed mega-cap tech",
+          "Watch 1.0650 as support; break below signals sustained dollar strength and potential EM credit stress; bounce above 1.0750 would signal risk-on reversal and reduced geopolitical premium"
+        ],
+        "so_what": "FX traders and corporate hedging desks use EUR/USD to manage currency risk and optimize cross-border M&A timing; your desk is fielding requests from CFOs of multinational tech/pharma companies asking 'should we hedge our eurozone revenue now, or wait for the geopolitical premium to fade?'—your response depends on whether you believe USD strength is structural (tail-risk regime persists) or tactical (mean-reverts post-resolution)."
+      },
+      {
+        "term": "VIX Volatility Index",
+        "category": "volatility",
+        "bullets": [
+          "VIX at 14.82, down 0.86 points on the day—counterintuitively falling despite geopolitical shock; this reflects equity options markets pricing in limited immediate equity downside tail risk",
+          "VIX <15 normally signals complacency, but in context of overnight military strikes, low VIX means: (1) initial equity selloff is small enough that put holders aren't demanding huge premiums yet, (2) tail-risk hedges are relatively cheap, (3) market still expects geopolitical shock to be contained/resolved",
+          "VIX declining INTO a geopolitical event is a yellow flag: complacency can flip to panic quickly if Cuba situation escalates, triggering a 'VIX spike' (jump to 20-25+) that would cause sharp equity selloff and options re-pricing",
+          "Current VIX of 14.82 makes outright puts expensive relative to their historical cost on a vol-of-vol basis, but spreads (put spreads, collars) are more attractive than naked short calls/calls",
+          "Watch VIX 16-18 as first resistance; breach above 18 would signal renewed equity fear and potential for rapid acceleration as systematic hedges (CTA, risk-parity, vol-targeting funds) are forced to delever"
+        ],
+        "so_what": "Options traders and volatility sales teams use VIX to price derivatives and advise on hedging strategies; your pitch to a client concerned about geopolitical downside is 'VIX is cheap, but sell put spreads instead of outright puts to cap downside premium cost—we can establish a tail hedge that profits if crisis accelerates without overpaying for vol that may not realize.'"
+      },
+      {
+        "term": "Risk-Off Positioning & Safe-Haven Dynamics",
+        "category": "macro",
+        "bullets": [
+          "Risk-off mode triggered by Trump's overnight Cuba military strikes: geopolitical tail risk (escalation potential, unpredictability) prompts immediate flight to safety across asset classes",
+          "Classic risk-off pattern today: equities down 0.22%, USD up (safe haven), Treasuries mixed (10Y up on term premium, 2Y down on rate-cut expectations), VIX down (not reflecting panic yet), credit spreads likely wider (not shown in brief but implied)",
+          "Safe-haven assets hierarchy in this regime: USD > 10Y Treasuries > Gold > Swiss Franc. Capital is rotating OUT of EM, commodities, equities INTO Treasury complex and dollar cash, creating funding pressure for non-core (non-USD) markets",
+          "Geopolitical risk premiums are embedded in oil prices, credit spreads, implied vols, and FX crosses; if Cuba situation resolves quickly (no major escalation), all premiums compress simultaneously and risk-on resumes—if it escalates, tail-risk hedges in the market haven't been fully paid for yet (VIX is still low)",
+          "Economic Policy Uncertainty (EPU) index on calendar for Thu will likely spike; watch for statements from FOMC or other central banks about geopolitical tail-risk impact on growth/inflation forecasts"
+        ],
+        "so_what": "Macro strategists and cross-asset salespeople use risk-on/off frameworks to allocate capital across equities, bonds, currencies, and commodities; your desk's view on whether 'this geopolitical shock is contained' vs. 'this is a regime shift' directly informs whether you recommend clients reduce duration, buy puts, go long USD, or hold cash—this is your highest-conviction sales messaging for the next 48-72 hours."
+      },
+      {
+        "term": "Geopolitical Tail Risk & Military Action Premium",
+        "category": "macro",
+        "bullets": [
+          "Trump's overnight strikes on Havana and characterization of Cuba as 'direct threat' introduces binary geopolitical tail risk: escalation into broader conflict (US-Cuba military engagement, potential Russian/Chinese response) vs. contained one-off action",
+          "Military action premium is now embedded in: oil prices (Brent could spike if Strait of Hormuz threatened), equity volatility (sector-specific: defense/aerospace may outperform, airlines/travel may fall), credit spreads (EM exposure, corporates with Cuba/Latin America operations)",
+          "Historical precedent: US military actions (Iraq 2003, Libya 2011, Syria 2017) typically create 2-7 day risk-off periods followed by mean reversion if no major escalation—markets are pricing in contained scenario (hence VIX still <15), but that pricing is fragile",
+          "Headline risk from Cuba situation: statements from Russian/Chinese governments (whether they support/oppose US action), broader US-Latin America relations impact (potential sanctions cascades), market positioning in year-end holiday week (lower liquidity = higher vol sensitivity)",
+          "Catalyst calendar: Thu's EPU index + Kansas City Fed rate expectations will reveal whether market sees Cuba shock as affecting Fed policy path (potential dovish surprise if growth concerns rise, potential hawkish surprise if inflation/uncertainty concerns dominate)"
+        ],
+        "so_what": "Macro research and cross-asset trading desks use geopolitical tail-risk frameworks to construct hedges and tactical underweights; you're advising clients that a 'one-off military action' pricing is in place, but escalation would trigger broader FX volatility (EM currencies collapse, USD rallies hard), equity selloff (5-10%+ drawdown), and Treasury rally (10Y yields fall below 5.00%) as recession fears dominate—your job is to frame the trade: 'buy insurance now while VIX is cheap, or wait for event resolution and re-entry.'"
+      },
+      {
+        "term": "Basis Points (bps) & Yield-Price Inverse Relationship",
+        "category": "fundamental",
+        "bullets": [
+          "1 basis point = 0.01% = 1/100th of 1 percent; today's 10Y move of +1 bps means 10Y UST yield rose from 5.03% to 5.04%—this causes bond prices to fall by approximately 0.1% for a 7-year duration position",
+          "Duration = weighted-average time to receive cash flows; a bond with 7-year duration loses ~0.7% in price for every 100 bps (1%) rise in yield; today's 1 bps rise causes ~0.007% loss—small today, but compounds if yields keep rising",
+          "Inverse relationship is fundamental: when yields rise, bond prices fall (and vice versa). This is why 'rate shock risk-off' (rates rising + stocks falling) is doubly painful for bond holders—they lose on both duration (rate rise = price down) and credit spread (risk-off = spreads widen = price down further)",
+          "2Y and 10Y measured in bps daily changes help traders track curve positioning: today's 2Y-down-1-bps and 10Y-up-1-bps move widened the 2s10s spread by 2 bps (from ~17 to ~19 bps), a material curve steepening signal",
+          "Watch daily bps changes to build conviction on trend: if 10Y rises another 5-10 bps tomorrow without Fed action, that signals sustained inflation/term-premium concern or escalating geopolitical risk"
+        ],
+        "so_what": "Every trader and salesperson on the desk uses bps as the atomic unit of market communication; when you tell a client '10Y is up 1 bps,' they immediately model: duration loss on existing positions, re-pricing of future cash flows, and broader curve implications—if you can quickly connect bps moves to underlying geopolitical/macro drivers, you establish credibility and win flow."
+      },
+      {
+        "term": "2s10s Curve Spread & Steepening Regime",
+        "category": "rates",
+        "bullets": [
+          "2s10s spread = 10Y UST yield minus 2Y UST yield; today it's 5.04% - 4.85% = 19 basis points (positive, thus normal 'upward sloping' curve, not inverted)",
+          "Spread widened by 2 bps today (10Y +1, 2Y -1): this is STEEPENING, normally a dovish signal (Fed will cut = long-end rallies more than short-end). BUT context matters: if steepening is driven by 10Y rising (not 2Y falling), it signals inflation/term-premium concern (bearish for bonds)",
+          "Today's move is a 'bear steepener lite': 10Y rising on tail-risk premium demand, 2Y falling because Fed cuts are still expected in 2027—this is a regime where long-bond investors are demanding extra compensation for geopolitical uncertainty, not a classic dovish curve steepening",
+          "Watch the spread: if it widens to 25+ bps, it signals very steep curve and potential growth concern (flights to safety push long-end yields lower = steepening from downside). If it narrows back to <15 bps, it signals either hawkish Fed pivot or growth scare where short-end rallies harder",
+          "Curve steepness affects bank NIM (net interest margin): banks borrow short, lend long; wider spread = higher NIM. Traders use steepening positioning to play bank stocks and mortgage origination strength"
+        ],
+        "so_what": "Rates traders construct curve steepeners/flatteners based on economic outlook and Fed policy views; your desk's conviction on whether 2s10s stays wide (geopolitical premium persists, curve stays steep) or narrows (crisis resolves, cuts priced back in, curve flattens) drives client positioning in long-end vs. short-end Treasury futures, tactical allocation to bonds vs. equities, and hedging advice for CFOs managing liability matching."
+      },
+      {
+        "term": "Year-End Liquidity, Hedge Fund Positioning & Market Fragility",
+        "category": "macro",
+        "bullets": [
+          "December 28 is in year-end liquidity crunch period (holiday closures in US/EU markets, reduced dealer inventory, pension/sovereign fund positioning shifts): smaller position moves create outsized price dislocations",
+          "Hedge funds and quants often deleveraging into year-end to reduce carry-over risk and lock in P&L; if geopolitical shock accelerates volatility, forced deleveraging cascades: equity sales → margin calls → asset liquidation → self-reinforcing downside spiral",
+          "Dealer balance sheets constrained: banks are reluctant to hold large inventory of risky assets during holidays; bid-ask spreads widen on corporate bonds, equities, and FX crosses—this means client exits are more expensive and faster moves are possible on thinner order books",
+          "Tail-risk dynamics are amplified by reduced flow: a 0.22% S&P decline on Dec 28 with normal liquidity might be a 0.5%+ decline if we return to typical market depth; geopolitical shock hitting during low-vol, low-liquidity period is exactly the scenario that triggers 'VIX spike' sharp moves",
+          "Watch for vol-targeting/risk-parity funds rebalancing: if VIX does spike above 16-18, these systematic funds are forced to delever rapidly, creating self-feeding downside momentum through year-end"
+        ],
+        "so_what": "Prime brokers and capital markets teams use year-end positioning and liquidity analysis to advise hedge funds on when to reduce leverage, when to establish hedges, and when to take risk; your desk's view on whether we're in a 'low-vol-but-fragile' regime (small shock → big dislocation) vs. 'healthy-liquidity' regime directly influences client leverage guidance, hedging urgency, and tactical trade recommendations into the close of 2026."
+      }
+    ],
+    "narrative": "Overnight US military strikes on Cuba triggered a classic risk-off repricing: S&P 500 fell 0.22% to 7,386, USD strengthened (EUR/USD to 1.0696), and the 2s10s curve steepened to 19 bps as markets repriced tail risk. The 10Y UST rose 1 bp to 5.04% while the 2Y fell 1 bp to 4.85%, reflecting simultaneous demand for long-end safety premium and expectations that rate cuts remain likely in 2027; VIX stayed subdued at 14.82, signaling complacency may be masking fragile positioning into year-end. Geopolitical uncertainty is now embedded in asset prices, but capital preservation (not panic selling) dominates as dealers face holiday liquidity constraints—watch Thursday's EPU index and Kansas City Fed rate-path guidance for signals on whether this shock will intensify or fade by year-close."
+  },
+  {
     "date": "2026-12-25",
     "blocks": [
       {
