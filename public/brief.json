@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T18:27:21.706Z",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T22:05:33.320Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7403",
-      "change": "58 (0.79%)",
-      "up": true
+      "value": "7386",
+      "change": "-17 (-0.22%)",
+      "up": false
     },
     {
       "name": "10Y UST",
-      "value": "5.02%",
-      "change": "0 bps",
+      "value": "5.04%",
+      "change": "+1.0 bps",
       "up": true
     },
     {
@@ -22,71 +22,59 @@
     },
     {
       "name": "~DXY",
-      "value": "1.0703",
-      "change": "0.0029",
-      "up": false
+      "value": "1.0696 EUR/USD",
+      "change": "-0.0007 (inverse)",
+      "up": true
     },
     {
       "name": "VIX",
-      "value": "15.68",
-      "change": "-1.67",
+      "value": "14.82",
+      "change": "-0.86",
       "up": false
     }
   ],
   "stories": [
     {
-      "headline": "Russia to boost fuel supply with new equipment at oil plants",
+      "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
       "source": "Reuters",
-      "summary": "Russian government announced new equipment at oil plants aimed at increasing fuel supply. The move signals production expansion amid ongoing geopolitical tensions.",
-      "why_matters": "Supply-side energy moves affect global crude prices and inflation expectations relevant to US monetary policy.",
+      "summary": "President Trump ordered military strikes on Havana and characterized Cuba as a direct threat to US national security. The strikes were carried out overnight on December 28, 2026.",
+      "why_matters": "Geopolitical risk events can volatilize equity and bond markets; USD typically strengthens on US military action.",
       "tag": "Macro"
     },
     {
-      "headline": "Vessel struck at Yemen's Ras Isa port, military sources say",
+      "headline": "US attack on Cuba pressures world stocks, lifts dollar",
       "source": "Reuters",
-      "summary": "A vessel was struck at Yemen's Ras Isa port according to military sources. This incident adds to regional instability affecting maritime commerce.",
-      "why_matters": "Red Sea shipping disruptions impact global supply chains and energy transport costs critical to US inflation dynamics.",
-      "tag": "Macro"
+      "summary": "The US military action against Cuba has created downward pressure on global equity indices while simultaneously strengthening the US dollar. This reflects classic risk-off positioning and safe-haven currency demand.",
+      "why_matters": "Capital flight to USD and reduced equity risk appetite directly impacts S&P 500 and broader market sentiment.",
+      "tag": "Equities"
     },
     {
-      "headline": "China's central bank vows to maintain financial market stability",
-      "source": "Reuters",
-      "summary": "China's central bank committed to maintaining financial market stability. This signals policy support for markets amid broader economic conditions.",
-      "why_matters": "China's monetary stance affects global capital flows, USD strength, and emerging market risk appetite relevant to US equities.",
+      "headline": "The housing market is still struggling, but prices keep rising. Here's why",
+      "source": "CNBC",
+      "summary": "Despite persistent headwinds in the housing market, home prices continue to climb higher. The article explores the structural and cyclical factors supporting price resilience.",
+      "why_matters": "Housing dynamics affect consumer wealth, mortgage rates, and Fed policy considerations—all core to equity and fixed-income valuations.",
       "tag": "Rates"
     }
   ],
   "calendar": [
     {
       "day": "Thu",
-      "event": "FOMC Press Release",
-      "importance": "high",
-      "note": "Federal Reserve policy decisions and guidance directly influence Treasury yields and equity valuations."
-    },
-    {
-      "day": "Thu",
-      "event": "State Unemployment Insurance Weekly Claims Report",
-      "importance": "high",
-      "note": "Labor market data affects Fed rate expectations and broader economic growth outlook."
-    },
-    {
-      "day": "Thu",
       "event": "Economic Policy Uncertainty",
-      "importance": "medium",
-      "note": "Policy uncertainty index influences investor risk sentiment and volatility."
+      "importance": "high",
+      "note": "EPU index readings may spike amid Cuba military strikes; elevated geopolitical risk could influence FOMC path expectations."
     },
     {
       "day": "Thu",
-      "event": "Truflation: Real-time Inflation Indexes",
+      "event": "Kansas City Fed Policy Rate Uncertainty",
       "importance": "high",
-      "note": "Real-time inflation data informs Fed policy trajectory and bond market repricing."
+      "note": "Market-implied rate expectations reflect both economic data and tail risks; geopolitical shocks can shift Fed communication premium."
     }
   ],
   "concept": {
-    "title": "Energy Supply Shocks & Regional Disruption",
-    "one_liner": "Geopolitical supply disruptions (Red Sea, Russia) collide with central bank stability commitments, creating dual pressure on inflation and risk appetite.",
-    "explanation": "Russia's announced fuel supply expansion and Red Sea maritime strikes represent competing energy narratives—production growth versus logistical risk. China's PBOC stability pledge suggests emerging market support, but energy cost pass-through remains a Fed concern. The 10Y holding at 5.02% despite VIX compression (-1.67) reflects cautious positioning ahead of FOMC guidance, with the 2Y yielding 4.85% indicating short-term rate expectations remain sticky.",
-    "market_link": "Energy-driven inflation expectations anchor long yields while geopolitical risk keeps volatility contained; S&P 500's +0.79% gain reflects risk-on bias tempered by stable rate structure."
+    "title": "Risk-Off, USD Strength, and Equity Selloff",
+    "one_liner": "Geopolitical shock triggers safe-haven demand: equities down, dollar up, volatility subdued but sentiment fragile.",
+    "explanation": "The overnight US military strikes on Cuba triggered classic risk-off positioning: S&P 500 fell 0.22%, the dollar strengthened (EUR/USD down to 1.0696), and VIX dipped 0.86 points as investors rotated to safety. The 10Y Treasury yield ticked up 1 bps to 5.04%, reflecting both reduced growth expectations and potential inflation from geopolitical disruption. This dynamic—equity weakness combined with dollar rally and modest rate volatility—mirrors historical patterns when military/geopolitical events surprise markets.",
+    "market_link": "Trump's Cuba strikes create immediate tail risk and shift macro expectations; watch whether 10Y holds 5.00% or breaks lower if equity selloff accelerates into year-end."
   },
-  "narrative": "US equities gained 0.79% on Christmas Day with the VIX falling sharply (-1.67) as risk sentiment improved, though the 10Y Treasury held firm at 5.02% amid competing signals: Russian fuel supply expansion versus Red Sea shipping disruptions. China's PBOC stability commitment and muted yield moves (-1 bps on 2Y) suggest markets are pricing in a measured Fed hold, with energy supply dynamics and geopolitical tensions remaining key inflation wildcards for early 2027."
+  "narrative": "US military strikes on Cuba triggered a modest risk-off move: equities down 0.22%, USD stronger, and 10Y yields up 1 bp to 5.04%. Markets are digesting geopolitical tail risk as 2026 closes, with dollar strength and equity weakness the clearest signals of safe-haven demand despite muted VIX levels."
 }
