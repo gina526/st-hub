@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T22:05:33.320Z",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T19:42:58.277Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7386",
-      "change": "-17 (-0.22%)",
+      "value": "7354",
+      "change": "-32 (-0.44%)",
       "up": false
     },
     {
@@ -22,59 +22,65 @@
     },
     {
       "name": "~DXY",
-      "value": "1.0696 EUR/USD",
-      "change": "-0.0007 (inverse)",
-      "up": true
+      "value": "1.0668 EUR/USD",
+      "change": "-0.0028",
+      "up": false
     },
     {
       "name": "VIX",
-      "value": "14.82",
-      "change": "-0.86",
-      "up": false
+      "value": "15.43",
+      "change": "+0.61",
+      "up": true
     }
   ],
   "stories": [
     {
-      "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
-      "source": "Reuters",
-      "summary": "President Trump ordered military strikes on Havana and characterized Cuba as a direct threat to US national security. The strikes were carried out overnight on December 28, 2026.",
-      "why_matters": "Geopolitical risk events can volatilize equity and bond markets; USD typically strengthens on US military action.",
-      "tag": "Macro"
-    },
-    {
-      "headline": "US attack on Cuba pressures world stocks, lifts dollar",
-      "source": "Reuters",
-      "summary": "The US military action against Cuba has created downward pressure on global equity indices while simultaneously strengthening the US dollar. This reflects classic risk-off positioning and safe-haven currency demand.",
-      "why_matters": "Capital flight to USD and reduced equity risk appetite directly impacts S&P 500 and broader market sentiment.",
+      "headline": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+      "source": "CNBC [2026-12-29]",
+      "summary": "Memory chip pricing forecasts are shifting, with implications for Micron Technology and broader semiconductor margins. Starbucks is testing new operational experiments in parallel.",
+      "why_matters": "Semiconductor price signals feed into inflation expectations and tech sector earnings revisions.",
       "tag": "Equities"
     },
     {
-      "headline": "The housing market is still struggling, but prices keep rising. Here's why",
-      "source": "CNBC",
-      "summary": "Despite persistent headwinds in the housing market, home prices continue to climb higher. The article explores the structural and cyclical factors supporting price resilience.",
-      "why_matters": "Housing dynamics affect consumer wealth, mortgage rates, and Fed policy considerations—all core to equity and fixed-income valuations.",
-      "tag": "Rates"
+      "headline": "Google says attacker stole code of two Gemini AI models in data breach",
+      "source": "Reuters [2026-12-29]",
+      "summary": "Google disclosed a data breach in which attackers obtained source code for two Gemini artificial intelligence models. The incident raises cybersecurity concerns for large technology firms.",
+      "why_matters": "AI IP theft and big-tech vulnerability can impact investor confidence in mega-cap growth holdings and cybersecurity spending budgets.",
+      "tag": "Equities"
+    },
+    {
+      "headline": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says",
+      "source": "Reuters [2026-12-29]",
+      "summary": "South Korea's intelligence agencies report that North Korea stole approximately $6.9 billion in cryptocurrency and digital assets during 2026. The theft underscores ongoing geopolitical tensions and cybersecurity risks in digital asset markets.",
+      "why_matters": "Large-scale state-level crypto theft highlights regulatory and macro risks affecting digital asset valuations and blockchain infrastructure investments.",
+      "tag": "Macro"
     }
   ],
   "calendar": [
     {
       "day": "Thu",
-      "event": "Economic Policy Uncertainty",
+      "event": "FOMC Press Release",
       "importance": "high",
-      "note": "EPU index readings may spike amid Cuba military strikes; elevated geopolitical risk could influence FOMC path expectations."
+      "note": "Federal Reserve policy announcement and guidance directly drive Treasury yields and equity risk appetite; critical for 2027 rate path expectations."
     },
     {
       "day": "Thu",
-      "event": "Kansas City Fed Policy Rate Uncertainty",
+      "event": "Economic Policy Uncertainty",
       "importance": "high",
-      "note": "Market-implied rate expectations reflect both economic data and tail risks; geopolitical shocks can shift Fed communication premium."
+      "note": "EPU index captures forward-looking sentiment on policy shifts and geopolitical risk, historically correlated with VIX and equity volatility."
+    },
+    {
+      "day": "Wed",
+      "event": "Bankrate Monitor (BRM) National Index",
+      "importance": "medium",
+      "note": "Real-time consumer lending and financial conditions gauge; signals credit demand and household financial stress ahead of year-end data."
     }
   ],
   "concept": {
-    "title": "Risk-Off, USD Strength, and Equity Selloff",
-    "one_liner": "Geopolitical shock triggers safe-haven demand: equities down, dollar up, volatility subdued but sentiment fragile.",
-    "explanation": "The overnight US military strikes on Cuba triggered classic risk-off positioning: S&P 500 fell 0.22%, the dollar strengthened (EUR/USD down to 1.0696), and VIX dipped 0.86 points as investors rotated to safety. The 10Y Treasury yield ticked up 1 bps to 5.04%, reflecting both reduced growth expectations and potential inflation from geopolitical disruption. This dynamic—equity weakness combined with dollar rally and modest rate volatility—mirrors historical patterns when military/geopolitical events surprise markets.",
-    "market_link": "Trump's Cuba strikes create immediate tail risk and shift macro expectations; watch whether 10Y holds 5.00% or breaks lower if equity selloff accelerates into year-end."
+    "title": "Pre-Holiday Consolidation amid Policy Uncertainty",
+    "one_liner": "Equities slipped 44bps as VIX ticked higher, while the long end steepened slightly and the dollar weakened ahead of key FOMC and economic data releases.",
+    "explanation": "The S&P 500's -0.44% retreat on light holiday volume reflects cautious positioning before the January 1 FOMC release and Economic Policy Uncertainty print. The VIX's 61bp rise to 15.43 signals modest tail-hedging, while the 10Y-2Y curve steepened by 2bps (10Y +1bp, 2Y -1bp), consistent with rate-cut expectations if growth weakens. EUR/USD's 28bp depreciation mirrors a slight risk-off bias and potential dollar strength heading into year-end rebalancing.",
+    "market_link": "Policy surprises and geopolitical shocks (North Korea theft, Google breach, Cuba tensions) are keeping macro uncertainty elevated even as calendar-year positioning winds down."
   },
-  "narrative": "US military strikes on Cuba triggered a modest risk-off move: equities down 0.22%, USD stronger, and 10Y yields up 1 bp to 5.04%. Markets are digesting geopolitical tail risk as 2026 closes, with dollar strength and equity weakness the clearest signals of safe-haven demand despite muted VIX levels."
+  "narrative": "US equities declined 44bps on December 29 as holiday thinness and elevated VIX (15.43, +61bp) signal cautious sentiment ahead of the January 1 FOMC announcement and economic data slate. The 10Y-2Y curve steepened modestly while the dollar edged lower, reflecting mixed signals on growth and policy normalization paths into 2027."
 }
