@@ -1,5 +1,132 @@
 [
   {
+    "date": "2026-12-29",
+    "blocks": [
+      {
+        "term": "S&P 500 (7354, -0.44%)",
+        "category": "equities",
+        "bullets": [
+          "Index down 32 points on light holiday volume; seasonal thinness reduces liquidity and exaggerates small moves",
+          "Decline reflects risk-off positioning ahead of January 1 FOMC release, which will reset 2027 rate expectations",
+          "Tech and growth stocks under pressure; long-duration earnings streams are most sensitive to rising real rates",
+          "Geopolitical shocks (North Korea $6.9B crypto theft, Google Gemini breach) weigh on sentiment even during year-end wind-down",
+          "Modest selloff not capitulation—VIX spike to 15.43 is tail-hedging, not panic; suggests market pricing in Fed policy event risk",
+          "Memory chip pricing shifts (Micron story) are bleeding into semiconductor margins and broader earnings revision cycles"
+        ],
+        "so_what": "An S&T desk salesperson tracking this for a hedge fund or asset manager client needs to know: the -44bp move is NOT directional conviction, it's event risk concentration before FOMC. Brief your PMs that if the Fed signals cuts, the rally could be sharp; if it stays hawkish, we could break lower. Positioning is thin, so liquidity on gap opens is a real risk."
+      },
+      {
+        "term": "10Y UST at 5.04% (+1 bp)",
+        "category": "rates",
+        "bullets": [
+          "10-year yield rose 1bp, reflecting long-end sensitivity to term premium, deficit concerns, and inflation expectations (not just Fed policy)",
+          "10Y is the benchmark for 30-year mortgage rates, corporate bond coupons, and DCF discount rates across all equities",
+          "The 1bp rise is modest but directional: long-end strength into year-end suggests large holders (pensions, insurance) are repositioning",
+          "10Y is less reactive to Fed surprises than 2Y; a Fed cut on Jan 1 would likely push 10Y down only 3-5bp while 2Y drops 10-15bp",
+          "Current 5.04% level implies ~2.5% real rate if inflation is running ~2.5%; historically high real rates strain equity valuations and consumer borrowing"
+        ],
+        "so_what": "Fixed income sales teams use 10Y moves to price longer-duration bonds and to explain to clients why their bond holdings are underwater—rising yields = falling bond prices. If 10Y breaks above 5.10%, expect institutional selling (realizing year-end losses); if it drops below 5.00%, hedge funds will cover short bets. Know the 2027 breakeven inflation rate embedded in TIPS spreads—if 10Y is 5.04% but 10-year breakeven inflation is 2.40%, real rates are genuinely restrictive."
+      },
+      {
+        "term": "2Y UST at 4.85% (-1 bp)",
+        "category": "rates",
+        "bullets": [
+          "2-year yield fell 1bp—this is the Fed policy rate proxy and reflects market pricing for near-term rate cuts if growth weakens",
+          "2Y is hypersensitive to FOMC signals; a hawkish hold on Jan 1 could spike 2Y back to 4.95%+, while a dovish pivot could send it to 4.70%",
+          "2Y volatility typically 2-3x that of 10Y; traders use 2Y-10Y curve (2s10s) flattening/steepening to bet on Fed vs. long-end dynamics",
+          "Current 2Y level prices in roughly 1-2 rate cuts in 2027 (each 25bp cut = ~15-20bp move in 2Y)",
+          "2Y is the standard tenor for repo operations, 2-year swaps, and short-duration bond trading desks"
+        ],
+        "so_what": "Rates traders live and die on 2Y moves. If you're running a government trading desk, the -1bp is a YAWN, but it tells you the market is NOT panicking about Fed hawkishness; it's calmly pricing cuts. Use 2Y-10Y spread (currently +19bp) to tell flow customers: 'Curve is NOT inverted; we're in a bull steepener setup where cuts are coming.' If 2Y breaks below 4.80%, positioning will flip dramatically and you'll see flow into 2Y10Y steepeners."
+      },
+      {
+        "term": "2s10s Curve Steepening (+2 bps: 10Y +1bp, 2Y -1bp)",
+        "category": "rates",
+        "bullets": [
+          "Spread widened from +17bp to +19bp; classic bull steepener signal (both yields fall slightly or move in opposite directions, long-end underperforms)",
+          "Bull steepener is THE classic pre-cut setup: Fed about to pivot dovish, so short rates fall faster than long rates, curve normalizes",
+          "Mechanically: if 2Y is the Fed policy bet and 10Y is growth+inflation, a 2bp steepen means 2Y traders see cuts coming but 10Y sees slower growth ahead (recession fears lift term premium)",
+          "Steepening is a tailwind for bank stocks (wider NIM = net interest margin; they borrow short at 4.85%, lend long at 5.04%+)",
+          "Current +19bp spread is ABOVE historical average (~15bp in normal times); market is pricing genuine Fed pivot risk, not complacency"
+        ],
+        "so_what": "Sales teams pitch steepeners to clients who want curve exposure: 'Buy 10Y, sell 2Y futures—you profit if the curve steepens further.' Rates desk can position long duration in 10Y, short 2Y to lock in the carry. If FOMC on Jan 1 is dovish, steepener trades explode higher; if hawkish, the spread could flatten back to +14bp and hurt the trade."
+      },
+      {
+        "term": "EUR/USD at 1.0668 (-0.0028)",
+        "category": "fx",
+        "bullets": [
+          "Dollar strengthened 28bp (EUR/USD fell from ~1.0696); DXY is inverse-weighted to EUR, so DXY likely rose ~20-25bp",
+          "Strength driven by risk-off positioning and year-end dollar-funding demand (carry unwind, rebalancing); also reflects ECB cut expectations vs. FOMC uncertainty",
+          "Strong dollar is a headwind for US multinationals (Apple, Microsoft, Coca-Cola earnings in EUR convert to fewer USD); also pressures EM emerging markets that have USD-denominated debt",
+          "1.0668 is near recent lows; below 1.0600 is technically significant and would signal fresh risk-off (carry unwind accelerating)",
+          "FX implications: a dovish FOMC (rate cuts) could weaken the dollar 150-200pips if ECB is also cutting; a hawkish hold keeps USD bid"
+        ],
+        "so_what": "Currency traders and corporate sales teams track EUR/USD as the primary risk-on/risk-off barometer. If you're selling FX options to a multinational, strong dollar means their natural hedges (foreign earnings) are worth less—they'll want to buy EUR/USD calls to protect future Euro revenue. CFOs hate strong dollars; it's your job to know the FOMC date and be ready to pitch EUR/USD hedges if the Fed signals cuts."
+      },
+      {
+        "term": "VIX at 15.43 (+0.61)",
+        "category": "volatility",
+        "bullets": [
+          "VIX rose 61bp to 15.43—still LOW (complacency threshold is ~18), but rising; signals tail-hedging ahead of FOMC and year-end data",
+          "61bp move is significant for a one-day tick; suggests large holders are buying puts or variance swaps to protect against FOMC/EPU surprises",
+          "At 15.43, options are still CHEAP; implied vol is below realized vol in most equities—gamma risk is real (small price moves can cascade)",
+          "VIX mean-reverts; if FOMC is dovish and removes tail risk, VIX could collapse to 13-14 by mid-January; if hawkish shock, VIX could spike to 18-22",
+          "Volume is light (holiday), so VIX moves can overshoot; don't use today's 15.43 as fair value for sizing vol trades"
+        ],
+        "so_what": "Options traders and risk managers use VIX levels to decide whether to buy or sell volatility. At 15.43, vol is relatively cheap; sophisticated funds are buying 1-month puts or put spreads to hedge Jan 1 FOMC tail risk. Volatility sales desk can offer: 'Sell calls against your long stock to fund puts'—classic collar. By Jan 2, if no surprise, VIX will collapse and that collar becomes a profitable short call vs. lower realized vol."
+      },
+      {
+        "term": "Geopolitical Risk & Cyber-IP Theft (North Korea $6.9B, Google Gemini breach)",
+        "category": "macro",
+        "bullets": [
+          "North Korea stole $6.9B in crypto/digital assets in 2026; demonstrates state-level capability to raid blockchain infrastructure and offshore exchanges",
+          "Scale ($6.9B) rivals major sovereign wealth fund allocations; suggests encryption standards and exchange custody practices are inadequate",
+          "Google Gemini source code theft raises concerns about AI IP protection and regulatory risk (BigTech may face forced audits, model transparency requirements)",
+          "Both events are MACRO because they affect: (1) regulatory tone (cybersecurity budgets surge), (2) sentiment (BigTech valuation risk), (3) geopolitical risk premium (equities vol, oil, safe-haven demand)",
+          "Market impact is STRUCTURAL not cyclical: CybersecOps spending rises for years; AI regulation becomes headwind for SaaS / Cloud capex guidance"
+        ],
+        "so_what": "An S&T desk integrating macro intelligence uses these stories to identify sector rotation opportunities and earnings estimate cuts. Tell your tech fund clients: 'Expect higher D&A and legal provisions at mega-cap tech; cybersecurity and enterprise security software are secular upgrades.' Also flag regulatory risk: if Congress ties crypto theft to exchange licensing, that reshapes fintech M&A thesis. Sales teams should monitor CIOs' capex budgets—cyber spend is now untouchable."
+      },
+      {
+        "term": "Economic Policy Uncertainty (EPU) & FOMC Forward Guidance",
+        "category": "macro",
+        "bullets": [
+          "EPU index (releasing ahead of FOMC) measures forward-looking policy shock risk; historically correlates 0.6-0.8 with VIX and equity realized vol",
+          "January 1 FOMC release is THE event; Fed will reset dot plot, SEP, and policy rate forward guidance for 2027—this directly determines whether cuts or hikes are priced",
+          "If Fed signals 3+ cuts in 2027, 2Y/10Y will steepen hard, equities rally, credit spreads tighten, USD weakens; if hawkish hold, reverse",
+          "EPU typically spikes before FOMC due to policy uncertainty; post-release (Jan 1), if Fed is clear, EPU and VIX both compress",
+          "Risk scenario: EPU spikes AND FOMC surprises with hawkish hold → double shock to equities, curve flattens, USD rallies sharply, EM credit widens"
+        ],
+        "so_what": "Strategy and trading teams use EPU prints to size positioning into FOMC. High EPU = fragile positioning = gaps possible = reduce leverage, hedge puts. Low EPU post-release = confidence trades (steepeners, long equities) can extend. Macro sales should tell clients: 'Jan 1 FOMC is a binary event; we're seeing flow into 2s10s steepeners and S&P 500 call spreads—expect volatility to compress if Fed is dovish, spike if surprised.'"
+      },
+      {
+        "term": "Real Rates & Financial Conditions (10Y minus Inflation Expectations)",
+        "category": "fundamental",
+        "bullets": [
+          "Real rate = 10Y yield (5.04%) minus expected inflation over 10 years; if breakeven is 2.40%, real rate is +2.64%—historically HIGH",
+          "High real rates strain all growth assets: lower P/E on equities (higher discount rate), lower valuations on long-duration bonds, pressure on EM borrowing costs",
+          "Real rate is the TRUE measure of financial tightness, not nominal yield; a 5% nominal yield with 4.5% inflation = 0.5% real rate = loose",
+          "If Fed cuts 50-75bp in 2027, 10Y could fall to 4.70-4.80%, which would bring real rates down to 2.30-2.40%—still restrictive by historical average (~1.5%)",
+          "Watch 10Y breakeven inflation (TIPS spread): if it falls sharply, real rates are rising even if nominal yields fall (double headwind for growth)"
+        ],
+        "so_what": "Portfolio managers and strategists obsess over real rates because they drive allocation. Tell your PM clients: 'At 2.64% real rates, equities need growth—we're not in a goldilocks scenario yet. Only when real rates drop below 2% will defensive tilts rotate back to growth outperformance.' Use the 10Y/TIPS spread as a leading indicator of inflation expectations; if it compresses, rate cuts will be faster and larger."
+      },
+      {
+        "term": "Basis Points (bps) & Price/Yield Inverse Relationship",
+        "category": "fundamental",
+        "bullets": [
+          "1 basis point (bp) = 0.01% = 1/100th of 1 percent; used for yields, spreads, and very small equity moves",
+          "Bond prices and yields move OPPOSITE: if 10Y rises 1bp, existing 10Y bond holders lose ~0.1% of principal (duration effect)",
+          "Duration = bond's price sensitivity to 1% yield move; most benchmark 10Y bonds have ~7-8 years duration = 7-8% price loss if yields rise 100bps",
+          "Today's 10Y +1bp and 2Y -1bp are TINY moves in absolute terms but HUGE in directional implications (curve shapes Fed expectations)",
+          "In options markets, vol is quoted in bps: a vol rise from 14% to 15% = 100bps of vol increase = significant cost to short options"
+        ],
+        "so_what": "Sales teams MUST nail basis point precision when pitching to clients. A PM hearing 'rates are down' might think 100bp; clarify '1bp.' When quoting bond prices to corporates, always use duration language: 'Your 10Y duration is 7 years—if rates rise 50bp this week, you'll see 3.5% mark-to-market loss.' On trading desks, bps are THE unit of account; floor traders shout 'down 5' (5 bps) and everyone knows the direction and size."
+      }
+    ],
+    "narrative": "US equities slipped 0.44% (S&P 7354) on December 29 as holiday thinness and elevated VIX (15.43, +61bp) signal cautious hedging ahead of the January 1 FOMC release, which will reset Fed rate expectations for 2027. The 10Y-2Y curve steepened modestly (+2bp, now +19bp) as markets price-in dovish policy pivots—a classic bull steepener setup where short rates fall faster than long rates in anticipation of cuts. Geopolitical shocks (North Korea's $6.9B crypto theft, Google's Gemini breach) and elevated Economic Policy Uncertainty are keeping macro volatility primed, while EUR/USD weakness (-28bp to 1.0668) reflects year-end dollar-funding demand and risk-off positioning. The real story: real rates remain restrictive (~2.64% at current 10Y of 5.04%), and the entire 2027 risk-on/risk-off setup hinges on FOMC clarity—dovish tilts steepens curves, rallies equities, and weakens the dollar; hawkish holds would reverse all three."
+  },
+  {
     "date": "2026-12-28",
     "blocks": [
       {
