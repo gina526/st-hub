@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T23:33:54.613Z",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T19:37:26.608Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7296",
-      "change": "-67 (-0.90%)",
+      "value": "7212",
+      "change": "-84 (-1.15%)",
       "up": false
     },
     {
@@ -17,64 +17,70 @@
     {
       "name": "2Y UST",
       "value": "4.85%",
-      "change": "0.0 bps",
+      "change": "+0.0 bps",
       "up": true
     },
     {
       "name": "~DXY",
-      "value": "1.0624 EUR/USD",
-      "change": "-0.0044",
-      "up": true
+      "value": "1.0598 EUR/USD",
+      "change": "-0.0026",
+      "up": false
     },
     {
       "name": "VIX",
-      "value": "15.55",
-      "change": "+0.12",
+      "value": "16.82",
+      "change": "+1.27",
       "up": true
     }
   ],
   "stories": [
     {
-      "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "source": "CNBC",
-      "summary": "Federal Reserve officials indicated in recent minutes that additional rate hikes are expected, with some policymakers open to larger moves than previously anticipated. This hawkish guidance reflects ongoing concerns about inflation control.",
-      "why_matters": "Hawkish Fed guidance pressures equity valuations and supports longer-duration Treasury yields, explaining today's -0.90% S&P drop and 3 bps move higher in 10Y yields.",
-      "tag": "Rates"
-    },
-    {
-      "headline": "World shares stay down after hawkish Fed minutes, oil drops",
+      "headline": "[2026-12-31] Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
       "source": "Reuters",
-      "summary": "Global equity markets declined following the release of hawkish Federal Reserve meeting minutes, while crude oil prices also fell. The combination signals risk-off sentiment amid tightening expectations.",
-      "why_matters": "Coordinated weakness in equities and commodities reflects reduced risk appetite and validates the Fed's inflation-fighting stance, pressuring growth-sensitive assets.",
+      "summary": "Oil prices jumped 7% amid escalating geopolitical tensions over potential US military action against Iran. The surge reflects markets' sensitivity to supply disruption risks in the Middle East.",
+      "why_matters": "Commodity volatility feeds inflation expectations and influences Fed policy outlook for 2027.",
       "tag": "Macro"
     },
     {
-      "headline": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
+      "headline": "[2026-12-31] Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027 - CNBC",
+      "source": "CNBC",
+      "summary": "US equities declined on the last trading day of 2026, marking weakness heading into the new year. The pullback reflects broader concerns about geopolitical risk and AI-related uncertainty.",
+      "why_matters": "Year-end equity weakness sets tone for 2027 positioning and signals investor risk appetite contraction.",
+      "tag": "Equities"
+    },
+    {
+      "headline": "[2026-12-31] Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
       "source": "Reuters",
-      "summary": "Gold prices have retreated to five-week lows as investors reassess holdings in response to hawkish Federal Reserve rhetoric and a strengthening US dollar. The move reflects reduced safe-haven demand and higher real rates.",
-      "why_matters": "Strong dollar (EUR/USD down -0.0044) and higher real rates from hawkish Fed guidance make non-yielding gold less attractive, supporting equity-market volatility and supporting credit spreads.",
-      "tag": "FX"
+      "summary": "Investors are prioritizing geopolitical tensions, cybersecurity threats, and AI development as the top macro risks for 2027. These factors are reshaping portfolio allocation and hedging strategies.",
+      "why_matters": "Elevated geopolitical and AI-related uncertainty will drive volatility in equities, rates, and fx throughout 2027.",
+      "tag": "Macro"
     }
   ],
   "calendar": [
     {
-      "day": "Thu",
+      "day": "Fri",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "Official Fed communications on policy stance and forward guidance will likely reinforce hawkish messaging already signaled in recent minutes."
+      "note": "FOMC communications on 2027-01-01 will signal Fed policy direction and rate expectations for the new year."
     },
     {
-      "day": "Thu",
+      "day": "Fri",
       "event": "Economic Policy Uncertainty",
+      "importance": "high",
+      "note": "EPU index on 2027-01-01 will quantify investor concerns amid geopolitical and policy uncertainty heading into 2027."
+    },
+    {
+      "day": "Fri",
+      "event": "State Unemployment Insurance Weekly Claims Report",
       "importance": "medium",
-      "note": "Elevated policy uncertainty amid geopolitical tensions and Fed tightening cycle could add to near-term market volatility."
+      "note": "Weekly jobless claims on 2027-01-01 provide real-time labor market health indicators before major 2027 data releases."
     }
   ],
   "concept": {
-    "title": "Hawkish Fed Anchors Rates Higher, Pressures Growth Assets",
-    "one_liner": "Fed officials signaling more hikes ahead triggers de-risking across equities and commodities while anchoring yields higher.",
-    "explanation": "Recent Fed minutes revealing openness to bigger rate moves have shifted market expectations toward sustained monetary tightening. This hawkish pivot is reflected in a 3 bps rise in 10Y Treasury yields to 5.07% and a -0.90% S&P 500 decline as investors reprice growth and earnings. The stronger dollar (EUR/USD weakness), falling gold, and elevated VIX all confirm classic risk-off behavior when real rates rise and policy tightens.",
-    "market_link": "Equity valuations compress under higher discount rates; credit spreads may widen if growth expectations fade; USD benefits from higher rates relative to other G10 currencies."
+    "title": "Geopolitical Risk Premium",
+    "one_liner": "Rising geopolitical tensions are driving commodity rallies while suppressing equity valuations and widening risk premiums.",
+    "explanation": "With oil surging 7% on Iran strike concerns, Cuba missile developments, and Sudan military actions, markets are pricing a geopolitical risk premium into commodities while equities decline 1.15%. VIX rose 1.27 points to 16.82, reflecting elevated tail-risk hedging demand. Investors' 2027 watchlist flags wars, hacks, and AI as top concerns, suggesting this premium may persist and reshape portfolio flows throughout the year.",
+    "market_link": "Commodity strength (oil +7%) contrasts with equity weakness (-1.15% S&P 500), signaling classic risk-off rotation where safe havens and hard assets outperform growth equities."
   },
-  "narrative": "US equities declined 0.90% and long-end yields rose 3 bps after the Fed signaled more rate hikes ahead, with some officials open to larger moves. Risk assets weakened across the board—gold hit five-week lows, oil dropped, and the dollar strengthened—validating the market's shift to a prolonged tightening regime that prioritizes inflation control over growth."
+  "narrative": "US equities finished 2026 lower (-1.15%), with VIX rising and 10Y yields climbing 3 bps, as geopolitical escalation over Iran and Cuba drives oil 7% higher and investor angst into 2027. Market focus shifts to FOMC communications and economic policy uncertainty on 2027-01-01, with AI, geopolitical risk, and cybersecurity topping the investor watchlist for the new year."
 }
