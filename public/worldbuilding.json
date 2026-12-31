@@ -1,5 +1,141 @@
 [
   {
+    "date": "2026-12-31",
+    "blocks": [
+      {
+        "term": "S&P 500 (-1.15%, down 84 pts to 7212)",
+        "category": "equities",
+        "bullets": [
+          "Year-end selling pressure: equities closed 2026 weak, signaling investor risk appetite contraction into 2027.",
+          "Geopolitical overhang: Iran strike risks and Cuba tensions cited as drivers; oil +7% while equities negative = classic risk-off dynamic.",
+          "Valuation math: higher rates (10Y up 3bps to 5.07%) compress P/E multiples on growth stocks via higher discount rates.",
+          "Forward positioning: weakness on final trading day often precedes tactical repositioning in January; watch 2027-01-01 FOMC for direction confirmation.",
+          "Sector pressure: growth (rate-sensitive) underperforming; financials potentially benefiting from steepening curve (borrow short, lend long).",
+          "Earnings backdrop: 2027 EPS forecasts tied to both AI productivity gains and margin pressure from geopolitical supply shocks—uncertainty on net earnings direction."
+        ],
+        "so_what": "Equity sales reps hedge client confidence calls by anchoring to earnings resilience vs. macro; use 7212 level as reference for downside support arguments when pitching equity exposure to risk-averse LPs."
+      },
+      {
+        "term": "10Y UST at 5.07% (+3bps), 2Y UST at 4.85% (+0bps)",
+        "category": "rates",
+        "bullets": [
+          "2s10s spread = 22bps (10Y minus 2Y); spread is WIDE and FLAT, NOT steep—positive slope but compressed vs. historical norms.",
+          "10Y up 3bps = bear flattener dynamic: long-end driven by term premium, fiscal concerns, and inflation expectations tied to geopolitical oil risk; 2Y flat = Fed policy expectations stable (no cut surprise priced in).",
+          "2Y insensitive to 10Y move = Fed seen on hold; FOMC release 2027-01-01 is high importance—any hawkish shock will push 2Y higher and flatten curve further (bear flattener accelerates).",
+          "Duration headwind: rising yields = falling bond prices; IG corporate bonds hit hardest due to high duration; HY spreads also widen in risk-off (double pain for credit).",
+          "Real rate proxy: nominal 10Y (5.07%) minus inflation expectations; rising real rates = tightening financial conditions → pressure on growth assets, startups, and capex-heavy sectors.",
+          "2027 rate path: investors pricing minimal cuts until inflation/geopolitical risk clarity; terminal rate expectations still elevated, limiting bond rally upside."
+        ],
+        "so_what": "Rates traders use 2s10s slope as macro risk barometer—a bear flattener signals geopolitical premium, not Fed pivot; fixed income sales pitch curve to clients as 'value zone at the long end' if term premium persists."
+      },
+      {
+        "term": "DXY / EUR/USD at 1.0598 (USD weak, -0.0026)",
+        "category": "fx",
+        "bullets": [
+          "USD index falling (EUR/USD rising from 1.0572) = US currency weakening; EUR is ~57% of DXY weight, so EUR strength drives index lower.",
+          "Weak USD drivers: oil +7% rally de-leverages carry trades, reducing safe-haven demand; geopolitical risk-off should favor USD but is outweighed by energy cost pass-through concerns for eurozone.",
+          "Multinationals impacted: US exporters benefit (earnings repatriation easier), but EM firms with USD-denominated debt face higher servicing costs as currency weakens (refinancing risk).",
+          "Commodity carry link: oil priced in USD; weak USD makes oil cheaper for non-US buyers → demand pick-up → oil prices stay elevated (feedback loop).",
+          "Fed vs. ECB divergence: 2027 FOMC guidance will determine if USD stabilizes; if Fed signals hawkish hold, USD can recover sharply (rate differential favors US).",
+          "Client hedging: corporates with EM exposure use EUR/USD swaps to lock in currency exposure; sales desk tracks this as hedging pipeline risk."
+        ],
+        "so_what": "FX traders use DXY weakness as short-term range-bound signal; if FOMC 2027-01-01 is hawkish, USD rally to 1.0400 EUR/USD is high probability—use as client entry point for defensive positioning."
+      },
+      {
+        "term": "VIX at 16.82 (+1.27, +8.2%)",
+        "category": "volatility",
+        "bullets": [
+          "VIX in 'normal uncertainty' zone (15-25 range); +127bps intraday reflects elevated tail-risk hedging demand but NOT crisis-level panic (sub-25).",
+          "Geopolitical tail risk: Iran strike concerns and Cuba developments priced as low-probability high-impact events; investors buying OTM puts on S&P to hedge Feb/Mar tail risk.",
+          "Options strategy implication: elevated vol but not extreme = spreads (call spreads, put spreads, collars) are more efficient than naked puts; gamma risk manageable for dealers.",
+          "Mean reversion watch: VIX above 16 historically mean-reverts unless structural catalyst (financial crisis, earnings miss); 2027-01-01 FOMC/EPU data may sustain or puncture 16+ level.",
+          "Volatility surface: front-month (Jan) implied vol higher than Mar/Jun = near-term uncertainty concentrated; risk/reward for vol sellers better in longer-dated calls.",
+          "Equity-VIX correlation: typically negative (stocks up = VIX down); today's VIX +1.27 while S&P -1.15% suggests skew traders are pricing asymmetric downside risk (not perfect inverse move)."
+        ],
+        "so_what": "Volatility desk uses VIX 16.82 as entry for selling 17-18 calls; premium collection offsets geopolitical hedge cost for investors; correlation breakdown (small equity move, VIX up) = good risk/reward for vol normalization calls on 2027-01-02."
+      },
+      {
+        "term": "Oil Surge +7% (Geopolitical Risk Premium)",
+        "category": "energy",
+        "bullets": [
+          "Iran strike escalation = Strait of Hormuz supply disruption risk; 7% move in single day = market repricing of 50-100k barrels/day outage probability.",
+          "Supply-side risk: 7% spike on POTENTIAL action (not actual) shows tight market structure; spare capacity is low, any disruption cascades into price discovery higher.",
+          "Inflationary impact: oil +7% feeds 2027 inflation expectations; if energy exceeds +2-3% YoY Jan CPI, Fed stays hawkish → 10Y stays anchored high → equities under pressure.",
+          "Demand drag: higher oil prices = consumer gas/heating costs spike → discretionary spending pressures → earnings risk for retail/consumer discretionary sectors.",
+          "OPEC+ factor: Saudi/UAE may cut supply in 2027 to support price; if geopolitical premium persists, OPEC output cuts could anchor oil $75-85/barrel range (above 2024 avg).",
+          "Corporate margins: refiners (HollyFrontier, Valero) benefit from wide crack spreads; airlines, shipping, transportation hit by fuel cost inflation—sector rotation out of cyclicals."
+        ],
+        "so_what": "Energy traders use $70+ oil as new structural floor if geopolitical premium sticks; credit desk monitors airline/shipping leverage ratios—HY credit spreads in energy/transport widen if oil stays elevated."
+      },
+      {
+        "term": "Geopolitical Risk Premium (Mechanism & Market Impact)",
+        "category": "macro",
+        "bullets": [
+          "Definition: additional yield/spread investors demand for holding assets exposed to geopolitical tail risk (war, sanctions, supply disruption, cyberattack).",
+          "Pricing mechanism: equity risk premiums widen (earnings revision lower due to uncertainty), commodity risk premiums spike (supply curve squeezes), credit spreads widen (default risk of exposed corporates rises).",
+          "Oil as barometer: 7% single-day surge = market repricing of probability distribution (50% chance of small outage vs. 10% before); derivative positioning (options, futures) cascades the move.",
+          "Cross-asset correlation breakdown: typically stocks and bonds move opposite (risk-off = bonds rally); geopolitical risk-off = BOTH stocks fall AND bonds rise (flight to quality), BUT commodities soar (structural supply shock, not cyclical).",
+          "2027 watchlist drivers: 'Wars, hacks, AI' top investor concerns per Reuters summary; means geopolitical premium unlikely to fully normalize—structural theta drain for equity holders through 2027.",
+          "Fed policy interaction: if geopolitical shock persists, Fed faces 'stagflation lite' scenario (oil up, growth weak, inflation sticky) → Fed stays hawkish → rates stay high → equities struggle (no cutting relief)."
+        ],
+        "so_what": "Macro strategists pitch 'geopolitical de-risking' trades to hedge funds: long commodities + long oil puts (hedge volatility), short equities, long duration (US bonds as geopolitical safe haven); sales rep positions this as portfolio insurance vs. 2027 tail risks."
+      },
+      {
+        "term": "Economic Policy Uncertainty Index (EPU) — High Importance, 2027-01-01 Release",
+        "category": "macro",
+        "bullets": [
+          "EPU measure: quantifies 'uncertainty' by counting economic policy terms in major news sources; spikes during elections, geopolitical crises, Fed regime changes.",
+          "2026-end spike drivers: Iran escalation, Cuba missile developments, Sudan military action, US admin transitions, AI regulation debates—all indexed into 2027-01-01 EPU print.",
+          "Market impact: elevated EPU historically correlates with wider credit spreads, lower equity valuations, and higher option implied vols; EPU >150 = markets price in prolonged uncertainty (no quick resolution).",
+          "Fed response: high EPU gives Fed 'excuse' to pause/delay cuts even if inflation moderating; central bank typically tightens in uncertainty to avoid policy credibility loss.",
+          "Forecast implication: if 2027-01-01 EPU >150, signals investors expect geopolitical/policy fog through Q1-Q2 2027; hedging demand stays elevated (VIX doesn't normalize quickly).",
+          "Sales use case: show clients EPU forecast (Economists estimate ~135-145 for Dec 2026 → Jan 2027); justify volatility hedge recommendations and tactical underweight to equities."
+        ],
+        "so_what": "Risk strategists use EPU reading as trigger for tactical hedge rebalancing—if >150, recommend adding long vol/long gold/short growth equity exposure; if <120, unwind hedges and rotate to risk-on."
+      },
+      {
+        "term": "Duration & Price/Yield Inverse Relationship (Market Mechanic Primer)",
+        "category": "fundamental",
+        "bullets": [
+          "Bond price and yield move OPPOSITE: 10Y at 5.07% = bond prices down from yesterday; inverse relationship is mechanical (PV of fixed coupons = inverse to discount rate).",
+          "Duration definition: effective sensitivity; a 7-year duration bond falls ~7% if yields rise 1%; a 2-year duration bond falls ~2% if yields rise 1%.",
+          "Today's rate environment: 10Y at 5.07% (+3bps) = IG bond prices down ~0.15% (3bps move × ~5 year duration = approx 15bps price move).",
+          "Rising real rates (nominal minus inflation): if 10Y 5.07% and inflation expectations 2.5%, real rate ~2.6% = tightening financial conditions, capital becomes more expensive → capex/startup funding pressure.",
+          "Term premium: long-end yields include premium for interest rate risk (bonds can lose value if rates rise further); geopolitical uncertainty WIDENS term premium (investors demand more yield for 10Y duration risk).",
+          "Client education: advisors explain 'negative convexity' trades when selling long-duration bonds into rising rates (rate accelerator); buying duration when curve inverted (mean-reversion play into recession fears)."
+        ],
+        "so_what": "Fixed income sales use duration ladder strategy to show clients where to park cash—longer duration at 5.07% offers 'value' vs. inflation if rates stabilize, but only if geopolitical premium compresses; use 10Y level to justify taper strategy."
+      },
+      {
+        "term": "Risk-Off vs. Risk-On Dynamics & Cross-Asset Rotations",
+        "category": "fundamental",
+        "bullets": [
+          "Risk-off definition: investors reduce exposure to risky assets (equities, credit, EM) and rotate into safety (Treasuries, USD, gold); characterized by: equities down, spreads wide, VIX up, USD strong, bonds rally.",
+          "Today's data: equities -1.15%, VIX +1.27, 10Y +3bps (bonds selling off, NOT rallying) = NOT textbook risk-off; instead = 'growth shock risk-off' or 'geopolitical supply-driven correction'.",
+          "Why bonds aren't rallying: oil surge (inflation risk) + Fed hold signal = long-end yields pinned high by term premium; short-end (2Y) flat = Fed not cutting; this is different from 'panic risk-off' where 10Y crashes.",
+          "Commodity exceptionalism: oil +7% while equities -1.15% = commodities disconnected from equities (classic stagflationary setup); commodities are 'inflation hedge,' not 'risk asset' in 2027 regime.",
+          "EM positioning: weak USD is marginal positive for EM, but high US rates + geopolitical uncertainty keeps EM underweights in place; EM bonds suffer from wider spreads + currency depreciation.",
+          "Tactical implication: clients should hedge 'stagflation lite' (sticky inflation + growth slowdown) by buying commodities and long-dated puts, NOT reducing equities entirely (earnings still possible if geopolitical premium fades)."
+        ],
+        "so_what": "Portfolio managers use risk-off framework to allocate hedges: today's move is NOT traditional risk-off, so buying 10Y bonds is wrong; instead, buy oil/gold (inflation hedge) + long vol (tail risk), keep equities (not a 'sell everything' signal)."
+      },
+      {
+        "term": "FOMC Press Release (High Importance, 2027-01-01) — Fed Policy Path & 2Y UST Sensitivity",
+        "category": "rates",
+        "bullets": [
+          "2Y UST at 4.85% flat on the day = market expects FOMC to hold (no cut surprise, no hike surprise); any hawkish language (inflation concerns, geopolitical monitoring) will push 2Y higher → bear flattener accelerates.",
+          "Fed watch: Fed Funds Futures market pricing ~15-20% probability of Q1 2027 cuts; FOMC 2027-01-01 guidance will confirm or shift this—if hawkish (inflation sticky, geopolitical tail risk), cuts priced out further → 2Y rallies higher.",
+          "2Y as Fed policy bet: 2Y moved 0bps today while 10Y up 3bps (pure steepener or flattener dynamic); FOMC communication will re-anchor 2Y and determine slope adjustment.",
+          "Terminal rate debate: some investors expect 2027 cuts later in year (May/June); FOMC 2027-01-01 will telegraph pace—if no guidance for cuts, 2Y could spike to 4.95-5.05% (higher terminal rate = no 2027 cuts).",
+          "Inflation data dependency: FOMC likely to cite 'sticky services inflation' and geopolitical oil risk as reasons to pause; CPI due 2027-01-16, but FOMC comment 2027-01-01 sets narrative (data-dependent vs. pausing).",
+          "Curve implications: if FOMC hawkish, 2s10s spread stays ~20-25bps (flattish); if dovish surprise, 2Y falls, 10Y stable → spread widens to 30-40bps (steepener)—watch the reversal day for tactical entry."
+        ],
+        "so_what": "Rates traders use 2027-01-01 FOMC as near-term binary; if hawkish, fade 10Y rally (rates already priced in), short 2Y (expect reversal higher on confirmation); if dovish, buy curve (2s10s widener trade)."
+      }
+    ],
+    "narrative": "US equities finished 2026 at 7212 (-1.15%) with VIX at 16.82 (+1.27), as geopolitical escalation over Iran and Cuba drives oil +7% and investor angst into 2027. Treasury yields rose on the long end (10Y to 5.07% +3bps) while 2Y held flat at 4.85%, reflecting elevated term premium and geopolitical risk premium, not Fed pivot expectations. Markets are pricing a 'stagflation lite' scenario—sticky inflation via energy costs, weak growth from uncertainty, and persistent high rates (no easy Fed cuts)—making equities, credit, and bonds all vulnerable unless geopolitical premium compresses or earnings surprise. FOMC communication on 2027-01-01 will be critical: hawkish messaging locks in bear flattener and validates 'hold through 2027' thesis; dovish messaging allows curve steepener and tactical equity recovery."
+  },
+  {
     "date": "2026-12-30",
     "blocks": [
       {
