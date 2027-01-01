@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T19:37:26.608Z",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T19:33:30.916Z",
   "market_levels": [
     {
       "name": "S&P 500",
-      "value": "7212",
-      "change": "-84 (-1.15%)",
+      "value": "7235",
+      "change": "-62 (-0.84%)",
       "up": false
     },
     {
       "name": "10Y UST",
-      "value": "5.07%",
-      "change": "+3.0 bps",
+      "value": "5.06%",
+      "change": "-1.0 bps",
       "up": true
     },
     {
       "name": "2Y UST",
-      "value": "4.85%",
-      "change": "+0.0 bps",
+      "value": "4.83%",
+      "change": "-2.0 bps",
       "up": true
     },
     {
-      "name": "~DXY",
-      "value": "1.0598 EUR/USD",
-      "change": "-0.0026",
+      "name": "EUR/USD",
+      "value": "1.0540",
+      "change": "-0.0058",
       "up": false
     },
     {
@@ -35,52 +35,52 @@
   ],
   "stories": [
     {
-      "headline": "[2026-12-31] Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+      "headline": "[2027-01-01] Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
       "source": "Reuters",
-      "summary": "Oil prices jumped 7% amid escalating geopolitical tensions over potential US military action against Iran. The surge reflects markets' sensitivity to supply disruption risks in the Middle East.",
-      "why_matters": "Commodity volatility feeds inflation expectations and influences Fed policy outlook for 2027.",
+      "summary": "Saudi Arabia has approved a $67 billion borrowing plan for 2027 amid economic pressures. The move signals fiscal strain in the world's largest oil exporter and potential headwinds for regional credit markets.",
+      "why_matters": "Large sovereign borrowing by OPEC's anchor member may influence global risk appetite and energy-linked credit spreads.",
+      "tag": "Credit"
+    },
+    {
+      "headline": "[2027-01-01] India cuts windfall tax on diesel exports to zero - Reuters",
+      "source": "Reuters",
+      "summary": "India has eliminated its windfall tax on diesel exports effective immediately. The move aims to boost export competitiveness and support refiners facing margin pressure.",
+      "why_matters": "Reduced export friction on Indian refined products may ease global energy inflation and support commodity price stability.",
       "tag": "Macro"
     },
     {
-      "headline": "[2026-12-31] Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027 - CNBC",
-      "source": "CNBC",
-      "summary": "US equities declined on the last trading day of 2026, marking weakness heading into the new year. The pullback reflects broader concerns about geopolitical risk and AI-related uncertainty.",
-      "why_matters": "Year-end equity weakness sets tone for 2027 positioning and signals investor risk appetite contraction.",
+      "headline": "[2027-01-01] Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
+      "source": "Reuters",
+      "summary": "Indian equity markets finished the week essentially flat as global oil prices and Fed policy uncertainty weighed on investor sentiment. Risk appetite remains constrained across emerging markets.",
+      "why_matters": "Broad-based EM weakness and Fed policy concerns reflect the same headwinds pressuring US equities, as evidenced by the S&P 500's 0.84% decline.",
       "tag": "Equities"
-    },
-    {
-      "headline": "[2026-12-31] Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
-      "source": "Reuters",
-      "summary": "Investors are prioritizing geopolitical tensions, cybersecurity threats, and AI development as the top macro risks for 2027. These factors are reshaping portfolio allocation and hedging strategies.",
-      "why_matters": "Elevated geopolitical and AI-related uncertainty will drive volatility in equities, rates, and fx throughout 2027.",
-      "tag": "Macro"
     }
   ],
   "calendar": [
     {
-      "day": "Fri",
+      "day": "Thu",
       "event": "FOMC Press Release",
       "importance": "high",
-      "note": "FOMC communications on 2027-01-01 will signal Fed policy direction and rate expectations for the new year."
+      "note": "Fed policy guidance and rate path communications will directly influence 10Y/2Y Treasury positioning and equity valuations."
     },
     {
-      "day": "Fri",
+      "day": "Thu",
       "event": "Economic Policy Uncertainty",
       "importance": "high",
-      "note": "EPU index on 2027-01-01 will quantify investor concerns amid geopolitical and policy uncertainty heading into 2027."
+      "note": "EPU index readings provide forward-looking gauge of market stress; elevated levels could reinforce current VIX elevation."
     },
     {
-      "day": "Fri",
+      "day": "Thu",
       "event": "State Unemployment Insurance Weekly Claims Report",
       "importance": "medium",
-      "note": "Weekly jobless claims on 2027-01-01 provide real-time labor market health indicators before major 2027 data releases."
+      "note": "Labor market data informs Fed expectations and will be closely watched amid signs of risk-off sentiment."
     }
   ],
   "concept": {
-    "title": "Geopolitical Risk Premium",
-    "one_liner": "Rising geopolitical tensions are driving commodity rallies while suppressing equity valuations and widening risk premiums.",
-    "explanation": "With oil surging 7% on Iran strike concerns, Cuba missile developments, and Sudan military actions, markets are pricing a geopolitical risk premium into commodities while equities decline 1.15%. VIX rose 1.27 points to 16.82, reflecting elevated tail-risk hedging demand. Investors' 2027 watchlist flags wars, hacks, and AI as top concerns, suggesting this premium may persist and reshape portfolio flows throughout the year.",
-    "market_link": "Commodity strength (oil +7%) contrasts with equity weakness (-1.15% S&P 500), signaling classic risk-off rotation where safe havens and hard assets outperform growth equities."
+    "title": "Risk-Off Breadth: Rates, Equities, and Emerging Market Weakness Aligned",
+    "one_liner": "Simultaneous selloff in equities, EM resilience loss, and Fed policy uncertainty are creating a synchronized deleveraging environment.",
+    "explanation": "The S&P 500's 0.84% decline combined with VIX rising 1.27 points and EUR/USD weakening 0.58% reflects classic risk-off behavior. Indian equities finishing flat despite domestic policy easing (diesel windfall tax cuts) and Saudi Arabia's $67B borrowing signal suggest geopolitical and macro headwinds are overwhelming positive micro catalysts. The 2Y Treasury decline of 2 bps steeper than the 10Y signals curve flattening, typical of periods when growth and Fed policy dominate investor psychology.",
+    "market_link": "As WTI crude declined $1.52 and emerging markets decelerate, the Fed faces competing mandates—supporting growth vs. maintaining credibility on inflation. FOMC guidance today will be critical in determining whether this risk-off phase deepens or stabilizes."
   },
-  "narrative": "US equities finished 2026 lower (-1.15%), with VIX rising and 10Y yields climbing 3 bps, as geopolitical escalation over Iran and Cuba drives oil 7% higher and investor angst into 2027. Market focus shifts to FOMC communications and economic policy uncertainty on 2027-01-01, with AI, geopolitical risk, and cybersecurity topping the investor watchlist for the new year."
+  "narrative": "US equities and risk assets opened 2027 on a weak footing, with the S&P 500 down 0.84% and VIX up 1.27, as global macro headwinds—including Saudi economic stress, EM sentiment fragility, and Fed policy uncertainty—outweigh supportive moves like India's diesel export tax cut. Treasury yields compressed modestly amid flight-to-quality demand, while the dollar strengthened against the euro in classic risk-off positioning."
 }
