@@ -1,5 +1,128 @@
 [
   {
+    "date": "2027-01-01",
+    "blocks": [
+      {
+        "term": "S&P 500 Equity Index & Risk-Off Selloff",
+        "category": "equities",
+        "bullets": [
+          "S&P 500 down 62 points (-0.84%) today, signaling broad-based risk-off sentiment across US large-cap equities",
+          "Decline occurs despite domestic policy tailwinds (India diesel tax cut, potential growth stimulus), suggesting macro headwinds are overwhelming positive micro catalysts",
+          "Risk-off in equities driven by three concurrent shocks: Fed policy uncertainty (FOMC guidance today), Saudi Arabia's $67B emergency borrowing (sovereign stress signal), and emerging market weakness",
+          "Decline is synchronized with rising VIX (+1.27) and strengthening USD, forming classic deleveraging pattern where investors liquidate growth assets simultaneously",
+          "Growth and long-duration sectors most exposed; smaller decline suggests some defensive rotation into staples/healthcare, but not yet a panic liquidation",
+          "Breadth weakness implies that even dividend/value stocks unable to anchor the market, pointing to macro macro rather than sector-specific repricing"
+        ],
+        "so_what": "On a sales desk, you're explaining to equity clients why their sector/stock underperformed despite good earnings: macro is crushing sector-neutral positioning. Traders managing equity derivatives books are hedging long gamma exposure ahead of Thursday FOMC; anyone short vol is getting squeezed."
+      },
+      {
+        "term": "VIX Volatility Index & Fear Gauge",
+        "category": "volatility",
+        "bullets": [
+          "VIX up 1.27 points to 16.82 today—still in normal range (15-25) but rising sharply from complacency lows, signaling transition into heightened uncertainty",
+          "VIX increase while S&P down 0.84% is textbook risk-off: equity sellers demand downside protection, pushing put option prices higher",
+          "Mechanism: VIX measures implied volatility of 30-day S&P 500 options; when equities sell off on macro shocks (not earnings misses), options traders expect continued turbulence, so they demand higher premiums",
+          "At 16.82, options are still relatively cheap—outright puts/calls are attractively priced, but spreads (put spreads, call spreads) may be preferred by cost-conscious portfolio managers",
+          "Expected to spike further if FOMC signals hawkish hold or tightens guidance; mean reversion would only kick in after Fed removes uncertainty or risk assets stabilize",
+          "Parallel with EM equity flatness (India shares little changed despite tax cuts) suggests fear is not specific to US valuations but rooted in global policy/credit risk"
+        ],
+        "so_what": "Volatility traders are positioning for further VIX upside into Thursday; equity desk hedgers are pricing protection but not panicking yet. For sales, this is the moment to pitch vol-reduction strategies (collar puts, call spreads) to clients with long convexity exposure."
+      },
+      {
+        "term": "10-Year & 2-Year US Treasury Yields & Curve Flattening",
+        "category": "rates",
+        "bullets": [
+          "10Y UST at 5.06%, down 1.0 bp (slight compression); 2Y UST at 4.83%, down 2.0 bp—2Y falling MORE than 10Y is classic FLATTENING",
+          "Flattening occurs in a risk-off environment where growth is questioned; market is de-pricing Fed rate cuts (short-end falls more) while long-end falls on flight-to-quality bond demand",
+          "2s10s spread narrowing (2Y falling 2 bps vs 10Y falling 1 bp) typical of scenario where both growth AND inflation expectations are under downward revision",
+          "Mechanism: 10Y is driven by long-term growth + inflation + term premium; 2Y is pure near-term Fed policy bet. When growth scare hits, 2Y cuts get priced faster than 10Y reprices on long-term inflation",
+          "Yields remain elevated (10Y at 5.06% vs historical 3-3.5% average), meaning real rates (~2.8% assuming 2.26% inflation) are restrictive and still a drag on equities",
+          "FOMC press release Thursday will be key: if Fed hints at Q1/Q2 rate cuts, 2Y will fall sharply (bull steepener); if hawkish hold, curve flattens further into a bear-flattener regime"
+        ],
+        "so_what": "Fixed income traders are buying 10Y bonds as flight-to-quality trade, but the short-end (2Y) is the volatility driver ahead of FOMC. On a rates sales desk, clients are asking: should we extend duration (buy long bonds) or wait for Fed clarity? The answer hinges entirely on Thursday's guidance."
+      },
+      {
+        "term": "EUR/USD Foreign Exchange & Dollar Strength",
+        "category": "fx",
+        "bullets": [
+          "EUR/USD down to 1.0540 from 1.0598, a -0.58% decline (58 pips weaker for euro)—classic risk-off safe-haven USD strength",
+          "Mechanism: USD strengthens when (1) Fed policy seen as more hawkish relative to ECB, (2) global risk-off flight-to-safety, (3) US growth outperforms. Today all three are in play: Fed uncertainty, equity selloff, Saudi sovereign stress",
+          "Stronger USD is a headwind for (1) US multinational corporates (foreign earnings translated back to USD worth less), (2) emerging market borrowers (USD-denominated debt becomes more expensive to service), (3) commodity prices (oil priced in USD—strong dollar pushes demand down)",
+          "USD strength of 58 pips over one trading day is moderate but directionally clear; if risk-off intensifies through Thursday, EUR/USD could test 1.04 (further weakness for euro)",
+          "DXY (which is 57% euro-weighted) moving in lockstep with EUR/USD: as euro weakens, DXY rises, reinforcing the dollar-strength narrative",
+          "ECB policy uncertainty also playing a role: while Fed is hawkish-uncertain, ECB may cut rates in coming months, creating a policy divergence that supports USD vs EUR"
+        ],
+        "so_what": "FX sales desks are fielding hedging requests from US exporters (who benefit from a weak dollar in theory, but are nervous about a weak-dollar risk-off environment = recession). Corporates with euro exposure (debt, payables, earnings) are looking to lock in USD strength; this is a moment to pitch long-USD hedges and EUR put spreads."
+      },
+      {
+        "term": "Saudi Arabia $67B Borrowing Plan & Sovereign Credit Stress",
+        "category": "credit",
+        "bullets": [
+          "Saudi Arabia approved $67 billion borrowing plan for 2027—the world's largest oil exporter taking on significant new debt signals fiscal strain amid lower oil revenues and Vision 2030 spending",
+          "Mechanism: Large sovereign borrowing by a highly-leveraged commodity exporter signals government is under budget pressure; when oil prices fall or remain weak, governments must borrow to maintain spending, increasing default risk and widening credit spreads",
+          "Saudi Arabia's approval of this size of borrowing in one year is exceptional and reflects either (1) accelerated Vision 2030 capex needs, (2) lower oil revenues than budgeted, or (3) both",
+          "Impact on global credit markets: widening Saudi spreads (cost for Saudi issuers to borrow rises), potential widening in GCC (Gulf Cooperation Council) sovereign spreads as investors reassess region's refinancing risk",
+          "Spillover to emerging market credit broadly: if OPEC's anchor member is borrowing heavily, EM investors worry about commodity-dependent nations' fiscal health, potentially widening EM credit spreads generally",
+          "Signal that geopolitical risk premium in oil is rising (supply uncertainty) while also reflecting economic headwinds in petro-states, creating a double-layer of market concern"
+        ],
+        "so_what": "Credit sales desks are discussing Saudi bond widening with emerging market portfolio managers; this is the catalyst to pitch Saudi credit-default swaps (CDS) or reduce overweight exposure to GCC sovereign bonds. For high-yield traders, this is a warning that commodity-linked credit may be next to reprice if oil stays weak."
+      },
+      {
+        "term": "India Diesel Export Tax Cut & Commodity/Energy Policy",
+        "category": "energy",
+        "bullets": [
+          "India eliminated windfall tax on diesel exports effective immediately—removes $5-10/barrel in export friction and reduces refiners' per-unit cost structure",
+          "Mechanism: Windfall taxes are government taxes on excess profits when commodity prices spike. Removing them on diesel (refined product) lowers the effective export price for Indian refiners, making Indian refined exports more competitive globally",
+          "Policy intent: boost export volumes and refiner margins, which have faced pressure from global crude oversupply and weak demand. More competitive Indian diesel → global diesel prices potentially lower → inflationary pressure easing",
+          "Why market didn't react positively (India equities flat despite this): policy easing in refined products is overwhelmed by two bigger headwinds: (1) Saudi $67B borrowing signal of economic stress, (2) global oil price weakness (WTI down $1.52)",
+          "Longer-term significance: if India ramps diesel exports, global oil product surplus grows, potentially extending period of lower energy inflation—a tailwind for consumer goods and transportation sectors",
+          "Contrasts with macro backdrop: this is a supportive policy, but in a risk-off environment, supportive sector policies don't move equities. Proves that macro >> micro today"
+        ],
+        "so_what": "Energy traders are watching to see if Indian refinery export volumes actually spike (takes 2-4 weeks for order flow to show up); if they do, global diesel/fuel spreads will compress. On an equity desk, this is background noise—a positive for refining margins but overwhelmed by geopolitical/credit concerns."
+      },
+      {
+        "term": "Risk-Off Breadth & Synchronized Deleveraging",
+        "category": "fundamental",
+        "bullets": [
+          "Today's market action shows true risk-off breadth: S&P 500 down (-0.84%), VIX up (+1.27), USD strong (EUR/USD down -0.58%), EM equities flat/weak (India unchanged despite domestic easing), credit spreads set to widen (Saudi stress)",
+          "Mechanism of synchronized deleveraging: when macro uncertainty spikes (Fed guidance unknown, sovereign stress, geopolitical risk), portfolio managers reduce leverage across ALL asset classes simultaneously—sell equities, raise cash, reduce FX carry, cover short-duration positions",
+          "This is NOT a simple 'stocks down, bonds up' flight-to-safety: both equities AND longer-duration bonds are under pressure (rates slightly down but not a rally), while only short-duration Treasuries and USD are benefiting",
+          "In a true flight-to-safety, we'd see US 10Y yields collapse (say, down 5-10 bps), Treasury prices spike, and VIX hit 20+. Today's action (10Y down 1 bp, VIX at 16.82) suggests market is not yet in full panic—this is controlled deleveraging, not a capitulation",
+          "Significance: there's room for volatility to spike further if FOMC signals hawkish hold (would accelerate deleveraging). Conversely, if Fed hints at cuts, we'd see a rapid reversal (bull steepener, equities rebound, EM stabilize)",
+          "Duration of phase: typically 3-5 trading days. Thursday's FOMC is the resolution event; if Fed removes uncertainty, risk-off reverses. If Fed surprises hawkish, deleveraging accelerates into a week-long selloff"
+        ],
+        "so_what": "Portfolio managers are rebalancing: reducing equity allocation, shortening duration, raising cash. On a sales desk, this is the week to pitch liquidity, rebalancing services, and tactical hedges. Traders managing multi-asset book (equities + rates + fx + credit) are seeing the positions all move in the same direction—classic macro correlation spike."
+      },
+      {
+        "term": "FOMC Policy Uncertainty & Thursday Catalyst Event",
+        "category": "rates",
+        "bullets": [
+          "FOMC press release scheduled for Thursday is the key market catalyst; Fed's guidance on 2027 rate path and inflation trajectory will determine whether risk-off intensifies or reverses",
+          "Two scenarios: (1) Dovish FOMC (signals Q1 cuts coming, inflation moderating)—2Y UST rallies hard (bull steepener), equities rebound, EM stabilizes, carry trades unwind slowly. (2) Hawkish FOMC (holds rates, warns on inflation)—2Y UST falls (bear flattener), equities accelerate lower, credit spreads widen, deleveraging accelerates",
+          "Current market pricing suggests ~60% probability of at least one cut in 2027, but expectations are volatile; any hawkish surprise (Fed signals 'higher for longer') would reprice this sharply lower",
+          "Mechanism: Fed communication directly moves 2Y yields (which price Fed policy), which then ripple through equity valuations (higher rates = lower P/E multiples) and FX (higher real rates attract capital inflows).",
+          "Economic Policy Uncertainty (EPU) index release also Thursday—if EPU spikes, reinforces market's concern about policy regime shift, could amplify volatility response to FOMC",
+          "Also Thursday: State Unemployment Insurance Weekly Claims—labor market data now a proxy for 'is recession coming?' Fed will cite this as justification for any cut decision"
+        ],
+        "so_what": "Traders are hedging Thursday gamma risk with options straddles/strangles; rates desks are positioning 2Y futures for a post-FOMC move; equity sales are telling clients 'hold cash until Thursday.' This is the consensus event—everyone in the market is waiting for the same data point, so post-FOMC volatility will be HIGH."
+      },
+      {
+        "term": "Real Rates & Financial Conditions Tightness",
+        "category": "rates",
+        "bullets": [
+          "10Y yield at 5.06% minus estimated inflation expectation (~2.26%, per recent CPI trends) implies real 10Y rate of ~2.80%—historically HIGH and restrictive",
+          "High real rates are a major headwind for (1) growth equities (long-duration cash flows discounted at higher rate), (2) REITs/utilities (yield-sensitive, compete with risk-free rate), (3) mortgage borrowers and housing demand",
+          "Mechanism: Real rates represent the 'after-inflation' cost of borrowing. When real rates are elevated, businesses delay capex, consumers delay big purchases, and equity valuations compress (higher discount rate = lower NPV of future earnings)",
+          "Current financial conditions are tight: high real rates + elevated equity risk premium (VIX at 16.82, credit spreads widening per Saudi signal) = difficult environment for capital-intensive, growth-dependent companies",
+          "Relief would come from one of two paths: (1) Fed cuts rates (nominal rates fall), or (2) inflation rises (real rates fall). Market is betting on (1); if inflation re-accelerates, (2) creates a different problem (stagflation risk, equity repricing)",
+          "At 2.80% real rate, the market is pricing in either (a) recession that forces Fed cuts, or (b) Fed maintaining rates longer than market expects, accepting weaker growth. Thursday FOMC will signal which narrative is favored"
+        ],
+        "so_what": "Fixed income strategists are discussing whether to extend duration into tightening real rates (contrarian bet that rates fall soon) or stay short-duration waiting for Fed clarity. Equity research is re-rating companies based on higher hurdle rates; high-multiple growth names are under pressure, but not yet a full repricing."
+      }
+    ],
+    "narrative": "US equities and risk assets opened 2027 weakly as the S&P 500 fell 0.84% and VIX rose 1.27 points, reflecting a synchronized deleveraging across macro markets: the 2Y Treasury (5.06% → 4.83%) fell more than the 10Y (5.06% → 5.05%), signaling curve flattening and Fed rate-cut expectations, while USD strengthened sharply (EUR/USD -0.58% to 1.0540) on safe-haven demand. Saudi Arabia's $67B emergency borrowing plan signals fiscal stress in OPEC's anchor member, spooking emerging market credit investors, even as India's diesel windfall tax cut attempted to support energy-linked equities—but this supportive microeconomic signal was overwhelmed by macro headwinds including Fed policy uncertainty and global growth concerns. Real 10Y rates remain restrictive at ~2.80%, limiting equity upside. Thursday's FOMC press release is the critical resolution event: a dovish pivot toward rate cuts would trigger a bull steepener and equity relief, while a hawkish hold signals 'higher for longer' real rates and accelerates the deleveraging across equities, credit, and emerging markets."
+  },
+  {
     "date": "2026-12-31",
     "blocks": [
       {
